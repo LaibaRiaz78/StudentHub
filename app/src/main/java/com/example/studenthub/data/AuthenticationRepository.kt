@@ -1,0 +1,197 @@
+package com.example.studenthub.data
+
+import com.example.studenthub.models.ApplicationStatus
+import com.example.studenthub.utils.SessionManager
+import io.github.jan.supabase.auth.auth
+import io.github.jan.supabase.auth.providers.builtin.Email
+import io.github.jan.supabase.auth.status.SessionStatus
+import io.github.jan.supabase.functions.functions
+import kotlinx.coroutines.withTimeoutOrNull
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.put
+
+object AuthenticationRepository {
+    private const val SESSION_INITIALIZATION_TIMEOUT_MILLIS = 15_000L
+
+    private val client get() = SupabaseClientProvider.client
+    private val recoveryClient get() = SupabaseClientProvider.recoveryClient
+
+    suspend fun registerStudent(
+        fullName: String,
+        email: String,
+        phone: String,
+        studentId: String,
+        department: String,
+        semester: Int,
+        gender: String,
+        dateOfBirth: String?,
+        address: String,
+        program: String,
+        username: String,
+        password: String
+    ): Boolean {
+        client.auth.signUpWith(Email, redirectUrl = null) {
+            this.email = email
+            this.password = password
+            data = buildJsonObject {
+                put("full_name", fullName)
+                put("phone", phone)
+                put("student_id", studentId)
+                put("department", department)
+                put("semester", semester)
+                put("gender", gender)
+                dateOfBirth?.takeIf(String::isNotBlank)?.let { put("date_of_birth", it) }
+                put("address", address)
+                put("program", program)
+                put("username", username)
+                put("role", "student")
+            }
+        }
+        val userId = client.auth.currentSessionOrNull()?.user?.id ?: return false
+        val student = StudentRepository.getStudentForUser(userId)
+            ?: error("Your account was created, but the student record was not initialized.")
+        if (student.status != ApplicationStatus.PENDING) {
+            error("A newly registered student must have Pending status.")
+        }
+        SessionManager.startStudent(userId, student.id)
+        return true
+    }
+
+    suspend fun signIn(email: String, password: String) {
+        client.auth.signInWith(Email) {
+            this.email = email
+            this.password = password
+        }
+        val userId = client.auth.currentSessionOrNull()?.user?.id
+            ?: error("Authentication succeeded without an active session.")
+        if (AdminRepository.isAdmin(userId)) {
+            SessionManager.startAdmin(userId)
+            return
+        }
+        val student = StudentRepository.getStudentForUser(userId)
+        if (student == null) {
+            client.auth.signOut()
+            error("This account is not registered as a student or administrator.")
+        }
+        SessionManager.startStudent(userId, student.id)
+    }
+
+    suspend fun restoreSession(): ApplicationStatus? {
+        val initialized = withTimeoutOrNull(SESSION_INITIALIZATION_TIMEOUT_MILLIS) {
+            client.auth.awaitInitialization()
+            true
+        } ?: false
+        check(initialized) {
+            "Unable to restore the saved session. Please sign in again."
+        }
+
+        val userId = when (val status = client.auth.sessionStatus.value) {
+            is SessionStatus.Authenticated -> status.session.user?.id
+                ?: error("The saved session is missing its user information. Please sign in again.")
+            is SessionStatus.NotAuthenticated -> {
+                SessionManager.clear()
+                return null
+            }
+            is SessionStatus.RefreshFailure ->
+                error("Unable to restore the saved session. Check your connection and sign in again.")
+            SessionStatus.Initializing ->
+                error("Authentication is still initializing. Please sign in again.")
+        }
+        if (AdminRepository.isAdmin(userId)) {
+            SessionManager.startAdmin(userId)
+            return null
+        }
+        val student = StudentRepository.getStudentForUser(userId)
+        if (student == null) {
+            client.auth.signOut()
+            SessionManager.clear()
+            return null
+        }
+        SessionManager.startStudent(userId, student.id)
+        return student.status
+    }
+
+    suspend fun requestPasswordReset(email: String) {
+        SupabaseClientProvider.beginPasswordResetRequest()
+        recoveryClient.auth.resetPasswordForEmail(
+            email = email,
+            redirectUrl = SupabaseClientProvider.PASSWORD_RESET_REDIRECT_URL
+        )
+        SupabaseClientProvider.awaitPasswordResetVerifierSaved()
+    }
+
+    suspend fun establishPasswordRecoverySession(code: String) {
+        require(code.isNotBlank()) { "The password recovery link is missing its authorization code." }
+        recoveryClient.auth.awaitInitialization()
+        val exchangedSession = recoveryClient.auth.exchangeCodeForSession(code)
+        val activeSession = recoveryClient.auth.currentSessionOrNull()
+        check(
+            activeSession?.accessToken == exchangedSession.accessToken &&
+                hasActivePasswordRecoverySession() &&
+                (exchangedSession.type.isBlank() || exchangedSession.type == "recovery")
+        ) {
+            "The password recovery session could not be verified. Request a new reset link."
+        }
+    }
+
+    fun hasActivePasswordRecoverySession(): Boolean {
+        // The isolated recovery client only exchanges codes created by resetPasswordForEmail.
+        val session = recoveryClient.auth.currentSessionOrNull() ?: return false
+        return session.accessToken.isNotBlank() &&
+            session.refreshToken.isNotBlank() &&
+            session.user?.id?.isNotBlank() == true &&
+            (session.type.isBlank() || session.type == "recovery")
+    }
+
+    suspend fun updatePassword(password: String) {
+        client.auth.updateUser {
+            this.password = password
+        }
+    }
+
+    suspend fun updatePasswordFromRecovery(password: String) {
+        check(hasActivePasswordRecoverySession()) {
+            "The password recovery session is missing or expired. Request a new reset link."
+        }
+        recoveryClient.auth.updateUser {
+            this.password = password
+        }
+        recoveryClient.auth.clearSession()
+    }
+
+    data class EmailUpdateResult(
+        val pendingEmail: String?,
+        val confirmationSent: Boolean
+    )
+
+    suspend fun updateEmail(email: String): EmailUpdateResult {
+        val userInfo = client.auth.updateUser {
+            this.email = email
+        }
+        val pendingEmail = userInfo.newEmail?.takeIf(String::isNotBlank)
+        val confirmationSent = pendingEmail != null ||
+            userInfo.emailChangeSentAt != null
+        return EmailUpdateResult(
+            pendingEmail = pendingEmail ?: email.takeIf {
+                confirmationSent
+            },
+            confirmationSent = confirmationSent
+        )
+    }
+
+    suspend fun signOut() {
+        client.auth.signOut()
+        SessionManager.clear()
+    }
+
+    suspend fun deleteAccount(userId: String? = null) {
+        client.functions.invoke(
+            function = "delete-account",
+            body = com.example.studenthub.data.models.DeleteAccountRequest(userId)
+        )
+        if (userId == null || userId == SessionManager.currentUserId) {
+            client.auth.clearSession()
+            SessionManager.clear()
+        }
+    }
+}

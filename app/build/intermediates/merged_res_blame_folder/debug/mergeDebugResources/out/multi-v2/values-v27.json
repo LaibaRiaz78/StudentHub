@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.studenthub.app-mergeDebugResources-33:/values-v27/values-v27.xml",
+            "map": [
+                {
+                    "source": "E:\\Saira Project\\Student Registration Kotlin\\StudentHub\\app\\src\\main\\res\\values-v27\\themes.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "17",
+                        "endLines": "28",
+                        "endColumns": "12",
+                        "endOffsets": "1819"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "29",
+                        "endColumns": "12",
+                        "endOffsets": "1830"
+                    }
+                }
+            ]
+        }
+    ]
+}

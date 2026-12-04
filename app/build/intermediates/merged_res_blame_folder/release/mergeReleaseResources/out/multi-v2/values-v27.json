@@ -1,0 +1,52 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.studenthub.app-mergeReleaseResources-30:/values-v27/values-v27.xml",
+            "map": [
+                {
+                    "source": "D:\\Student Registration Kotlin\\StudentHub\\app\\src\\main\\res\\values-v27\\themes.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "17",
+                        "endLines": "12",
+                        "endColumns": "12",
+                        "endOffsets": "740"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "13",
+                        "endColumns": "12",
+                        "endOffsets": "767"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-mergeReleaseResources-30:\\values-v27\\values-v27.xml",
+            "map": [
+                {
+                    "source": "D:\\Student Registration Kotlin\\StudentHub\\app\\src\\main\\res\\values-v27\\themes.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "17",
+                        "endLines": "11",
+                        "endColumns": "12",
+                        "endOffsets": "676"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "12",
+                        "endColumns": "12",
+                        "endOffsets": "704"
+                    }
+                }
+            ]
+        }
+    ]
+}

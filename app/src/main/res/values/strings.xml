@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">StudentHub</string>
+    <string name="app_tagline">Student Registration &amp; Records Management</string>
+    <string name="login_configuration_hint">Use your registered email address. Administrator accounts must be provisioned by an administrator.</string>
+    <string name="app_logo">StudentHub graduation cap logo</string>
+    <string name="welcome_admin">Welcome back, Admin!</string>
+    <string name="login_heading">Welcome to StudentHub</string>
+    <string name="login_tagline">Sign in to your student or administration account</string>
+    <string name="create_student_account">Create Student Account</string>
+    <string name="login_subtitle">Sign in to manage student records.</string>
+    <string name="username_email">Email address</string>
+    <string name="password">Password</string>
+    <string name="remember_me">Remember me</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="reset_password_title">Reset your password</string>
+    <string name="reset_password_instructions">Enter and confirm your new password.</string>
+    <string name="recovery_link_verifying">Verifying your password reset link…</string>
+    <string name="recovery_link_invalid">This password reset link is invalid or expired. Request a new link and try again.</string>
+    <string name="new_password">New password</string>
+    <string name="confirm_new_password">Confirm new password</string>
+    <string name="password_too_short">Use at least 6 characters.</string>
+    <string name="passwords_do_not_match">Passwords do not match.</string>
+    <string name="update_password">Update password</string>
+    <string name="back_to_sign_in">Back to sign in</string>
+    <string name="password_reset_success">Your password was updated. Sign in with your new password.</string>
+    <string name="password_reset_failed">Unable to update your password. Please try again.</string>
+    <string name="sign_in">Sign in</string>
+    <string name="signing_in">Signing in…</string>
+    <string name="required_field">This field is required.</string>
+    <string name="invalid_name">Enter at least 2 characters.</string>
+    <string name="invalid_phone">Enter a valid phone number.</string>
+    <string name="invalid_roll">Use 3–20 letters, numbers, or hyphens.</string>
+    <string name="duplicate_roll">A student with this roll number already exists.</string>
+    <string name="invalid_email">Enter a valid email address.</string>
+    <string name="invalid_birth_date">Enter a valid date that is not in the future.</string>
+    <string name="invalid_admission_date">Enter a valid admission date.</string>
+    <string name="select_department">Select a department.</string>
+    <string name="select_semester">Select a semester.</string>
+    <string name="select_gender">Select a gender.</string>
+    <string name="registration_form_subtitle">Complete the required details. Optional fields are marked.</string>
+    <string name="full_name_required">Full name (Required)</string>
+    <string name="roll_number_required">Roll number (Required)</string>
+    <string name="email_required">Email address (Required)</string>
+    <string name="department_required">Department (Required)</string>
+    <string name="semester_required">Semester (Required)</string>
+    <string name="program_required">Program (Required)</string>
+    <string name="gender_optional">Gender (Optional)</string>
+    <string name="date_of_birth_optional">Date of birth (Optional)</string>
+    <string name="phone_optional">Phone number (Optional)</string>
+    <string name="address_optional">Home address (Optional)</string>
+    <string name="username_required">Username (Required)</string>
+    <string name="password_required">Password (Required)</string>
+    <string name="confirm_password_required">Confirm password (Required)</string>
+    <string name="password_optional">Password (Optional)</string>
+    <string name="confirm_password_optional">Confirm password (Optional)</string>
+    <string name="submit_application">Submit application</string>
+    <string name="submitting_application">Submitting…</string>
+    <string name="dashboard_subtitle">Here’s your student management overview.</string>
+    <string name="total_students">Total students</string>
+    <string name="by_department">Students by department</string>
+    <string name="computer_science">Computer Science</string>
+    <string name="software_engineering_short">Software Engineering</string>
+    <string name="information_technology">Information Technology</string>
+    <string name="register_student">Register student</string>
+    <string name="view_students">View all students</string>
+    <string name="recent_registrations">Recent registrations</string>
+    <string name="recent_student_meta">%1$s  •  %2$s</string>
+    <string name="logout">Log out</string>
+    <string name="home">Home</string>
+    <string name="students">Students</string>
+    <string name="register">Register</string>
+    <string name="back">Go back</string>
+    <string name="personal_information">Personal information</string>
+    <string name="academic_information">Academic information</string>
+    <string name="contact_information">Contact information</string>
+    <string name="full_name">Full name</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="other">Other</string>
+    <string name="date_of_birth">Date of birth</string>
+    <string name="phone_number">Phone number</string>
+    <string name="roll_number">Roll number</string>
+    <string name="department">Department</string>
+    <string name="semester">Semester</string>
+    <string name="admission_date">Admission date</string>
+    <string name="email_address">Email address</string>
+    <string name="home_address">Home address</string>
+    <string name="clear_form">Clear form</string>
+    <string name="edit_student">Edit student</string>
+    <string name="save_changes">Save changes</string>
+    <string name="cancel">Cancel</string>
+    <string name="student_records">Student records</string>
+    <string name="sort_students">Sort students</string>
+    <string name="search_students">Search name or roll number</string>
+    <string name="sort_a_z">A–Z</string>
+    <string name="sort_recent">Recent</string>
+    <string name="no_students">No students match your search. Try another name or department.</string>
+    <string name="all_departments">All departments</string>
+    <string name="student_department_semester">%1$s  •  Semester %2$d</string>
+    <string name="student_card_accessibility">%1$s, roll number %2$s. Open student details.</string>
+    <string name="semester_value">Semester %1$d</string>
+    <string name="delete_student">Delete student</string>
+    <string name="delete_student_title">Delete student?</string>
+    <string name="delete_student_message">This permanently deletes the student authentication account and associated records. This action cannot be undone.</string>
+    <string name="delete">Delete</string>
+    <string name="registration_success">Student registered successfully.</string>
+    <string name="update_success">Student information updated.</string>
+    <string-array name="departments">
+        <item>Select department</item>
+        <item>Computer Science</item>
+        <item>Software Engineering</item>
+        <item>Information Technology</item>
+    </string-array>
+    <string-array name="semesters">
+        <item>Select semester</item>
+        <item>1</item><item>2</item><item>3</item><item>4</item>
+        <item>5</item><item>6</item><item>7</item><item>8</item>
+        <item>9</item><item>10</item><item>11</item><item>12</item>
+        <item>13</item><item>14</item><item>15</item><item>16</item>
+    </string-array>
+    <string-array name="gender_options">
+        <item>Select gender (Optional)</item>
+        <item>@string/male</item>
+        <item>@string/female</item>
+        <item>@string/other</item>
+    </string-array>
+    <string-array name="department_filters">
+        <item>All departments</item>
+        <item>Computer Science</item>
+        <item>Software Engineering</item>
+        <item>Information Technology</item>
+    </string-array>
+</resources>

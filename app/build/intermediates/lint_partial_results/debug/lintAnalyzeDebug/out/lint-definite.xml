@@ -1,0 +1,2785 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.6.0" type="incidents">
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;StudentHub&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_about.xml"
+            line="16"
+            column="13"
+            startOffset="1494"
+            endLine="16"
+            endColumn="38"
+            endOffset="1519"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Frequently Asked Questions&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_faq.xml"
+            line="32"
+            column="17"
+            startOffset="1351"
+            endLine="32"
+            endColumn="58"
+            endOffset="1392"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;How do I register as a student?&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_faq.xml"
+            line="64"
+            column="25"
+            startOffset="2885"
+            endLine="64"
+            endColumn="71"
+            endOffset="2931"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Open the Login screen and select Create Student Account. Enter the required details, submit the form, and your application will begin with PENDING status.&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_faq.xml"
+            line="74"
+            column="25"
+            startOffset="3462"
+            endLine="74"
+            endColumn="194"
+            endOffset="3631"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;How can I check my application status?&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_faq.xml"
+            line="101"
+            column="25"
+            startOffset="5004"
+            endLine="101"
+            endColumn="78"
+            endOffset="5057"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Log in with your student account. PENDING applications open the review screen, APPROVED applications open the Student Dashboard, and REJECTED applications show the rejection reason.&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_faq.xml"
+            line="111"
+            column="25"
+            startOffset="5588"
+            endLine="111"
+            endColumn="221"
+            endOffset="5784"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Can I edit or delete my student profile?&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_faq.xml"
+            line="138"
+            column="25"
+            startOffset="7157"
+            endLine="138"
+            endColumn="80"
+            endOffset="7212"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;You can edit permitted profile details from Student Profile or Settings. Delete Account is available from Settings and requires confirmation.&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_faq.xml"
+            line="148"
+            column="25"
+            startOffset="7743"
+            endLine="148"
+            endColumn="181"
+            endOffset="7899"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Does StudentHub store data permanently?&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_faq.xml"
+            line="175"
+            column="25"
+            startOffset="9272"
+            endLine="175"
+            endColumn="79"
+            endOffset="9326"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;No. StudentHub stores registered student records in the configured Supabase project. New applications remain Pending until an authorized administrator reviews them.&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_faq.xml"
+            line="185"
+            column="25"
+            startOffset="9857"
+            endLine="185"
+            endColumn="204"
+            endOffset="10036"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;How do I change the app theme?&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_faq.xml"
+            line="211"
+            column="25"
+            startOffset="11344"
+            endLine="211"
+            endColumn="70"
+            endOffset="11389"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Open Settings and choose Light Mode, Dark Mode, or System Default. The selected appearance applies throughout the app.&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_faq.xml"
+            line="221"
+            column="25"
+            startOffset="11920"
+            endLine="221"
+            endColumn="158"
+            endOffset="12053"/>
+    </incident>
+
+    <incident
+        id="DisableBaselineAlignment"
+        severity="warning"
+        message="Set `android:baselineAligned=&quot;false&quot;` on this element for better performance">
+        <fix-attribute
+            description="Set baselineAligned=&quot;false&quot;"
+            robot="true"
+            independent="true"
+            namespace="http://schemas.android.com/apk/res/android"
+            attribute="baselineAligned"
+            value="false"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="23"
+            column="14"
+            startOffset="816"
+            endLine="23"
+            endColumn="26"
+            endOffset="828"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Pending&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="160"
+            column="29"
+            startOffset="7412"
+            endLine="160"
+            endColumn="51"
+            endOffset="7434"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Approved&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="196"
+            column="29"
+            startOffset="9237"
+            endLine="196"
+            endColumn="52"
+            endOffset="9260"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Rejected applications&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="232"
+            column="25"
+            startOffset="10951"
+            endLine="232"
+            endColumn="61"
+            endOffset="10987"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Pending applications&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="251"
+            column="21"
+            startOffset="11884"
+            endLine="251"
+            endColumn="56"
+            endOffset="11919"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Reports&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="283"
+            column="21"
+            startOffset="13525"
+            endLine="283"
+            endColumn="43"
+            endOffset="13547"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Notifications&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="296"
+            column="21"
+            startOffset="14226"
+            endLine="296"
+            endColumn="49"
+            endOffset="14254"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Settings&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="316"
+            column="21"
+            startOffset="15203"
+            endLine="316"
+            endColumn="44"
+            endOffset="15226"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Help&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="329"
+            column="21"
+            startOffset="15896"
+            endLine="329"
+            endColumn="40"
+            endOffset="15915"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Notifications&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_notifications.xml"
+            line="10"
+            column="13"
+            startOffset="976"
+            endLine="10"
+            endColumn="41"
+            endOffset="1004"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Mark all read&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_notifications.xml"
+            line="12"
+            column="93"
+            startOffset="1332"
+            endLine="12"
+            endColumn="121"
+            endOffset="1360"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;No notifications&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_notifications.xml"
+            line="15"
+            column="34"
+            startOffset="1611"
+            endLine="15"
+            endColumn="65"
+            endOffset="1642"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;PENDING&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_pending.xml"
+            line="13"
+            column="13"
+            startOffset="1138"
+            endLine="13"
+            endColumn="35"
+            endOffset="1160"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Your Application is Under Review&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_pending.xml"
+            line="15"
+            column="38"
+            startOffset="1418"
+            endLine="15"
+            endColumn="85"
+            endOffset="1465"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;The administration is reviewing your application. Check again after a decision has been made.&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_pending.xml"
+            line="30"
+            column="38"
+            startOffset="3114"
+            endLine="30"
+            endColumn="146"
+            endOffset="3222"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Check Status&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_pending.xml"
+            line="34"
+            column="50"
+            startOffset="3589"
+            endLine="34"
+            endColumn="77"
+            endOffset="3616"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Privacy Policy&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_privacy_policy.xml"
+            line="10"
+            column="13"
+            startOffset="970"
+            endLine="10"
+            endColumn="42"
+            endOffset="999"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Student Profile&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_profile.xml"
+            line="11"
+            column="17"
+            startOffset="1115"
+            endLine="11"
+            endColumn="47"
+            endOffset="1145"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Edit Profile&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_profile.xml"
+            line="41"
+            column="50"
+            startOffset="5051"
+            endLine="41"
+            endColumn="77"
+            endOffset="5078"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Complete the essential details&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_register_student.xml"
+            line="50"
+            column="17"
+            startOffset="2040"
+            endLine="50"
+            endColumn="62"
+            endOffset="2085"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Account details&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_register_student.xml"
+            line="222"
+            column="17"
+            startOffset="10716"
+            endLine="222"
+            endColumn="47"
+            endOffset="10746"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Username&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_register_student.xml"
+            line="246"
+            column="25"
+            startOffset="11832"
+            endLine="246"
+            endColumn="48"
+            endOffset="11855"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Confirm Password&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_register_student.xml"
+            line="294"
+            column="25"
+            startOffset="14764"
+            endLine="294"
+            endColumn="56"
+            endOffset="14795"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Submit Application&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_register_student.xml"
+            line="363"
+            column="17"
+            startOffset="18178"
+            endLine="363"
+            endColumn="50"
+            endOffset="18211"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;REJECTED&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_rejected.xml"
+            line="12"
+            column="9"
+            startOffset="930"
+            endLine="12"
+            endColumn="32"
+            endOffset="953"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Application Not Approved&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_rejected.xml"
+            line="14"
+            column="34"
+            startOffset="1203"
+            endLine="14"
+            endColumn="73"
+            endOffset="1242"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Please contact the administration or submit corrected information.&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_rejected.xml"
+            line="23"
+            column="42"
+            startOffset="2283"
+            endLine="23"
+            endColumn="123"
+            endOffset="2364"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Reports and Statistics&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_reports.xml"
+            line="11"
+            column="17"
+            startOffset="1115"
+            endLine="11"
+            endColumn="54"
+            endOffset="1152"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Settings&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_settings.xml"
+            line="11"
+            column="17"
+            startOffset="1115"
+            endLine="11"
+            endColumn="40"
+            endOffset="1138"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Appearance&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_settings.xml"
+            line="14"
+            column="13"
+            startOffset="1397"
+            endLine="14"
+            endColumn="38"
+            endOffset="1422"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Light Mode&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_settings.xml"
+            line="19"
+            column="172"
+            startOffset="2209"
+            endLine="19"
+            endColumn="197"
+            endOffset="2234"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Dark Mode&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_settings.xml"
+            line="20"
+            column="171"
+            startOffset="2448"
+            endLine="20"
+            endColumn="195"
+            endOffset="2472"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;System Default&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_settings.xml"
+            line="21"
+            column="173"
+            startOffset="2688"
+            endLine="21"
+            endColumn="202"
+            endOffset="2717"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Account&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_settings.xml"
+            line="25"
+            column="13"
+            startOffset="2999"
+            endLine="25"
+            endColumn="35"
+            endOffset="3021"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Edit Profile&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_settings.xml"
+            line="28"
+            column="13"
+            startOffset="3416"
+            endLine="28"
+            endColumn="40"
+            endOffset="3443"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Privacy Policy&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_settings.xml"
+            line="31"
+            column="13"
+            startOffset="3878"
+            endLine="31"
+            endColumn="42"
+            endOffset="3907"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Help and Support&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_settings.xml"
+            line="34"
+            column="13"
+            startOffset="4342"
+            endLine="34"
+            endColumn="44"
+            endOffset="4373"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Frequently Asked Questions&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_settings.xml"
+            line="37"
+            column="13"
+            startOffset="4807"
+            endLine="37"
+            endColumn="54"
+            endOffset="4848"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;About StudentHub&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_settings.xml"
+            line="40"
+            column="13"
+            startOffset="5284"
+            endLine="40"
+            endColumn="44"
+            endOffset="5315"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Delete Account&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_settings.xml"
+            line="46"
+            column="13"
+            startOffset="6168"
+            endLine="46"
+            endColumn="42"
+            endOffset="6197"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Welcome&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_student_dashboard.xml"
+            line="13"
+            column="100"
+            startOffset="905"
+            endLine="13"
+            endColumn="122"
+            endOffset="927"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;APPROVED&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_student_dashboard.xml"
+            line="28"
+            column="100"
+            startOffset="2432"
+            endLine="28"
+            endColumn="123"
+            endOffset="2455"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;My Profile&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_student_dashboard.xml"
+            line="37"
+            column="13"
+            startOffset="3348"
+            endLine="37"
+            endColumn="38"
+            endOffset="3373"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Edit Profile&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_student_dashboard.xml"
+            line="55"
+            column="50"
+            startOffset="5410"
+            endLine="55"
+            endColumn="77"
+            endOffset="5437"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Profile&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_student_dashboard.xml"
+            line="62"
+            column="17"
+            startOffset="6089"
+            endLine="62"
+            endColumn="39"
+            endOffset="6111"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Application&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_student_dashboard.xml"
+            line="66"
+            column="17"
+            startOffset="6598"
+            endLine="66"
+            endColumn="43"
+            endOffset="6624"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Notifications&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_student_dashboard.xml"
+            line="73"
+            column="17"
+            startOffset="7323"
+            endLine="73"
+            endColumn="45"
+            endOffset="7351"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Settings&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_student_dashboard.xml"
+            line="77"
+            column="17"
+            startOffset="7838"
+            endLine="77"
+            endColumn="40"
+            endOffset="7861"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Student details&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_student_details.xml"
+            line="30"
+            column="13"
+            startOffset="1197"
+            endLine="30"
+            endColumn="43"
+            endOffset="1227"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Approve&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_student_details.xml"
+            line="334"
+            column="17"
+            startOffset="14625"
+            endLine="334"
+            endColumn="39"
+            endOffset="14647"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Reject&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_student_details.xml"
+            line="346"
+            column="17"
+            startOffset="15222"
+            endLine="346"
+            endColumn="38"
+            endOffset="15243"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableTopCompat` instead of `android:drawableTop`">
+        <fix-composite
+            description="Use app namespace instead of android">
+            <fix-attribute
+                description="Set drawableTopCompat=&quot;@drawable/ic_home&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableTopCompat"
+                value="@drawable/ic_home"/>
+            <fix-attribute
+                description="Delete drawableTop"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableTop"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/view_bottom_navigation.xml"
+            line="26"
+            column="13"
+            startOffset="901"
+            endLine="26"
+            endColumn="52"
+            endOffset="940"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableTopCompat` instead of `android:drawableTop`">
+        <fix-composite
+            description="Use app namespace instead of android">
+            <fix-attribute
+                description="Set drawableTopCompat=&quot;@drawable/ic_students&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableTopCompat"
+                value="@drawable/ic_students"/>
+            <fix-attribute
+                description="Delete drawableTop"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableTop"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/view_bottom_navigation.xml"
+            line="36"
+            column="13"
+            startOffset="1314"
+            endLine="36"
+            endColumn="56"
+            endOffset="1357"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableTopCompat` instead of `android:drawableTop`">
+        <fix-composite
+            description="Use app namespace instead of android">
+            <fix-attribute
+                description="Set drawableTopCompat=&quot;@drawable/ic_add&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableTopCompat"
+                value="@drawable/ic_add"/>
+            <fix-attribute
+                description="Delete drawableTop"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableTop"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/view_bottom_navigation.xml"
+            line="46"
+            column="13"
+            startOffset="1735"
+            endLine="46"
+            endColumn="51"
+            endOffset="1773"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="13"
+            column="34"
+            startOffset="520"
+            endLine="34"
+            endColumn="4"
+            endOffset="1288"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="14"
+            column="1"
+            startOffset="524"
+            endLine="14"
+            endColumn="200"
+            endOffset="723"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="16"
+            column="1"
+            startOffset="725"
+            endLine="16"
+            endColumn="8"
+            endOffset="732"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="17"
+            column="1"
+            startOffset="733"
+            endLine="17"
+            endColumn="85"
+            endOffset="817"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="19"
+            column="1"
+            startOffset="819"
+            endLine="19"
+            endColumn="14"
+            endOffset="832"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="20"
+            column="1"
+            startOffset="833"
+            endLine="20"
+            endColumn="46"
+            endOffset="878"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="21"
+            column="1"
+            startOffset="879"
+            endLine="21"
+            endColumn="27"
+            endOffset="905"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="22"
+            column="1"
+            startOffset="906"
+            endLine="22"
+            endColumn="19"
+            endOffset="924"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="23"
+            column="1"
+            startOffset="925"
+            endLine="23"
+            endColumn="28"
+            endOffset="952"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="24"
+            column="1"
+            startOffset="953"
+            endLine="24"
+            endColumn="20"
+            endOffset="972"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="26"
+            column="1"
+            startOffset="974"
+            endLine="26"
+            endColumn="6"
+            endOffset="979"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="27"
+            column="1"
+            startOffset="980"
+            endLine="27"
+            endColumn="114"
+            endOffset="1093"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="29"
+            column="1"
+            startOffset="1095"
+            endLine="29"
+            endColumn="8"
+            endOffset="1102"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="32"
+            column="1"
+            startOffset="1108"
+            endLine="32"
+            endColumn="21"
+            endOffset="1128"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/AboutActivity.kt"
+            line="33"
+            column="1"
+            startOffset="1129"
+            endLine="33"
+            endColumn="156"
+            endOffset="1284"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/LoginActivity.kt"
+            line="35"
+            column="54"
+            startOffset="1655"
+            endLine="35"
+            endColumn="120"
+            endOffset="1721"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableApis"
+        severity="warning"
+        message="Use `TextViewCompat.setCompoundDrawableTintList()`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/MainActivity.kt"
+            line="37"
+            column="9"
+            startOffset="1723"
+            endLine="37"
+            endColumn="160"
+            endOffset="1874"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableApis"
+        severity="warning"
+        message="Use `TextViewCompat.setCompoundDrawableTintList()`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/MainActivity.kt"
+            line="38"
+            column="9"
+            startOffset="1883"
+            endLine="38"
+            endColumn="174"
+            endOffset="2048"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableApis"
+        severity="warning"
+        message="Use `TextViewCompat.setCompoundDrawableTintList()`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/MainActivity.kt"
+            line="39"
+            column="9"
+            startOffset="2057"
+            endLine="39"
+            endColumn="174"
+            endOffset="2222"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Number formatting does not take into account locale settings. Consider using `String.format` instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/MainActivity.kt"
+            line="72"
+            column="46"
+            startOffset="3829"
+            endLine="72"
+            endColumn="70"
+            endOffset="3853"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Number formatting does not take into account locale settings. Consider using `String.format` instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/MainActivity.kt"
+            line="73"
+            column="48"
+            startOffset="3901"
+            endLine="73"
+            endColumn="116"
+            endOffset="3969"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Number formatting does not take into account locale settings. Consider using `String.format` instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/MainActivity.kt"
+            line="74"
+            column="52"
+            startOffset="4021"
+            endLine="74"
+            endColumn="121"
+            endOffset="4090"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Number formatting does not take into account locale settings. Consider using `String.format` instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/MainActivity.kt"
+            line="75"
+            column="54"
+            startOffset="4144"
+            endLine="75"
+            endColumn="123"
+            endOffset="4213"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/MainActivity.kt"
+            line="85"
+            column="39"
+            startOffset="4794"
+            endLine="85"
+            endColumn="94"
+            endOffset="4849"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/MainActivity.kt"
+            line="85"
+            column="40"
+            startOffset="4795"
+            endLine="85"
+            endColumn="52"
+            endOffset="4807"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/NotificationsActivity.kt"
+            line="74"
+            column="13"
+            startOffset="3087"
+            endLine="74"
+            endColumn="35"
+            endOffset="3109"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PendingActivity.kt"
+            line="37"
+            column="56"
+            startOffset="1764"
+            endLine="37"
+            endColumn="98"
+            endOffset="1806"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PendingActivity.kt"
+            line="37"
+            column="76"
+            startOffset="1784"
+            endLine="37"
+            endColumn="97"
+            endOffset="1805"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PendingActivity.kt"
+            line="54"
+            column="46"
+            startOffset="2575"
+            endLine="54"
+            endColumn="81"
+            endOffset="2610"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PendingActivity.kt"
+            line="54"
+            column="47"
+            startOffset="2576"
+            endLine="54"
+            endColumn="59"
+            endOffset="2588"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PendingActivity.kt"
+            line="55"
+            column="48"
+            startOffset="2658"
+            endLine="55"
+            endColumn="89"
+            endOffset="2699"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PendingActivity.kt"
+            line="55"
+            column="49"
+            startOffset="2659"
+            endLine="55"
+            endColumn="61"
+            endOffset="2671"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="13"
+            column="35"
+            startOffset="545"
+            endLine="43"
+            endColumn="4"
+            endOffset="2126"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="14"
+            column="1"
+            startOffset="549"
+            endLine="14"
+            endColumn="13"
+            endOffset="561"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="15"
+            column="1"
+            startOffset="562"
+            endLine="15"
+            endColumn="122"
+            endOffset="683"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="17"
+            column="1"
+            startOffset="685"
+            endLine="17"
+            endColumn="22"
+            endOffset="706"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="18"
+            column="1"
+            startOffset="707"
+            endLine="18"
+            endColumn="173"
+            endOffset="879"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="20"
+            column="1"
+            startOffset="881"
+            endLine="20"
+            endColumn="23"
+            endOffset="903"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="21"
+            column="1"
+            startOffset="904"
+            endLine="21"
+            endColumn="99"
+            endOffset="1002"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="23"
+            column="1"
+            startOffset="1004"
+            endLine="23"
+            endColumn="11"
+            endOffset="1014"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="24"
+            column="1"
+            startOffset="1015"
+            endLine="24"
+            endColumn="205"
+            endOffset="1219"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="26"
+            column="1"
+            startOffset="1221"
+            endLine="26"
+            endColumn="13"
+            endOffset="1233"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="27"
+            column="1"
+            startOffset="1234"
+            endLine="27"
+            endColumn="176"
+            endOffset="1409"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="29"
+            column="1"
+            startOffset="1411"
+            endLine="29"
+            endColumn="20"
+            endOffset="1430"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="30"
+            column="1"
+            startOffset="1431"
+            endLine="30"
+            endColumn="184"
+            endOffset="1614"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="32"
+            column="1"
+            startOffset="1616"
+            endLine="32"
+            endColumn="13"
+            endOffset="1628"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="33"
+            column="1"
+            startOffset="1629"
+            endLine="33"
+            endColumn="143"
+            endOffset="1771"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="35"
+            column="1"
+            startOffset="1773"
+            endLine="35"
+            endColumn="17"
+            endOffset="1789"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="36"
+            column="1"
+            startOffset="1790"
+            endLine="36"
+            endColumn="138"
+            endOffset="1927"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="38"
+            column="1"
+            startOffset="1929"
+            endLine="38"
+            endColumn="15"
+            endOffset="1943"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="39"
+            column="1"
+            startOffset="1944"
+            endLine="39"
+            endColumn="57"
+            endOffset="2000"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="41"
+            column="1"
+            startOffset="2002"
+            endLine="41"
+            endColumn="20"
+            endOffset="2021"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/PrivacyPolicyActivity.kt"
+            line="42"
+            column="1"
+            startOffset="2022"
+            endLine="42"
+            endColumn="101"
+            endOffset="2122"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/RejectedActivity.kt"
+            line="25"
+            column="21"
+            startOffset="1067"
+            endLine="25"
+            endColumn="126"
+            endOffset="1172"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/RejectedActivity.kt"
+            line="25"
+            column="22"
+            startOffset="1068"
+            endLine="25"
+            endColumn="30"
+            endOffset="1076"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/ReportsActivity.kt"
+            line="25"
+            column="21"
+            startOffset="1149"
+            endLine="25"
+            endColumn="118"
+            endOffset="1246"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/ReportsActivity.kt"
+            line="25"
+            column="22"
+            startOffset="1150"
+            endLine="25"
+            endColumn="40"
+            endOffset="1168"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/ReportsActivity.kt"
+            line="25"
+            column="58"
+            startOffset="1186"
+            endLine="25"
+            endColumn="67"
+            endOffset="1195"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/ReportsActivity.kt"
+            line="25"
+            column="77"
+            startOffset="1205"
+            endLine="25"
+            endColumn="87"
+            endOffset="1215"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/ReportsActivity.kt"
+            line="25"
+            column="98"
+            startOffset="1226"
+            endLine="25"
+            endColumn="108"
+            endOffset="1236"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/ReportsActivity.kt"
+            line="26"
+            column="53"
+            startOffset="1299"
+            endLine="27"
+            endColumn="119"
+            endOffset="1435"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/ReportsActivity.kt"
+            line="26"
+            column="54"
+            startOffset="1300"
+            endLine="26"
+            endColumn="67"
+            endOffset="1313"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/ReportsActivity.kt"
+            line="28"
+            column="51"
+            startOffset="1486"
+            endLine="29"
+            endColumn="141"
+            endOffset="1657"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/ReportsActivity.kt"
+            line="28"
+            column="52"
+            startOffset="1487"
+            endLine="28"
+            endColumn="78"
+            endOffset="1513"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/ReportsActivity.kt"
+            line="31"
+            column="21"
+            startOffset="1721"
+            endLine="31"
+            endColumn="98"
+            endOffset="1798"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/ReportsActivity.kt"
+            line="31"
+            column="22"
+            startOffset="1722"
+            endLine="31"
+            endColumn="40"
+            endOffset="1740"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/ReportsActivity.kt"
+            line="31"
+            column="49"
+            startOffset="1749"
+            endLine="31"
+            endColumn="58"
+            endOffset="1758"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/ReportsActivity.kt"
+            line="31"
+            column="60"
+            startOffset="1760"
+            endLine="31"
+            endColumn="79"
+            endOffset="1779"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/ReportsActivity.kt"
+            line="31"
+            column="88"
+            startOffset="1788"
+            endLine="31"
+            endColumn="97"
+            endOffset="1797"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentDashboardActivity.kt"
+            line="72"
+            column="46"
+            startOffset="3117"
+            endLine="72"
+            endColumn="81"
+            endOffset="3152"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentDashboardActivity.kt"
+            line="72"
+            column="47"
+            startOffset="3118"
+            endLine="72"
+            endColumn="59"
+            endOffset="3130"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentDashboardActivity.kt"
+            line="73"
+            column="54"
+            startOffset="3206"
+            endLine="73"
+            endColumn="108"
+            endOffset="3260"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentDashboardActivity.kt"
+            line="73"
+            column="76"
+            startOffset="3228"
+            endLine="73"
+            endColumn="88"
+            endOffset="3240"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentDashboardActivity.kt"
+            line="74"
+            column="51"
+            startOffset="3311"
+            endLine="74"
+            endColumn="80"
+            endOffset="3340"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentDashboardActivity.kt"
+            line="74"
+            column="52"
+            startOffset="3312"
+            endLine="74"
+            endColumn="61"
+            endOffset="3321"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentDashboardActivity.kt"
+            line="75"
+            column="52"
+            startOffset="3392"
+            endLine="75"
+            endColumn="83"
+            endOffset="3423"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentDashboardActivity.kt"
+            line="75"
+            column="53"
+            startOffset="3393"
+            endLine="75"
+            endColumn="63"
+            endOffset="3403"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentDashboardActivity.kt"
+            line="76"
+            column="49"
+            startOffset="3472"
+            endLine="76"
+            endColumn="74"
+            endOffset="3497"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentDashboardActivity.kt"
+            line="76"
+            column="50"
+            startOffset="3473"
+            endLine="76"
+            endColumn="57"
+            endOffset="3480"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentDashboardActivity.kt"
+            line="77"
+            column="49"
+            startOffset="3546"
+            endLine="77"
+            endColumn="80"
+            endOffset="3577"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentDashboardActivity.kt"
+            line="77"
+            column="50"
+            startOffset="3547"
+            endLine="77"
+            endColumn="57"
+            endOffset="3554"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentDetailsActivity.kt"
+            line="91"
+            column="35"
+            startOffset="3963"
+            endLine="91"
+            endColumn="74"
+            endOffset="4002"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentDetailsActivity.kt"
+            line="91"
+            column="36"
+            startOffset="3964"
+            endLine="91"
+            endColumn="56"
+            endOffset="3984"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableApis"
+        severity="warning"
+        message="Use `TextViewCompat.setCompoundDrawableTintList()`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentListActivity.kt"
+            line="81"
+            column="9"
+            startOffset="4131"
+            endLine="81"
+            endColumn="141"
+            endOffset="4263"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableApis"
+        severity="warning"
+        message="Use `TextViewCompat.setCompoundDrawableTintList()`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentListActivity.kt"
+            line="82"
+            column="9"
+            startOffset="4272"
+            endLine="82"
+            endColumn="147"
+            endOffset="4410"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableApis"
+        severity="warning"
+        message="Use `TextViewCompat.setCompoundDrawableTintList()`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentListActivity.kt"
+            line="83"
+            column="9"
+            startOffset="4419"
+            endLine="83"
+            endColumn="151"
+            endOffset="4561"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="46"
+            column="46"
+            startOffset="1859"
+            endLine="46"
+            endColumn="81"
+            endOffset="1894"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="46"
+            column="47"
+            startOffset="1860"
+            endLine="46"
+            endColumn="59"
+            endOffset="1872"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="47"
+            column="49"
+            startOffset="1943"
+            endLine="47"
+            endColumn="74"
+            endOffset="1968"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="47"
+            column="50"
+            startOffset="1944"
+            endLine="47"
+            endColumn="57"
+            endOffset="1951"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="48"
+            column="49"
+            startOffset="2017"
+            endLine="48"
+            endColumn="80"
+            endOffset="2048"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="48"
+            column="50"
+            startOffset="2018"
+            endLine="48"
+            endColumn="57"
+            endOffset="2025"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="49"
+            column="54"
+            startOffset="2102"
+            endLine="49"
+            endColumn="89"
+            endOffset="2137"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="49"
+            column="55"
+            startOffset="2103"
+            endLine="49"
+            endColumn="67"
+            endOffset="2115"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="50"
+            column="51"
+            startOffset="2188"
+            endLine="50"
+            endColumn="80"
+            endOffset="2217"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="50"
+            column="52"
+            startOffset="2189"
+            endLine="50"
+            endColumn="61"
+            endOffset="2198"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="51"
+            column="52"
+            startOffset="2269"
+            endLine="51"
+            endColumn="83"
+            endOffset="2300"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="51"
+            column="53"
+            startOffset="2270"
+            endLine="51"
+            endColumn="63"
+            endOffset="2280"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="52"
+            column="52"
+            startOffset="2352"
+            endLine="52"
+            endColumn="83"
+            endOffset="2383"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="52"
+            column="53"
+            startOffset="2353"
+            endLine="52"
+            endColumn="63"
+            endOffset="2363"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="53"
+            column="50"
+            startOffset="2433"
+            endLine="53"
+            endColumn="77"
+            endOffset="2460"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/activities/StudentProfileActivity.kt"
+            line="53"
+            column="51"
+            startOffset="2434"
+            endLine="53"
+            endColumn="59"
+            endOffset="2442"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/adapters/StudentAdapter.kt"
+            line="18"
+            column="9"
+            startOffset="586"
+            endLine="18"
+            endColumn="31"
+            endOffset="608"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/adapters/StudentAdapter.kt"
+            line="41"
+            column="17"
+            startOffset="1577"
+            endLine="41"
+            endColumn="91"
+            endOffset="1651"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/studenthub/adapters/StudentAdapter.kt"
+            line="41"
+            column="39"
+            startOffset="1599"
+            endLine="41"
+            endColumn="51"
+            endOffset="1611"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.appcompat:appcompat than 1.7.0 is available: 1.8.0">
+        <fix-replace
+            description="Change to 1.8.0"
+            family="Update versions"
+            oldString="1.7.0"
+            replacement="1.8.0"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="45"
+            column="20"
+            startOffset="1314"
+            endLine="45"
+            endColumn="56"
+            endOffset="1350"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.core:core-ktx than 1.13.1 is available: 1.19.1">
+        <fix-replace
+            description="Change to 1.19.1"
+            family="Update versions"
+            oldString="1.13.1"
+            replacement="1.19.1"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="46"
+            column="20"
+            startOffset="1371"
+            endLine="46"
+            endColumn="51"
+            endOffset="1402"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.recyclerview:recyclerview than 1.3.2 is available: 1.4.0">
+        <fix-replace
+            description="Change to 1.4.0"
+            family="Update versions"
+            oldString="1.3.2"
+            replacement="1.4.0"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="47"
+            column="20"
+            startOffset="1423"
+            endLine="47"
+            endColumn="62"
+            endOffset="1465"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.android.material:material than 1.12.0 is available: 1.14.0">
+        <fix-replace
+            description="Change to 1.14.0"
+            family="Update versions"
+            oldString="1.12.0"
+            replacement="1.14.0"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="48"
+            column="20"
+            startOffset="1486"
+            endLine="48"
+            endColumn="65"
+            endOffset="1531"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.7 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.8.7"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="55"
+            column="20"
+            startOffset="1950"
+            endLine="55"
+            endColumn="68"
+            endOffset="1998"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.android.tools:desugar_jdk_libs than 2.1.4 is available: 2.1.5">
+        <fix-replace
+            description="Change to 2.1.5"
+            family="Update versions"
+            oldString="2.1.4"
+            replacement="2.1.5"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="56"
+            column="27"
+            startOffset="2026"
+            endLine="56"
+            endColumn="69"
+            endOffset="2068"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_about.xml"
+            line="4"
+            column="5"
+            startOffset="239"
+            endLine="4"
+            endColumn="43"
+            endOffset="277"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_faq.xml"
+            line="5"
+            column="5"
+            startOffset="216"
+            endLine="5"
+            endColumn="43"
+            endOffset="254"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_help.xml"
+            line="3"
+            column="78"
+            startOffset="206"
+            endLine="3"
+            endColumn="116"
+            endOffset="244"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="5"
+            column="5"
+            startOffset="218"
+            endLine="5"
+            endColumn="43"
+            endOffset="256"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_notifications.xml"
+            line="4"
+            column="36"
+            startOffset="244"
+            endLine="4"
+            endColumn="74"
+            endOffset="282"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_pending.xml"
+            line="4"
+            column="5"
+            startOffset="211"
+            endLine="4"
+            endColumn="43"
+            endOffset="249"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_privacy_policy.xml"
+            line="4"
+            column="5"
+            startOffset="239"
+            endLine="4"
+            endColumn="43"
+            endOffset="277"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_profile.xml"
+            line="4"
+            column="5"
+            startOffset="211"
+            endLine="4"
+            endColumn="43"
+            endOffset="249"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_register_student.xml"
+            line="5"
+            column="5"
+            startOffset="218"
+            endLine="5"
+            endColumn="43"
+            endOffset="256"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_rejected.xml"
+            line="5"
+            column="5"
+            startOffset="321"
+            endLine="5"
+            endColumn="43"
+            endOffset="359"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_reports.xml"
+            line="3"
+            column="78"
+            startOffset="206"
+            endLine="3"
+            endColumn="116"
+            endOffset="244"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_settings.xml"
+            line="4"
+            column="5"
+            startOffset="211"
+            endLine="4"
+            endColumn="43"
+            endOffset="249"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_student_dashboard.xml"
+            line="5"
+            column="5"
+            startOffset="216"
+            endLine="5"
+            endColumn="43"
+            endOffset="254"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_student_details.xml"
+            line="5"
+            column="5"
+            startOffset="218"
+            endLine="5"
+            endColumn="43"
+            endOffset="256"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/background` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_student_list.xml"
+            line="5"
+            column="5"
+            startOffset="218"
+            endLine="5"
+            endColumn="43"
+            endOffset="256"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/surface` with a theme that also paints a background (inferred theme is `@style/Theme.StudentHub`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/view_bottom_navigation.xml"
+            line="4"
+            column="5"
+            startOffset="161"
+            endLine="4"
+            endColumn="40"
+            endOffset="196"/>
+    </incident>
+
+</incidents>

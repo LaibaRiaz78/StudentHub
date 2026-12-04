@@ -1,0 +1,206 @@
+[
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_pending.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_pending.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_reports.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_reports.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/drawable_bg_card.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_login.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_student_list.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_student_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_item_student.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\item_student.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_pending.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_pending.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_privacy_policy.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_privacy_policy.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_student_details.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_student_details.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_reports.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_reports.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/drawable_bg_department_badge.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/drawable/bg_department_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_view_bottom_navigation.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\view_bottom_navigation.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_student_list.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_student_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_privacy_policy.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_privacy_policy.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\drawable_bg_avatar.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\drawable\\bg_avatar.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_main.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\drawable_ic_studenthub.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\drawable\\ic_studenthub.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_register_student.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_register_student.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_student_details.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_student_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_edit_student.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_edit_student.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_help.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_help.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_help.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_help.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_about.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_about.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_rejected.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_rejected.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/drawable_bg_logo_circle.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/drawable/bg_logo_circle.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_splash.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_item_recent_student.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\item_recent_student.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_register_student.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_register_student.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_settings.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_notifications.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_notifications.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_profile.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/drawable_bg_login_gradient.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/drawable/bg_login_gradient.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_item_student.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/item_student.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/drawable_bg_filter_chip.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/drawable/bg_filter_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_student_dashboard.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_student_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_notifications.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_item_notification.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\item_notification.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_view_bottom_navigation.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/view_bottom_navigation.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_student_dashboard.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_student_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\layout_activity_about.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\layout\\activity_about.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_activity_rejected.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/activity_rejected.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\drawable_ic_arrow_right.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\drawable\\ic_arrow_right.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/layout_item_recent_student.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/layout/item_recent_student.xml"
+    },
+    {
+        "merged": "com.example.studenthub.app-release-32:/drawable_bg_dashboard_gradient.xml.flat",
+        "source": "com.example.studenthub.app-main-33:/drawable/bg_dashboard_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-release-32:\\drawable_bg_logo_badge.xml.flat",
+        "source": "C:\\Users\\Usama Riaz\\.gradle\\daemon\\8.10.2\\com.example.studenthub.app-main-33:\\drawable\\bg_logo_badge.xml"
+    }
+]

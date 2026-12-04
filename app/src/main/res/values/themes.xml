@@ -1,0 +1,507 @@
+<resources>
+    <style name="Theme.StudentHub" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/brand_navy</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/on_background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/on_error</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorControlNormal">@color/text_secondary</item>
+        <item name="colorControlActivated">@color/primary</item>
+        <item name="colorControlHighlight">@color/light_blue</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.StudentHub.Display" parent="TextAppearance.MaterialComponents.Headline3">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+
+    <style name="TextAppearance.StudentHub.Headline" parent="TextAppearance.MaterialComponents.Headline4">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+
+    <style name="TextAppearance.StudentHub.Title" parent="TextAppearance.MaterialComponents.Headline5">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+
+    <style name="TextAppearance.StudentHub.SectionTitle" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+
+    <style name="TextAppearance.StudentHub.CardTitle" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+
+    <style name="TextAppearance.StudentHub.Body" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+
+    <style name="TextAppearance.StudentHub.BodyMedium" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+
+    <style name="TextAppearance.StudentHub.Label" parent="TextAppearance.MaterialComponents.Subtitle2">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+
+    <style name="TextAppearance.StudentHub.Caption" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.StudentHub.Helper" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.StudentHub.Error" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/error</item>
+    </style>
+
+    <style name="Widget.StudentHub.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="boxBackgroundColor">@color/surface</item>
+        <item name="boxBackgroundMode">outline</item>
+        <item name="boxStrokeColor">@color/input_box_stroke</item>
+        <item name="boxStrokeErrorColor">@color/error</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxCornerRadiusTopStart">@dimen/radius_12</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_12</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_12</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_12</item>
+        <item name="hintTextColor">@color/input_hint_text</item>
+        <item name="hintTextAppearance">@style/TextAppearance.StudentHub.Caption</item>
+        <item name="errorTextColor">@color/error</item>
+        <item name="errorTextAppearance">@style/TextAppearance.StudentHub.Error</item>
+        <item name="helperTextTextColor">@color/text_secondary</item>
+        <item name="helperTextTextAppearance">@style/TextAppearance.StudentHub.Helper</item>
+        <item name="counterTextColor">@color/text_secondary</item>
+        <item name="counterTextAppearance">@style/TextAppearance.StudentHub.Caption</item>
+        <item name="startIconTint">@color/input_hint_text</item>
+        <item name="endIconTint">@color/input_hint_text</item>
+    </style>
+
+    <style name="Widget.StudentHub.TextInputEditText" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/input_height</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
+        <item name="android:textColor">@color/input_text</item>
+        <item name="android:textColorHint">@color/input_hint_text</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <style name="Widget.StudentHub.SearchTextInputLayout" parent="Widget.StudentHub.TextInputLayout">
+        <item name="boxCornerRadiusTopStart">@dimen/radius_16</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_16</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_16</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_16</item>
+        <item name="startIconTint">@color/primary</item>
+    </style>
+
+    <style name="Widget.StudentHub.Spinner" parent="Widget.AppCompat.Spinner">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/input_height</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
+        <item name="android:popupBackground">@color/surface</item>
+        <item name="android:dropDownVerticalOffset">4dp</item>
+    </style>
+
+    <style name="Widget.StudentHub.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/button_primary_text</item>
+        <item name="backgroundTint">@color/button_primary_background</item>
+        <item name="strokeColor">@color/button_primary_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">@dimen/radius_12</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="rippleColor">@color/on_primary</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+
+    <style name="Widget.StudentHub.Button.Secondary" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/button_secondary_text</item>
+        <item name="backgroundTint">@color/button_secondary_background</item>
+        <item name="strokeColor">@color/button_secondary_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">@dimen/radius_12</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="rippleColor">@color/on_secondary</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+
+    <style name="Widget.StudentHub.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/button_outlined_text</item>
+        <item name="backgroundTint">@color/button_outlined_background</item>
+        <item name="strokeColor">@color/button_outlined_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">@dimen/radius_12</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="rippleColor">@color/primary</item>
+    </style>
+
+    <style name="Widget.StudentHub.Button.Destructive" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/button_destructive_text</item>
+        <item name="backgroundTint">@color/button_destructive_background</item>
+        <item name="strokeColor">@color/button_destructive_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">@dimen/radius_12</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="rippleColor">@color/on_error</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+
+    <style name="Widget.StudentHub.Button.Text" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/button_text_text</item>
+        <item name="backgroundTint">@color/button_text_background</item>
+        <item name="rippleColor">@color/button_text_ripple</item>
+        <item name="cornerRadius">@dimen/radius_12</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Widget.StudentHub.Card.Standard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">@dimen/radius_16</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/outline_variant</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="rippleColor">@color/primary</item>
+        <item name="contentPadding">@dimen/card_padding</item>
+    </style>
+
+    <style name="Widget.StudentHub.Card.Feature" parent="Widget.StudentHub.Card.Standard">
+        <item name="cardBackgroundColor">@color/surface_variant</item>
+        <item name="cardCornerRadius">@dimen/radius_24</item>
+        <item name="cardElevation">1dp</item>
+        <item name="strokeColor">@color/primary</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.StudentHub.Card.Compact" parent="Widget.StudentHub.Card.Standard">
+        <item name="cardCornerRadius">@dimen/radius_12</item>
+        <item name="contentPadding">@dimen/spacing_12</item>
+    </style>
+
+    <style name="Widget.StudentHub.Card.ListItem" parent="Widget.StudentHub.Card.Standard">
+        <item name="cardCornerRadius">@dimen/radius_12</item>
+        <item name="contentPadding">@dimen/spacing_12</item>
+        <item name="strokeColor">@color/outline_variant</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.StudentHub.Card.Details" parent="Widget.StudentHub.Card.Standard">
+        <item name="cardCornerRadius">@dimen/radius_16</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/outline_variant</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="contentPadding">@dimen/card_padding</item>
+    </style>
+
+    <style name="Widget.StudentHub.Feedback.Success" parent="android:Widget.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_feedback_success</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:paddingTop">@dimen/spacing_12</item>
+        <item name="android:paddingBottom">@dimen/spacing_12</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.BodyMedium</item>
+        <item name="android:textColor">@color/success_foreground</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+    </style>
+
+    <style name="Widget.StudentHub.Feedback.Error" parent="android:Widget.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_feedback_error</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:paddingTop">@dimen/spacing_12</item>
+        <item name="android:paddingBottom">@dimen/spacing_12</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.BodyMedium</item>
+        <item name="android:textColor">@color/error</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+    </style>
+
+    <style name="Widget.StudentHub.Feedback.Warning" parent="android:Widget.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_feedback_warning</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:paddingTop">@dimen/spacing_12</item>
+        <item name="android:paddingBottom">@dimen/spacing_12</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.BodyMedium</item>
+        <item name="android:textColor">@color/warning</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+    </style>
+
+    <style name="Widget.StudentHub.Feedback.Info" parent="android:Widget.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_feedback_info</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:paddingTop">@dimen/spacing_12</item>
+        <item name="android:paddingBottom">@dimen/spacing_12</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.BodyMedium</item>
+        <item name="android:textColor">@color/info</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+    </style>
+
+    <style name="Widget.StudentHub.Status.Pending" parent="android:Widget.TextView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_status_pending</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:paddingTop">@dimen/spacing_4</item>
+        <item name="android:paddingBottom">@dimen/spacing_4</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textColor">@color/warning</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Widget.StudentHub.Status.Approved" parent="android:Widget.TextView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_status_approved</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:paddingTop">@dimen/spacing_4</item>
+        <item name="android:paddingBottom">@dimen/spacing_4</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textColor">@color/success_foreground</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Widget.StudentHub.Status.Rejected" parent="android:Widget.TextView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_status_rejected</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:paddingTop">@dimen/spacing_4</item>
+        <item name="android:paddingBottom">@dimen/spacing_4</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textColor">@color/error</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Widget.StudentHub.Progress.Horizontal" parent="Widget.AppCompat.ProgressBar.Horizontal">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/spacing_4</item>
+        <item name="android:progressTint">@color/primary</item>
+        <item name="android:progressBackgroundTint">@color/surface_variant</item>
+        <item name="android:indeterminateTint">@color/primary</item>
+    </style>
+
+    <style name="Widget.StudentHub.Progress.Circular" parent="Widget.MaterialComponents.CircularProgressIndicator">
+        <item name="android:layout_width">@dimen/icon_size_large</item>
+        <item name="android:layout_height">@dimen/icon_size_large</item>
+        <item name="indicatorSize">@dimen/icon_size_large</item>
+        <item name="indicatorColor">@color/primary</item>
+        <item name="trackColor">@color/surface_variant</item>
+        <item name="trackThickness">@dimen/spacing_4</item>
+    </style>
+
+    <style name="Widget.StudentHub.Progress.Indeterminate" parent="Widget.StudentHub.Progress.Circular">
+        <item name="android:indeterminate">true</item>
+    </style>
+
+    <style name="Widget.StudentHub.Progress.Determinate" parent="Widget.StudentHub.Progress.Horizontal">
+        <item name="android:indeterminate">false</item>
+    </style>
+
+    <style name="Widget.StudentHub.RadioButton" parent="Widget.MaterialComponents.CompoundButton.RadioButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
+        <item name="android:textColor">@color/selection_control_text</item>
+        <item name="buttonTint">@color/selection_control_button_tint</item>
+        <item name="android:paddingStart">@dimen/spacing_8</item>
+        <item name="android:paddingEnd">@dimen/spacing_8</item>
+        <item name="rippleColor">@color/primary</item>
+    </style>
+
+    <style name="Widget.StudentHub.CheckBox" parent="Widget.MaterialComponents.CompoundButton.CheckBox">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
+        <item name="android:textColor">@color/selection_control_text</item>
+        <item name="buttonTint">@color/selection_control_button_tint</item>
+        <item name="android:paddingStart">@dimen/spacing_8</item>
+        <item name="android:paddingEnd">@dimen/spacing_8</item>
+        <item name="rippleColor">@color/primary</item>
+    </style>
+
+    <style name="Widget.StudentHub.Switch" parent="Widget.MaterialComponents.CompoundButton.Switch">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
+        <item name="android:textColor">@color/selection_control_text</item>
+        <item name="thumbTint">@color/selection_control_switch_thumb</item>
+        <item name="trackTint">@color/selection_control_switch_track</item>
+        <item name="rippleColor">@color/primary</item>
+        <item name="useMaterialThemeColors">false</item>
+    </style>
+
+    <style name="BottomNavigationItem">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="FormSectionTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">20dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:textColor">@color/navy</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="FormLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="FormError">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/error</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="FormField">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+    </style>
+
+    <style name="DetailsCard" parent="Widget.MaterialComponents.CardView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="cardCornerRadius">14dp</item>
+        <item name="cardElevation">1dp</item>
+        <item name="strokeColor">@color/divider</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="DetailsCardContent">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">14dp</item>
+    </style>
+
+    <style name="DetailLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">7dp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="DetailValue">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:textColor">@color/navy</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+</resources>

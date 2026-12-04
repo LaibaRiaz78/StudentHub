@@ -1,0 +1,8 @@
+# Supabase Edge Function secrets for local development
+supabase/functions/.env
+supabase/functions/.env.*
+
+# Local Supabase CLI state
+supabase/.temp/
+supabase/.branches/
+

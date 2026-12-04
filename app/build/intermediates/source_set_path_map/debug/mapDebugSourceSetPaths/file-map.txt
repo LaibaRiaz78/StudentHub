@@ -1,0 +1,38 @@
+com.example.studenthub.app-lifecycle-runtime-release-0 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\047d0a65a92c1fe8314df445f0849797\transformed\lifecycle-runtime-release\res
+com.example.studenthub.app-transition-1.5.0-1 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\08ffad40c32bbc07fffbaf76d3e53cd9\transformed\transition-1.5.0\res
+com.example.studenthub.app-lifecycle-livedata-2.8.7-2 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\0d0ed9af4b27157c50c84b6ec09a52da\transformed\lifecycle-livedata-2.8.7\res
+com.example.studenthub.app-constraintlayout-2.0.1-3 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\166df53efba4ea5cde800ac6ea59fa72\transformed\constraintlayout-2.0.1\res
+com.example.studenthub.app-browser-1.8.0-4 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\21ba0f98f9e151b693fd4b7b36cc41c8\transformed\browser-1.8.0\res
+com.example.studenthub.app-profileinstaller-1.3.1-5 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\res
+com.example.studenthub.app-appcompat-1.7.0-6 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\400113dd301612161f0b51a559a33cdd\transformed\appcompat-1.7.0\res
+com.example.studenthub.app-emoji2-1.3.0-7 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\res
+com.example.studenthub.app-lifecycle-runtime-ktx-release-8 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\64b1342cd62abeaf4260a87d8deafad2\transformed\lifecycle-runtime-ktx-release\res
+com.example.studenthub.app-lifecycle-viewmodel-release-9 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\6a081b9d5a8a5ddb60f127ff69063807\transformed\lifecycle-viewmodel-release\res
+com.example.studenthub.app-fragment-1.5.4-10 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\6da50ca7a03bb688355164ac081e9f12\transformed\fragment-1.5.4\res
+com.example.studenthub.app-viewpager2-1.1.0-beta02-11 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\6f23431f96000f1a733483c95acdc2d6\transformed\viewpager2-1.1.0-beta02\res
+com.example.studenthub.app-annotation-experimental-1.4.0-12 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\71df26825215480965bb1069b75c820a\transformed\annotation-experimental-1.4.0\res
+com.example.studenthub.app-lifecycle-process-2.8.7-13 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\8f13edbf78d5bcdcb200a6cd0300d99f\transformed\lifecycle-process-2.8.7\res
+com.example.studenthub.app-lifecycle-livedata-core-ktx-2.8.7-14 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\9aae965c3adcb67924853e1962ca79a7\transformed\lifecycle-livedata-core-ktx-2.8.7\res
+com.example.studenthub.app-startup-runtime-1.2.0-15 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\a10ddb17e377c955502e68f009236c17\transformed\startup-runtime-1.2.0\res
+com.example.studenthub.app-core-ktx-1.13.1-16 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\af5cf6bdb207ad89396a334454a1e8f3\transformed\core-ktx-1.13.1\res
+com.example.studenthub.app-customview-poolingcontainer-1.0.0-17 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\c822898919a6a0bd9896ae70c9552966\transformed\customview-poolingcontainer-1.0.0\res
+com.example.studenthub.app-lifecycle-viewmodel-savedstate-2.8.7-18 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\cb85435371b379b0005c0bd6b6918daf\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.example.studenthub.app-emoji2-views-helper-1.3.0-19 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\ce8ff26fbc96ee2155db30e3f41fadad\transformed\emoji2-views-helper-1.3.0\res
+com.example.studenthub.app-savedstate-1.2.1-20 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\d1af86a1315ab4656339e28a10122ff5\transformed\savedstate-1.2.1\res
+com.example.studenthub.app-cardview-1.0.0-21 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\d1bc8afbba811bc3ec0641b04e0f7d01\transformed\cardview-1.0.0\res
+com.example.studenthub.app-material-1.12.0-22 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\d3b823372504f357b6792e0264a6d624\transformed\material-1.12.0\res
+com.example.studenthub.app-recyclerview-1.3.2-23 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\dd8d5a8830818c9566d50af7480c3863\transformed\recyclerview-1.3.2\res
+com.example.studenthub.app-coordinatorlayout-1.1.0-24 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\e5f67a1d96caea7c8290a92ae6b2ae23\transformed\coordinatorlayout-1.1.0\res
+com.example.studenthub.app-core-1.13.1-25 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\e675a81f9cac28797e5ddd02dc2cdf40\transformed\core-1.13.1\res
+com.example.studenthub.app-appcompat-resources-1.7.0-26 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\e78521e272d5ca41ae25ebcbd2ebec15\transformed\appcompat-resources-1.7.0\res
+com.example.studenthub.app-drawerlayout-1.1.1-27 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\ebfcf276cc691b764656c9b94eed42df\transformed\drawerlayout-1.1.1\res
+com.example.studenthub.app-lifecycle-livedata-core-2.8.7-28 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\f12188fe0d76fa5790ad6f18a9d7978e\transformed\lifecycle-livedata-core-2.8.7\res
+com.example.studenthub.app-core-runtime-2.2.0-29 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\f431066191026723d1a2f83f64378247\transformed\core-runtime-2.2.0\res
+com.example.studenthub.app-activity-1.8.0-30 C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\f625ff2a87786d3771c2d07225a5ac77\transformed\activity-1.8.0\res
+com.example.studenthub.app-pngs-31 E:\Saira Project\Student Registration Kotlin\StudentHub\app\build\generated\res\pngs\debug
+com.example.studenthub.app-resValues-32 E:\Saira Project\Student Registration Kotlin\StudentHub\app\build\generated\res\resValues\debug
+com.example.studenthub.app-packageDebugResources-33 E:\Saira Project\Student Registration Kotlin\StudentHub\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.studenthub.app-packageDebugResources-34 E:\Saira Project\Student Registration Kotlin\StudentHub\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.studenthub.app-debug-35 E:\Saira Project\Student Registration Kotlin\StudentHub\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.studenthub.app-debug-36 E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\debug\res
+com.example.studenthub.app-main-37 E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res

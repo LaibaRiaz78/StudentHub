@@ -1,0 +1,222 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.studenthub"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <permission
+11-->[androidx.core:core:1.13.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\e675a81f9cac28797e5ddd02dc2cdf40\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+12        android:name="com.example.studenthub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.13.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\e675a81f9cac28797e5ddd02dc2cdf40\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.13.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\e675a81f9cac28797e5ddd02dc2cdf40\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.example.studenthub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.13.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\e675a81f9cac28797e5ddd02dc2cdf40\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.13.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\e675a81f9cac28797e5ddd02dc2cdf40\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:3:5-54:19
+18        android:allowBackup="true"
+18-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:4:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.13.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\e675a81f9cac28797e5ddd02dc2cdf40\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+20        android:extractNativeLibs="false"
+21        android:icon="@drawable/ic_studenthub"
+21-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:5:9-47
+22        android:label="@string/app_name"
+22-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:6:9-41
+23        android:supportsRtl="true"
+23-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:7:9-35
+24        android:theme="@style/Theme.StudentHub" >
+24-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:8:9-48
+25        <activity
+25-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:10:9-95
+26            android:name="com.example.studenthub.activities.PrivacyPolicyActivity"
+26-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:10:19-67
+27            android:exported="false" />
+27-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:10:68-92
+28        <activity
+28-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:11:9-87
+29            android:name="com.example.studenthub.activities.AboutActivity"
+29-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:11:19-59
+30            android:exported="false" />
+30-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:11:60-84
+31        <activity
+31-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:12:9-96
+32            android:name="com.example.studenthub.activities.StudentProfileActivity"
+32-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:12:19-68
+33            android:exported="false" />
+33-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:12:69-93
+34        <activity
+34-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:13:9-95
+35            android:name="com.example.studenthub.activities.NotificationsActivity"
+35-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:13:19-67
+36            android:exported="false" />
+36-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:13:68-92
+37        <activity
+37-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:14:9-89
+38            android:name="com.example.studenthub.activities.ReportsActivity"
+38-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:14:19-61
+39            android:exported="false" />
+39-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:14:62-86
+40        <activity
+40-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:15:9-90
+41            android:name="com.example.studenthub.activities.SettingsActivity"
+41-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:15:19-62
+42            android:exported="false" />
+42-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:15:63-87
+43        <activity
+43-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:16:9-86
+44            android:name="com.example.studenthub.activities.HelpActivity"
+44-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:16:19-58
+45            android:exported="false" />
+45-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:16:59-83
+46        <activity
+46-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:17:9-19:40
+47            android:name="com.example.studenthub.activities.PendingActivity"
+47-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:18:13-55
+48            android:exported="false" />
+48-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:19:13-37
+49        <activity
+49-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:20:9-22:40
+50            android:name="com.example.studenthub.activities.RejectedActivity"
+50-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:21:13-56
+51            android:exported="false" />
+51-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:22:13-37
+52        <activity
+52-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:23:9-25:40
+53            android:name="com.example.studenthub.activities.StudentDashboardActivity"
+53-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:24:13-64
+54            android:exported="false" />
+54-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:25:13-37
+55        <activity
+55-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:26:9-29:40
+56            android:name="com.example.studenthub.activities.EditStudentActivity"
+56-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:27:13-59
+57            android:exported="false"
+57-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:29:13-37
+58            android:windowSoftInputMode="adjustResize" />
+58-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:28:13-55
+59        <activity
+59-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:30:9-32:40
+60            android:name="com.example.studenthub.activities.StudentDetailsActivity"
+60-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:31:13-62
+61            android:exported="false" />
+61-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:32:13-37
+62        <activity
+62-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:33:9-35:40
+63            android:name="com.example.studenthub.activities.StudentListActivity"
+63-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:34:13-59
+64            android:exported="false" />
+64-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:35:13-37
+65        <activity
+65-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:36:9-39:40
+66            android:name="com.example.studenthub.activities.RegisterStudentActivity"
+66-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:37:13-63
+67            android:exported="false"
+67-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:39:13-37
+68            android:windowSoftInputMode="adjustResize" />
+68-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:38:13-55
+69        <activity
+69-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:40:9-42:40
+70            android:name="com.example.studenthub.activities.MainActivity"
+70-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:41:13-52
+71            android:exported="false" />
+71-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:42:13-37
+72        <activity
+72-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:43:9-45:40
+73            android:name="com.example.studenthub.activities.LoginActivity"
+73-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:44:13-53
+74            android:exported="false" />
+74-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:45:13-37
+75        <activity
+75-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:46:9-53:20
+76            android:name="com.example.studenthub.activities.SplashActivity"
+76-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:47:13-54
+77            android:exported="true" >
+77-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:48:13-36
+78            <intent-filter>
+78-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:49:13-52:29
+79                <action android:name="android.intent.action.MAIN" />
+79-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:50:17-69
+79-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:50:25-66
+80
+81                <category android:name="android.intent.category.LAUNCHER" />
+81-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:51:17-77
+81-->D:\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:51:27-74
+82            </intent-filter>
+83        </activity>
+84
+85        <provider
+85-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+86            android:name="androidx.startup.InitializationProvider"
+86-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+87            android:authorities="com.example.studenthub.androidx-startup"
+87-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+88            android:exported="false" >
+88-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+89            <meta-data
+89-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+90-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+91                android:value="androidx.startup" />
+91-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+92            <meta-data
+92-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\bfd724b80371758eb8fcddcaa8f2ee03\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+93-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\bfd724b80371758eb8fcddcaa8f2ee03\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+94                android:value="androidx.startup" />
+94-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\bfd724b80371758eb8fcddcaa8f2ee03\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+95            <meta-data
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+96                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+97                android:value="androidx.startup" />
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+98        </provider>
+99
+100        <receiver
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+101            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+102            android:directBootAware="false"
+102-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+103            android:enabled="true"
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+104            android:exported="true"
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+105            android:permission="android.permission.DUMP" >
+105-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+107                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+107-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+107-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+108            </intent-filter>
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+110                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+111            </intent-filter>
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+113                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+114            </intent-filter>
+115            <intent-filter>
+115-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+116                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Usama Riaz\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+117            </intent-filter>
+118        </receiver>
+119    </application>
+120
+121</manifest>

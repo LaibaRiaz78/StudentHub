@@ -1,0 +1,80 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true"
+    android:overScrollMode="never"
+    android:scrollbars="none">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="@dimen/spacing_20">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Welcome"
+                    android:textColor="@color/text_secondary" android:textSize="14sp"/>
+                <TextView android:id="@+id/textStudentName" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_4" android:ellipsize="end" android:maxLines="1"
+                    android:textColor="@color/navy" android:textSize="24sp" android:textStyle="bold"/>
+            </LinearLayout>
+            <ImageButton android:id="@+id/buttonLogout" android:layout_width="@dimen/touch_target" android:layout_height="@dimen/touch_target"
+                android:layout_marginStart="@dimen/spacing_12" android:background="@drawable/bg_logo_circle"
+                android:src="@android:drawable/ic_lock_power_off" app:tint="@color/navy" android:contentDescription="@string/logout"/>
+        </LinearLayout>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_24" app:cardCornerRadius="@dimen/radius_24" app:cardElevation="0dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_dashboard_gradient" android:minHeight="164dp"
+                android:orientation="vertical" android:padding="@dimen/card_padding">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="APPROVED"
+                    android:textColor="@color/white" android:textSize="13sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/textStudentId" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_16" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/textStudentDepartment" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_4" android:textColor="@color/white" android:textSize="14sp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24"
+            android:text="My Profile" android:textColor="@color/navy" android:textSize="18sp" android:textStyle="bold"/>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_12" app:cardBackgroundColor="@color/surface"
+            app:cardCornerRadius="@dimen/radius_16" app:cardElevation="0dp" app:strokeColor="@color/divider" app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="@dimen/card_padding">
+                <TextView android:id="@+id/textProfileProgram" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="15sp"/>
+                <TextView android:id="@+id/textProfileSemester" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_8" android:textColor="@color/text_primary" android:textSize="15sp"/>
+                <TextView android:id="@+id/textProfileEmail" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_8" android:textColor="@color/text_primary" android:textSize="15sp"/>
+                <TextView android:id="@+id/textProfilePhone" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_8" android:textColor="@color/text_primary" android:textSize="15sp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:id="@+id/buttonEditProfile"
+            android:layout_width="match_parent" android:layout_height="@dimen/button_height" android:layout_marginTop="@dimen/spacing_16"
+            android:backgroundTint="@color/teal" android:text="Edit Profile" android:textAllCaps="false"
+            android:textColor="@color/white" app:cornerRadius="@dimen/radius_12"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_8" android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton android:id="@+id/buttonProfile"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp"
+                android:layout_height="@dimen/button_height" android:layout_marginEnd="@dimen/spacing_4" android:layout_weight="1"
+                android:text="Profile" android:textAllCaps="false" android:textColor="@color/teal" app:cornerRadius="@dimen/radius_12" app:strokeColor="@color/teal"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/buttonApplication"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp"
+                android:layout_height="@dimen/button_height" android:layout_marginStart="@dimen/spacing_4" android:layout_weight="1"
+                android:text="Application" android:textAllCaps="false" android:textColor="@color/teal" app:cornerRadius="@dimen/radius_12" app:strokeColor="@color/teal"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_8" android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton android:id="@+id/buttonNotifications"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp"
+                android:layout_height="@dimen/button_height" android:layout_marginEnd="@dimen/spacing_4" android:layout_weight="1"
+                android:text="Notifications" android:textAllCaps="false" android:textColor="@color/navy" app:cornerRadius="@dimen/radius_12" app:strokeColor="@color/divider"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/buttonSettings"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="0dp"
+                android:layout_height="@dimen/button_height" android:layout_marginStart="@dimen/spacing_4" android:layout_weight="1"
+                android:text="Settings" android:textAllCaps="false" android:textColor="@color/navy" app:cornerRadius="@dimen/radius_12" app:strokeColor="@color/divider"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

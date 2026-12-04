@@ -1,0 +1,7 @@
+project_id = "studenthub"
+
+[functions.review-student]
+verify_jwt = true
+
+[functions.delete-account]
+verify_jwt = true
