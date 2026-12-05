@@ -4,7 +4,7 @@
             "outputFile": "com.example.studenthub.app-mergeDebugResources-33:/values-v27/values-v27.xml",
             "map": [
                 {
-                    "source": "E:\\Saira Project\\Student Registration Kotlin\\StudentHub\\app\\src\\main\\res\\values-v27\\themes.xml",
+                    "source": "D:\\Student Registration Kotlin\\Student Registration Kotlin\\StudentHub\\app\\src\\main\\res\\values-v27\\themes.xml",
                     "from": {
                         "startLines": "1",
                         "startColumns": "4",

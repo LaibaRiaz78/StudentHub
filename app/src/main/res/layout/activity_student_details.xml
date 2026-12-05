@@ -23,14 +23,12 @@
             app:tint="@color/navy" />
 
         <TextView
+            style="@style/TextAppearance.StudentHub.Title"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="@dimen/spacing_8"
             android:layout_weight="1"
-            android:text="Student details"
-            android:textColor="@color/navy"
-            android:textSize="22sp"
-            android:textStyle="bold" />
+            android:text="Student details" />
     </LinearLayout>
 
     <ScrollView
@@ -67,15 +65,13 @@
 
                 <TextView
                     android:id="@+id/textName"
+                    style="@style/TextAppearance.StudentHub.Title"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="@dimen/spacing_12"
                     android:ellipsize="end"
                     android:gravity="center"
-                    android:maxLines="2"
-                    android:textColor="@color/navy"
-                    android:textSize="22sp"
-                    android:textStyle="bold" />
+                    android:maxLines="2" />
 
                 <TextView
                     android:id="@+id/textRoll"
@@ -104,11 +100,10 @@
 
                     <TextView
                         android:id="@+id/textStatus"
+                        style="@style/TextAppearance.StudentHub.Label"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:textColor="@color/teal"
-                        android:textSize="14sp"
-                        android:textStyle="bold" />
+                        android:textColor="@color/teal" />
 
                     <TextView
                         android:id="@+id/textRejectionReason"
@@ -121,23 +116,18 @@
             </com.google.android.material.card.MaterialCardView>
 
             <TextView
+                style="@style/TextAppearance.StudentHub.SectionTitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/spacing_24"
-                android:text="@string/personal_information"
-                android:textColor="@color/navy"
-                android:textSize="17sp"
-                android:textStyle="bold" />
+                android:text="@string/personal_information" />
 
             <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.StudentHub.Card.Standard"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/spacing_12"
-                app:cardBackgroundColor="@color/surface"
-                app:cardCornerRadius="@dimen/radius_16"
-                app:cardElevation="0dp"
-                app:strokeColor="@color/divider"
-                app:strokeWidth="1dp">
+                app:contentPadding="0dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -186,23 +176,18 @@
             </com.google.android.material.card.MaterialCardView>
 
             <TextView
+                style="@style/TextAppearance.StudentHub.SectionTitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/spacing_24"
-                android:text="@string/academic_information"
-                android:textColor="@color/navy"
-                android:textSize="17sp"
-                android:textStyle="bold" />
+                android:text="@string/academic_information" />
 
             <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.StudentHub.Card.Standard"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/spacing_12"
-                app:cardBackgroundColor="@color/surface"
-                app:cardCornerRadius="@dimen/radius_16"
-                app:cardElevation="0dp"
-                app:strokeColor="@color/divider"
-                app:strokeWidth="1dp">
+                app:contentPadding="0dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -251,23 +236,18 @@
             </com.google.android.material.card.MaterialCardView>
 
             <TextView
+                style="@style/TextAppearance.StudentHub.SectionTitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/spacing_24"
-                android:text="@string/contact_information"
-                android:textColor="@color/navy"
-                android:textSize="17sp"
-                android:textStyle="bold" />
+                android:text="@string/contact_information" />
 
             <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.StudentHub.Card.Standard"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/spacing_12"
-                app:cardBackgroundColor="@color/surface"
-                app:cardCornerRadius="@dimen/radius_16"
-                app:cardElevation="0dp"
-                app:strokeColor="@color/divider"
-                app:strokeWidth="1dp">
+                app:contentPadding="0dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -326,6 +306,7 @@
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/buttonApprove"
+                android:visibility="gone"
                 android:layout_width="0dp"
                 android:layout_height="@dimen/button_height"
                 android:layout_marginEnd="@dimen/spacing_4"
@@ -339,6 +320,7 @@
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/buttonReject"
                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:visibility="gone"
                 android:layout_width="0dp"
                 android:layout_height="@dimen/button_height"
                 android:layout_marginStart="@dimen/spacing_4"

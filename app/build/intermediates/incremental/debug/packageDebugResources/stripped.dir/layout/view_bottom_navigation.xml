@@ -1,0 +1,52 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/surface"
+    android:elevation="8dp"
+    android:orientation="vertical">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/divider" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:baselineAligned="false"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/spacing_8"
+        android:paddingEnd="@dimen/spacing_8">
+
+        <TextView
+            android:id="@+id/navHome"
+            style="@style/BottomNavigationItem"
+            android:contentDescription="@string/home"
+            android:drawableTop="@drawable/ic_home"
+            android:drawablePadding="@dimen/spacing_4"
+            android:paddingTop="@dimen/spacing_8"
+            android:text="@string/home"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/navStudents"
+            style="@style/BottomNavigationItem"
+            android:contentDescription="@string/students"
+            android:drawableTop="@drawable/ic_students"
+            android:drawablePadding="@dimen/spacing_4"
+            android:paddingTop="@dimen/spacing_8"
+            android:text="@string/students"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/navRegister"
+            style="@style/BottomNavigationItem"
+            android:contentDescription="@string/register"
+            android:drawableTop="@drawable/ic_add"
+            android:drawablePadding="@dimen/spacing_4"
+            android:paddingTop="@dimen/spacing_8"
+            android:text="@string/register"
+            android:textSize="12sp" />
+    </LinearLayout>
+</LinearLayout>

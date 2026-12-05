@@ -7,24 +7,29 @@
             <ImageButton android:id="@+id/buttonBack" android:layout_width="@dimen/touch_target" android:layout_height="@dimen/touch_target"
                 android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_back"
                 app:tint="@color/navy" android:contentDescription="@string/back"/>
-            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/spacing_8"
-                android:text="Reports and Statistics" android:textColor="@color/navy" android:textSize="22sp" android:textStyle="bold"/>
+            <TextView style="@style/TextAppearance.StudentHub.Title"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/spacing_8"
+                android:text="Reports and Statistics"/>
         </LinearLayout>
-        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/spacing_12" app:cardBackgroundColor="@color/surface" app:cardCornerRadius="@dimen/radius_16"
-            app:cardElevation="0dp" app:strokeColor="@color/divider" app:strokeWidth="1dp">
+        <com.google.android.material.card.MaterialCardView style="@style/Widget.StudentHub.Card.Standard"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_12" app:contentPadding="0dp">
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/card_padding">
-                <TextView android:id="@+id/textReportTotals" android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:textColor="@color/text_primary" android:textSize="16sp" android:lineSpacingExtra="@dimen/spacing_4"/>
+                <TextView style="@style/TextAppearance.StudentHub.Body" android:id="@+id/textReportTotals"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:lineSpacingExtra="@dimen/spacing_4"/>
                 <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="@dimen/spacing_12" android:background="@color/divider"/>
-                <TextView android:id="@+id/textDepartmentReport" android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:textColor="@color/text_primary" android:textSize="15sp" android:lineSpacingExtra="@dimen/spacing_4"/>
+                <TextView style="@style/TextAppearance.StudentHub.Body" android:id="@+id/textDepartmentReport"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:lineSpacingExtra="@dimen/spacing_4"/>
                 <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="@dimen/spacing_12" android:background="@color/divider"/>
-                <TextView android:id="@+id/textSemesterReport" android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:textColor="@color/text_primary" android:textSize="15sp" android:lineSpacingExtra="@dimen/spacing_4"/>
+                <TextView style="@style/TextAppearance.StudentHub.Body" android:id="@+id/textSemesterReport"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:lineSpacingExtra="@dimen/spacing_4"/>
                 <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="@dimen/spacing_12" android:background="@color/divider"/>
-                <TextView android:id="@+id/textSummary" android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:textColor="@color/teal" android:textSize="15sp" android:textStyle="bold"/>
+                <TextView style="@style/TextAppearance.StudentHub.BodyMedium" android:id="@+id/textSummary"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/teal"/>
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
     </LinearLayout>

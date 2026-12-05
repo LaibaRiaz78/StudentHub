@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res"><file name="bg_avatar" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_avatar.xml" qualifiers="" type="drawable"/><file name="bg_card" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_card.xml" qualifiers="" type="drawable"/><file name="bg_dashboard_gradient" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_dashboard_gradient.xml" qualifiers="" type="drawable"/><file name="bg_department_badge" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_department_badge.xml" qualifiers="" type="drawable"/><file name="bg_filter_chip" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_filter_chip.xml" qualifiers="" type="drawable"/><file name="bg_login_gradient" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_login_gradient.xml" qualifiers="" type="drawable"/><file name="bg_logo_badge" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_logo_badge.xml" qualifiers="" type="drawable"/><file name="bg_logo_circle" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_logo_circle.xml" qualifiers="" type="drawable"/><file name="ic_add" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_add.xml" qualifiers="" type="drawable"/><file name="ic_arrow_right" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_arrow_right.xml" qualifiers="" type="drawable"/><file name="ic_back" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_back.xml" qualifiers="" type="drawable"/><file name="ic_home" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_home.xml" qualifiers="" type="drawable"/><file name="ic_lock" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_lock.xml" qualifiers="" type="drawable"/><file name="ic_logout" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_logout.xml" qualifiers="" type="drawable"/><file name="ic_person" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_person.xml" qualifiers="" type="drawable"/><file name="ic_search" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_search.xml" qualifiers="" type="drawable"/><file name="ic_studenthub" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_studenthub.xml" qualifiers="" type="drawable"/><file name="ic_students" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_students.xml" qualifiers="" type="drawable"/><file name="activity_about" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_about.xml" qualifiers="" type="layout"/><file name="activity_edit_student" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_edit_student.xml" qualifiers="" type="layout"/><file name="activity_faq" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_faq.xml" qualifiers="" type="layout"/><file name="activity_help" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_help.xml" qualifiers="" type="layout"/><file name="activity_login" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_login.xml" qualifiers="" type="layout"/><file name="activity_main" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_main.xml" qualifiers="" type="layout"/><file name="activity_notifications" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_notifications.xml" qualifiers="" type="layout"/><file name="activity_pending" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_pending.xml" qualifiers="" type="layout"/><file name="activity_privacy_policy" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_privacy_policy.xml" qualifiers="" type="layout"/><file name="activity_profile" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_profile.xml" qualifiers="" type="layout"/><file name="activity_register_student" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_register_student.xml" qualifiers="" type="layout"/><file name="activity_rejected" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_rejected.xml" qualifiers="" type="layout"/><file name="activity_reports" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_reports.xml" qualifiers="" type="layout"/><file name="activity_settings" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml" qualifiers="" type="layout"/><file name="activity_splash" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_splash.xml" qualifiers="" type="layout"/><file name="activity_student_dashboard" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_dashboard.xml" qualifiers="" type="layout"/><file name="activity_student_details" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_details.xml" qualifiers="" type="layout"/><file name="activity_student_list" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_list.xml" qualifiers="" type="layout"/><file name="item_notification" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\item_notification.xml" qualifiers="" type="layout"/><file name="item_recent_student" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\item_recent_student.xml" qualifiers="" type="layout"/><file name="item_student" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\item_student.xml" qualifiers="" type="layout"/><file name="view_bottom_navigation" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\view_bottom_navigation.xml" qualifiers="" type="layout"/><file path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\values\colors.xml" qualifiers=""><color name="navy">#172B4D</color><color name="primary">#087F72</color><color name="teal">#087F72</color><color name="light_blue">#E8F7F5</color><color name="white">#FFFFFF</color><color name="background">#FFFFFF</color><color name="success">#087F72</color><color name="error">#B42318</color><color name="text_primary">@color/on_surface</color><color name="text_secondary">#667085</color><color name="divider">@color/outline_variant</color><color name="surface">#FFFFFF</color><color name="secondary">#3D5A80</color><color name="on_secondary">#FFFFFF</color><color name="on_surface_variant">#4B5B75</color><color name="on_success">#FFFFFF</color><color name="on_surface">#172B4D</color><color name="outline_variant">#7A8799</color><color name="surface_variant">#F2F6F8</color><color name="outline">#667085</color><color name="on_error">#FFFFFF</color><color name="error_container">#FEE4E2</color><color name="disabled">#98A2B3</color><color name="on_background">#172B4D</color><color name="on_disabled">#667085</color><color name="on_primary">#FFFFFF</color><color name="brand_navy">#172B4D</color><color name="success_container">#E8F7F5</color><color name="on_warning">#FFFFFF</color><color name="info_container">#EFF8FF</color><color name="warning_container">#FFF4E5</color><color name="on_info">#FFFFFF</color><color name="warning">#B54708</color><color name="info">#175CD3</color><color name="success_foreground">#067A6E</color><color name="disabled_foreground">#172B4D</color></file><file path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\values\dimens.xml" qualifiers=""><dimen name="spacing_4">4dp</dimen><dimen name="spacing_8">8dp</dimen><dimen name="spacing_12">12dp</dimen><dimen name="spacing_16">16dp</dimen><dimen name="spacing_20">20dp</dimen><dimen name="spacing_24">24dp</dimen><dimen name="spacing_32">32dp</dimen><dimen name="radius_12">12dp</dimen><dimen name="radius_16">16dp</dimen><dimen name="radius_24">24dp</dimen><dimen name="button_height">56dp</dimen><dimen name="input_height">56dp</dimen><dimen name="touch_target">48dp</dimen><dimen name="logo_size">72dp</dimen><dimen name="card_padding">18dp</dimen><dimen name="icon_size_medium">32dp</dimen><dimen name="icon_size_large">48dp</dimen><dimen name="avatar_size_small">32dp</dimen><dimen name="avatar_size_large">64dp</dimen><dimen name="radius_8">8dp</dimen><dimen name="avatar_size_standard">48dp</dimen><dimen name="icon_size_small">16dp</dimen><dimen name="icon_size_standard">24dp</dimen></file><file path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\values\strings.xml" qualifiers=""><string name="app_name">StudentHub</string><string name="app_tagline">Student Registration &amp; Records Management</string><string name="app_logo">StudentHub graduation cap logo</string><string name="welcome_admin">Welcome back, Admin!</string><string name="login_heading">Welcome to StudentHub</string><string name="login_tagline">Sign in to your student or administration account</string><string name="create_student_account">Create Student Account</string><string name="login_subtitle">Sign in to manage student records.</string><string name="username_email">Email address</string><string name="password">Password</string><string name="remember_me">Remember me</string><string name="forgot_password">Forgot password?</string><string name="sign_in">Sign in</string><string name="signing_in">Signing in…</string><string name="required_field">This field is required.</string><string name="invalid_name">Enter at least 2 characters.</string><string name="invalid_phone">Enter a valid phone number.</string><string name="invalid_roll">Use 3–20 letters, numbers, or hyphens.</string><string name="duplicate_roll">A student with this roll number already exists.</string><string name="invalid_email">Enter a valid email address.</string><string name="invalid_birth_date">Enter a valid date that is not in the future.</string><string name="invalid_admission_date">Enter a valid admission date.</string><string name="select_department">Select a department.</string><string name="select_semester">Select a semester.</string><string name="select_gender">Select a gender.</string><string name="dashboard_subtitle">Here’s your student management overview.</string><string name="total_students">Total students</string><string name="by_department">Students by department</string><string name="computer_science">Computer Science</string><string name="software_engineering_short">Software Engineering</string><string name="information_technology">Information Technology</string><string name="register_student">Register student</string><string name="view_students">View all students</string><string name="recent_registrations">Recent registrations</string><string name="recent_student_meta">%1$s  •  %2$s</string><string name="logout">Log out</string><string name="home">Home</string><string name="students">Students</string><string name="register">Register</string><string name="back">Go back</string><string name="personal_information">Personal information</string><string name="academic_information">Academic information</string><string name="contact_information">Contact information</string><string name="full_name">Full name</string><string name="gender">Gender</string><string name="male">Male</string><string name="female">Female</string><string name="other">Other</string><string name="date_of_birth">Date of birth</string><string name="phone_number">Phone number</string><string name="roll_number">Roll number</string><string name="department">Department</string><string name="semester">Semester</string><string name="admission_date">Admission date</string><string name="email_address">Email address</string><string name="home_address">Home address</string><string name="clear_form">Clear form</string><string name="edit_student">Edit student</string><string name="save_changes">Save changes</string><string name="cancel">Cancel</string><string name="student_records">Student records</string><string name="sort_students">Sort students</string><string name="search_students">Search name or roll number</string><string name="sort_a_z">A–Z</string><string name="sort_recent">Recent</string><string name="no_students">No students match your search. Try another name or department.</string><string name="all_departments">All departments</string><string name="student_department_semester">%1$s  •  Semester %2$d</string><string name="student_card_accessibility">%1$s, roll number %2$s. Open student details.</string><string name="semester_value">Semester %1$d</string><string name="delete_student">Delete student</string><string name="delete_student_title">Delete student?</string><string name="delete_student_message">This permanently deletes the student authentication account and associated records. This action cannot be undone.</string><string name="delete">Delete</string><string name="registration_success">Student registered successfully.</string><string name="update_success">Student information updated.</string><string-array name="departments">
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res"><file name="button_destructive_background" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_destructive_background.xml" qualifiers="" type="color"/><file name="button_destructive_stroke" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_destructive_stroke.xml" qualifiers="" type="color"/><file name="button_destructive_text" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_destructive_text.xml" qualifiers="" type="color"/><file name="button_outlined_background" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_outlined_background.xml" qualifiers="" type="color"/><file name="button_outlined_stroke" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_outlined_stroke.xml" qualifiers="" type="color"/><file name="button_outlined_text" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_outlined_text.xml" qualifiers="" type="color"/><file name="button_primary_background" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_primary_background.xml" qualifiers="" type="color"/><file name="button_primary_stroke" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_primary_stroke.xml" qualifiers="" type="color"/><file name="button_primary_text" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_primary_text.xml" qualifiers="" type="color"/><file name="button_secondary_background" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_secondary_background.xml" qualifiers="" type="color"/><file name="button_secondary_stroke" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_secondary_stroke.xml" qualifiers="" type="color"/><file name="button_secondary_text" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_secondary_text.xml" qualifiers="" type="color"/><file name="button_text_background" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_text_background.xml" qualifiers="" type="color"/><file name="button_text_ripple" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_text_ripple.xml" qualifiers="" type="color"/><file name="button_text_text" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_text_text.xml" qualifiers="" type="color"/><file name="input_box_stroke" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\input_box_stroke.xml" qualifiers="" type="color"/><file name="input_hint_text" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\input_hint_text.xml" qualifiers="" type="color"/><file name="input_text" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\input_text.xml" qualifiers="" type="color"/><file name="selection_control_button_tint" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\selection_control_button_tint.xml" qualifiers="" type="color"/><file name="selection_control_switch_thumb" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\selection_control_switch_thumb.xml" qualifiers="" type="color"/><file name="selection_control_switch_track" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\selection_control_switch_track.xml" qualifiers="" type="color"/><file name="selection_control_text" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\selection_control_text.xml" qualifiers="" type="color"/><file name="bg_avatar" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_avatar.xml" qualifiers="" type="drawable"/><file name="bg_avatar_circle" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_avatar_circle.xml" qualifiers="" type="drawable"/><file name="bg_card" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_card.xml" qualifiers="" type="drawable"/><file name="bg_dashboard_gradient" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_dashboard_gradient.xml" qualifiers="" type="drawable"/><file name="bg_department_badge" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_department_badge.xml" qualifiers="" type="drawable"/><file name="bg_feedback_error" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_feedback_error.xml" qualifiers="" type="drawable"/><file name="bg_feedback_info" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_feedback_info.xml" qualifiers="" type="drawable"/><file name="bg_feedback_success" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_feedback_success.xml" qualifiers="" type="drawable"/><file name="bg_feedback_warning" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_feedback_warning.xml" qualifiers="" type="drawable"/><file name="bg_filter_chip" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_filter_chip.xml" qualifiers="" type="drawable"/><file name="bg_image_placeholder" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_placeholder.xml" qualifiers="" type="drawable"/><file name="bg_image_rounded" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_rounded.xml" qualifiers="" type="drawable"/><file name="bg_image_rounded_large" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_rounded_large.xml" qualifiers="" type="drawable"/><file name="bg_image_rounded_small" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_rounded_small.xml" qualifiers="" type="drawable"/><file name="bg_image_standard" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_standard.xml" qualifiers="" type="drawable"/><file name="bg_login_gradient" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_login_gradient.xml" qualifiers="" type="drawable"/><file name="bg_logo_badge" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_logo_badge.xml" qualifiers="" type="drawable"/><file name="bg_logo_circle" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_logo_circle.xml" qualifiers="" type="drawable"/><file name="bg_status_approved" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_status_approved.xml" qualifiers="" type="drawable"/><file name="bg_status_pending" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_status_pending.xml" qualifiers="" type="drawable"/><file name="bg_status_rejected" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_status_rejected.xml" qualifiers="" type="drawable"/><file name="ic_add" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_add.xml" qualifiers="" type="drawable"/><file name="ic_arrow_right" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_arrow_right.xml" qualifiers="" type="drawable"/><file name="ic_back" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_back.xml" qualifiers="" type="drawable"/><file name="ic_home" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_home.xml" qualifiers="" type="drawable"/><file name="ic_lock" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_lock.xml" qualifiers="" type="drawable"/><file name="ic_logout" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_logout.xml" qualifiers="" type="drawable"/><file name="ic_person" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_person.xml" qualifiers="" type="drawable"/><file name="ic_search" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_search.xml" qualifiers="" type="drawable"/><file name="ic_studenthub" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_studenthub.xml" qualifiers="" type="drawable"/><file name="ic_students" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\ic_students.xml" qualifiers="" type="drawable"/><file name="activity_about" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_about.xml" qualifiers="" type="layout"/><file name="activity_edit_student" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_edit_student.xml" qualifiers="" type="layout"/><file name="activity_faq" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_faq.xml" qualifiers="" type="layout"/><file name="activity_help" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_help.xml" qualifiers="" type="layout"/><file name="activity_login" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_login.xml" qualifiers="" type="layout"/><file name="activity_main" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_main.xml" qualifiers="" type="layout"/><file name="activity_notifications" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_notifications.xml" qualifiers="" type="layout"/><file name="activity_pending" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_pending.xml" qualifiers="" type="layout"/><file name="activity_privacy_policy" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_privacy_policy.xml" qualifiers="" type="layout"/><file name="activity_profile" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_profile.xml" qualifiers="" type="layout"/><file name="activity_register_student" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_register_student.xml" qualifiers="" type="layout"/><file name="activity_rejected" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_rejected.xml" qualifiers="" type="layout"/><file name="activity_reports" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_reports.xml" qualifiers="" type="layout"/><file name="activity_reset_password" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_reset_password.xml" qualifiers="" type="layout"/><file name="activity_settings" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml" qualifiers="" type="layout"/><file name="activity_splash" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_splash.xml" qualifiers="" type="layout"/><file name="activity_student_dashboard" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_dashboard.xml" qualifiers="" type="layout"/><file name="activity_student_details" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_details.xml" qualifiers="" type="layout"/><file name="activity_student_list" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_list.xml" qualifiers="" type="layout"/><file name="item_notification" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\item_notification.xml" qualifiers="" type="layout"/><file name="item_recent_student" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\item_recent_student.xml" qualifiers="" type="layout"/><file name="item_student" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\item_student.xml" qualifiers="" type="layout"/><file name="view_bottom_navigation" path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\view_bottom_navigation.xml" qualifiers="" type="layout"/><file path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\colors.xml" qualifiers=""><color name="navy">#172B4D</color><color name="brand_navy">#172B4D</color><color name="teal">#087F72</color><color name="white">#FFFFFF</color><color name="light_blue">#E8F7F5</color><color name="primary">#087F72</color><color name="secondary">#3D5A80</color><color name="background">#FFFFFF</color><color name="surface">#FFFFFF</color><color name="surface_variant">#F2F6F8</color><color name="on_primary">#FFFFFF</color><color name="on_secondary">#FFFFFF</color><color name="on_background">#172B4D</color><color name="on_surface">#172B4D</color><color name="on_surface_variant">#4B5B75</color><color name="outline">#667085</color><color name="outline_variant">#7A8799</color><color name="error">#B42318</color><color name="on_error">#FFFFFF</color><color name="error_container">#FEE4E2</color><color name="success">#087F72</color><color name="on_success">#FFFFFF</color><color name="success_container">#E8F7F5</color><color name="success_foreground">#067A6E</color><color name="warning">#B54708</color><color name="on_warning">#FFFFFF</color><color name="warning_container">#FFF4E5</color><color name="info">#175CD3</color><color name="on_info">#FFFFFF</color><color name="info_container">#EFF8FF</color><color name="disabled">#98A2B3</color><color name="on_disabled">#667085</color><color name="disabled_foreground">#172B4D</color><color name="text_primary">@color/on_surface</color><color name="text_secondary">#667085</color><color name="divider">@color/outline_variant</color></file><file path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\dimens.xml" qualifiers=""><dimen name="spacing_4">4dp</dimen><dimen name="spacing_8">8dp</dimen><dimen name="spacing_12">12dp</dimen><dimen name="spacing_16">16dp</dimen><dimen name="spacing_20">20dp</dimen><dimen name="spacing_24">24dp</dimen><dimen name="spacing_32">32dp</dimen><dimen name="radius_8">8dp</dimen><dimen name="radius_12">12dp</dimen><dimen name="radius_16">16dp</dimen><dimen name="radius_24">24dp</dimen><dimen name="button_height">56dp</dimen><dimen name="input_height">56dp</dimen><dimen name="touch_target">48dp</dimen><dimen name="logo_size">72dp</dimen><dimen name="card_padding">18dp</dimen><dimen name="icon_size_small">16dp</dimen><dimen name="icon_size_standard">24dp</dimen><dimen name="icon_size_medium">32dp</dimen><dimen name="icon_size_large">48dp</dimen><dimen name="avatar_size_small">32dp</dimen><dimen name="avatar_size_standard">48dp</dimen><dimen name="avatar_size_large">64dp</dimen></file><file path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\strings.xml" qualifiers=""><string name="app_name">StudentHub</string><string name="app_tagline">Student Registration &amp; Records Management</string><string name="login_configuration_hint">Use your registered email address. Administrator accounts must be provisioned by an administrator.</string><string name="app_logo">StudentHub graduation cap logo</string><string name="welcome_admin">Welcome back, Admin!</string><string name="login_heading">Welcome to StudentHub</string><string name="login_tagline">Sign in to your student or administration account</string><string name="create_student_account">Create Student Account</string><string name="login_subtitle">Sign in to manage student records.</string><string name="username_email">Email address</string><string name="password">Password</string><string name="remember_me">Remember me</string><string name="forgot_password">Forgot password?</string><string name="reset_password_title">Reset your password</string><string name="reset_password_instructions">Enter and confirm your new password.</string><string name="recovery_link_verifying">Verifying your password reset link…</string><string name="recovery_link_invalid">This password reset link is invalid or expired. Request a new link and try again.</string><string name="new_password">New password</string><string name="confirm_new_password">Confirm new password</string><string name="password_too_short">Use at least 6 characters.</string><string name="passwords_do_not_match">Passwords do not match.</string><string name="update_password">Update password</string><string name="back_to_sign_in">Back to sign in</string><string name="password_reset_success">Your password was updated. Sign in with your new password.</string><string name="password_reset_failed">Unable to update your password. Please try again.</string><string name="sign_in">Sign in</string><string name="signing_in">Signing in…</string><string name="required_field">This field is required.</string><string name="invalid_name">Enter at least 2 characters.</string><string name="invalid_phone">Enter a valid phone number.</string><string name="invalid_roll">Use 3–20 letters, numbers, or hyphens.</string><string name="duplicate_roll">A student with this roll number already exists.</string><string name="invalid_email">Enter a valid email address.</string><string name="invalid_birth_date">Enter a valid date that is not in the future.</string><string name="invalid_admission_date">Enter a valid admission date.</string><string name="select_department">Select a department.</string><string name="select_semester">Select a semester.</string><string name="select_gender">Select a gender.</string><string name="registration_form_subtitle">Complete the required details. Optional fields are marked.</string><string name="full_name_required">Full name (Required)</string><string name="roll_number_required">Roll number (Required)</string><string name="email_required">Email address (Required)</string><string name="department_required">Department (Required)</string><string name="semester_required">Semester (Required)</string><string name="program_required">Program (Required)</string><string name="gender_optional">Gender (Optional)</string><string name="date_of_birth_optional">Date of birth (Optional)</string><string name="phone_optional">Phone number (Optional)</string><string name="address_optional">Home address (Optional)</string><string name="username_required">Username (Required)</string><string name="password_required">Password (Required)</string><string name="confirm_password_required">Confirm password (Required)</string><string name="password_optional">Password (Optional)</string><string name="confirm_password_optional">Confirm password (Optional)</string><string name="submit_application">Submit application</string><string name="submitting_application">Submitting…</string><string name="dashboard_subtitle">Here’s your student management overview.</string><string name="total_students">Total students</string><string name="by_department">Students by department</string><string name="computer_science">Computer Science</string><string name="software_engineering_short">Software Engineering</string><string name="information_technology">Information Technology</string><string name="register_student">Register student</string><string name="view_students">View all students</string><string name="recent_registrations">Recent registrations</string><string name="recent_student_meta">%1$s  •  %2$s</string><string name="logout">Log out</string><string name="home">Home</string><string name="students">Students</string><string name="register">Register</string><string name="back">Go back</string><string name="personal_information">Personal information</string><string name="academic_information">Academic information</string><string name="contact_information">Contact information</string><string name="full_name">Full name</string><string name="gender">Gender</string><string name="male">Male</string><string name="female">Female</string><string name="other">Other</string><string name="date_of_birth">Date of birth</string><string name="phone_number">Phone number</string><string name="roll_number">Roll number</string><string name="department">Department</string><string name="semester">Semester</string><string name="admission_date">Admission date</string><string name="email_address">Email address</string><string name="home_address">Home address</string><string name="clear_form">Clear form</string><string name="edit_student">Edit student</string><string name="save_changes">Save changes</string><string name="cancel">Cancel</string><string name="student_records">Student records</string><string name="sort_students">Sort students</string><string name="search_students">Search name or roll number</string><string name="sort_a_z">A–Z</string><string name="sort_recent">Recent</string><string name="no_students">No students match your search. Try another name or department.</string><string name="all_departments">All departments</string><string name="student_department_semester">%1$s  •  Semester %2$d</string><string name="student_card_accessibility">%1$s, roll number %2$s. Open student details.</string><string name="semester_value">Semester %1$d</string><string name="delete_student">Delete student</string><string name="delete_student_title">Delete student?</string><string name="delete_student_message">This permanently deletes the student authentication account and associated records. This action cannot be undone.</string><string name="delete">Delete</string><string name="registration_success">Student registered successfully.</string><string name="update_success">Student information updated.</string><string-array name="departments">
         <item>Select department</item>
         <item>Computer Science</item>
         <item>Software Engineering</item>
@@ -10,17 +10,17 @@
         <item>5</item><item>6</item><item>7</item><item>8</item>
         <item>9</item><item>10</item><item>11</item><item>12</item>
         <item>13</item><item>14</item><item>15</item><item>16</item>
+    </string-array><string-array name="gender_options">
+        <item>Select gender (Optional)</item>
+        <item>@string/male</item>
+        <item>@string/female</item>
+        <item>@string/other</item>
     </string-array><string-array name="department_filters">
         <item>All departments</item>
         <item>Computer Science</item>
         <item>Software Engineering</item>
         <item>Information Technology</item>
-    </string-array><string name="login_configuration_hint">Use your registered email address. Administrator accounts must be provisioned by an administrator.</string><string name="recovery_link_verifying">Verifying your password reset link…</string><string name="recovery_link_invalid">This password reset link is invalid or expired. Request a new link and try again.</string><string name="password_reset_failed">Unable to update your password. Please try again.</string><string name="reset_password_title">Reset your password</string><string name="new_password">New password</string><string name="password_too_short">Use at least 6 characters.</string><string name="passwords_do_not_match">Passwords do not match.</string><string name="reset_password_instructions">Enter and confirm your new password.</string><string name="confirm_new_password">Confirm new password</string><string name="password_reset_success">Your password was updated. Sign in with your new password.</string><string name="update_password">Update password</string><string name="back_to_sign_in">Back to sign in</string><string name="registration_form_subtitle">Complete the required details. Optional fields are marked.</string><string name="phone_optional">Phone number (Optional)</string><string name="password_optional">Password (Optional)</string><string name="department_required">Department (Required)</string><string name="confirm_password_optional">Confirm password (Optional)</string><string name="program_required">Program (Required)</string><string name="address_optional">Home address (Optional)</string><string name="username_required">Username (Required)</string><string name="roll_number_required">Roll number (Required)</string><string name="full_name_required">Full name (Required)</string><string name="confirm_password_required">Confirm password (Required)</string><string name="submit_application">Submit application</string><string name="password_required">Password (Required)</string><string name="email_required">Email address (Required)</string><string name="semester_required">Semester (Required)</string><string-array name="gender_options">
-        <item>Select gender (Optional)</item>
-        <item>@string/male</item>
-        <item>@string/female</item>
-        <item>@string/other</item>
-    </string-array><string name="date_of_birth_optional">Date of birth (Optional)</string><string name="gender_optional">Gender (Optional)</string><string name="submitting_application">Submitting…</string></file><file path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml" qualifiers=""><style name="Theme.StudentHub" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    </string-array></file><file path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml" qualifiers=""><style name="Theme.StudentHub" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="colorPrimary">@color/primary</item>
         <item name="colorPrimaryVariant">@color/brand_navy</item>
         <item name="colorSecondary">@color/secondary</item>
@@ -47,6 +47,329 @@
         <item name="android:windowBackground">@color/background</item>
         <item name="android:textColorPrimary">@color/text_primary</item>
         <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style><style name="TextAppearance.StudentHub.Display" parent="TextAppearance.MaterialComponents.Headline3">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style><style name="TextAppearance.StudentHub.Headline" parent="TextAppearance.MaterialComponents.Headline4">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style><style name="TextAppearance.StudentHub.Title" parent="TextAppearance.MaterialComponents.Headline5">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style><style name="TextAppearance.StudentHub.SectionTitle" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style><style name="TextAppearance.StudentHub.CardTitle" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style><style name="TextAppearance.StudentHub.Body" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style><style name="TextAppearance.StudentHub.BodyMedium" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style><style name="TextAppearance.StudentHub.Label" parent="TextAppearance.MaterialComponents.Subtitle2">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style><style name="TextAppearance.StudentHub.Caption" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style><style name="TextAppearance.StudentHub.Helper" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style><style name="TextAppearance.StudentHub.Error" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/error</item>
+    </style><style name="Widget.StudentHub.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="boxBackgroundColor">@color/surface</item>
+        <item name="boxBackgroundMode">outline</item>
+        <item name="boxStrokeColor">@color/input_box_stroke</item>
+        <item name="boxStrokeErrorColor">@color/error</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxCornerRadiusTopStart">@dimen/radius_12</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_12</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_12</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_12</item>
+        <item name="hintTextColor">@color/input_hint_text</item>
+        <item name="hintTextAppearance">@style/TextAppearance.StudentHub.Caption</item>
+        <item name="errorTextColor">@color/error</item>
+        <item name="errorTextAppearance">@style/TextAppearance.StudentHub.Error</item>
+        <item name="helperTextTextColor">@color/text_secondary</item>
+        <item name="helperTextTextAppearance">@style/TextAppearance.StudentHub.Helper</item>
+        <item name="counterTextColor">@color/text_secondary</item>
+        <item name="counterTextAppearance">@style/TextAppearance.StudentHub.Caption</item>
+        <item name="startIconTint">@color/input_hint_text</item>
+        <item name="endIconTint">@color/input_hint_text</item>
+    </style><style name="Widget.StudentHub.TextInputEditText" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/input_height</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
+        <item name="android:textColor">@color/input_text</item>
+        <item name="android:textColorHint">@color/input_hint_text</item>
+        <item name="android:gravity">center_vertical</item>
+    </style><style name="Widget.StudentHub.SearchTextInputLayout" parent="Widget.StudentHub.TextInputLayout">
+        <item name="boxCornerRadiusTopStart">@dimen/radius_16</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_16</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_16</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_16</item>
+        <item name="startIconTint">@color/primary</item>
+    </style><style name="Widget.StudentHub.Spinner" parent="Widget.AppCompat.Spinner">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/input_height</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
+        <item name="android:popupBackground">@color/surface</item>
+        <item name="android:dropDownVerticalOffset">4dp</item>
+    </style><style name="Widget.StudentHub.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/button_primary_text</item>
+        <item name="backgroundTint">@color/button_primary_background</item>
+        <item name="strokeColor">@color/button_primary_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">@dimen/radius_12</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="rippleColor">@color/on_primary</item>
+        <item name="android:elevation">2dp</item>
+    </style><style name="Widget.StudentHub.Button.Secondary" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/button_secondary_text</item>
+        <item name="backgroundTint">@color/button_secondary_background</item>
+        <item name="strokeColor">@color/button_secondary_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">@dimen/radius_12</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="rippleColor">@color/on_secondary</item>
+        <item name="android:elevation">2dp</item>
+    </style><style name="Widget.StudentHub.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/button_outlined_text</item>
+        <item name="backgroundTint">@color/button_outlined_background</item>
+        <item name="strokeColor">@color/button_outlined_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">@dimen/radius_12</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="rippleColor">@color/primary</item>
+    </style><style name="Widget.StudentHub.Button.Destructive" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/button_destructive_text</item>
+        <item name="backgroundTint">@color/button_destructive_background</item>
+        <item name="strokeColor">@color/button_destructive_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">@dimen/radius_12</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="rippleColor">@color/on_error</item>
+        <item name="android:elevation">2dp</item>
+    </style><style name="Widget.StudentHub.Button.Text" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/button_text_text</item>
+        <item name="backgroundTint">@color/button_text_background</item>
+        <item name="rippleColor">@color/button_text_ripple</item>
+        <item name="cornerRadius">@dimen/radius_12</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style><style name="Widget.StudentHub.Card.Standard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">@dimen/radius_16</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/outline_variant</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="rippleColor">@color/primary</item>
+        <item name="contentPadding">@dimen/card_padding</item>
+    </style><style name="Widget.StudentHub.Card.Feature" parent="Widget.StudentHub.Card.Standard">
+        <item name="cardBackgroundColor">@color/surface_variant</item>
+        <item name="cardCornerRadius">@dimen/radius_24</item>
+        <item name="cardElevation">1dp</item>
+        <item name="strokeColor">@color/primary</item>
+        <item name="strokeWidth">1dp</item>
+    </style><style name="Widget.StudentHub.Card.Compact" parent="Widget.StudentHub.Card.Standard">
+        <item name="cardCornerRadius">@dimen/radius_12</item>
+        <item name="contentPadding">@dimen/spacing_12</item>
+    </style><style name="Widget.StudentHub.Card.ListItem" parent="Widget.StudentHub.Card.Standard">
+        <item name="cardCornerRadius">@dimen/radius_12</item>
+        <item name="contentPadding">@dimen/spacing_12</item>
+        <item name="strokeColor">@color/outline_variant</item>
+        <item name="strokeWidth">1dp</item>
+    </style><style name="Widget.StudentHub.Card.Details" parent="Widget.StudentHub.Card.Standard">
+        <item name="cardCornerRadius">@dimen/radius_16</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/outline_variant</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="contentPadding">@dimen/card_padding</item>
+    </style><style name="Widget.StudentHub.Feedback.Success" parent="android:Widget.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_feedback_success</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:paddingTop">@dimen/spacing_12</item>
+        <item name="android:paddingBottom">@dimen/spacing_12</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.BodyMedium</item>
+        <item name="android:textColor">@color/success_foreground</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+    </style><style name="Widget.StudentHub.Feedback.Error" parent="android:Widget.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_feedback_error</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:paddingTop">@dimen/spacing_12</item>
+        <item name="android:paddingBottom">@dimen/spacing_12</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.BodyMedium</item>
+        <item name="android:textColor">@color/error</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+    </style><style name="Widget.StudentHub.Feedback.Warning" parent="android:Widget.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_feedback_warning</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:paddingTop">@dimen/spacing_12</item>
+        <item name="android:paddingBottom">@dimen/spacing_12</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.BodyMedium</item>
+        <item name="android:textColor">@color/warning</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+    </style><style name="Widget.StudentHub.Feedback.Info" parent="android:Widget.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_feedback_info</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:paddingTop">@dimen/spacing_12</item>
+        <item name="android:paddingBottom">@dimen/spacing_12</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.BodyMedium</item>
+        <item name="android:textColor">@color/info</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+    </style><style name="Widget.StudentHub.Status.Pending" parent="android:Widget.TextView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_status_pending</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:paddingTop">@dimen/spacing_4</item>
+        <item name="android:paddingBottom">@dimen/spacing_4</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textColor">@color/warning</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:gravity">center</item>
+    </style><style name="Widget.StudentHub.Status.Approved" parent="android:Widget.TextView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_status_approved</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:paddingTop">@dimen/spacing_4</item>
+        <item name="android:paddingBottom">@dimen/spacing_4</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textColor">@color/success_foreground</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:gravity">center</item>
+    </style><style name="Widget.StudentHub.Status.Rejected" parent="android:Widget.TextView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_status_rejected</item>
+        <item name="android:paddingStart">@dimen/spacing_12</item>
+        <item name="android:paddingEnd">@dimen/spacing_12</item>
+        <item name="android:paddingTop">@dimen/spacing_4</item>
+        <item name="android:paddingBottom">@dimen/spacing_4</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
+        <item name="android:textColor">@color/error</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:gravity">center</item>
+    </style><style name="Widget.StudentHub.Progress.Horizontal" parent="Widget.AppCompat.ProgressBar.Horizontal">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/spacing_4</item>
+        <item name="android:progressTint">@color/primary</item>
+        <item name="android:progressBackgroundTint">@color/surface_variant</item>
+        <item name="android:indeterminateTint">@color/primary</item>
+    </style><style name="Widget.StudentHub.Progress.Circular" parent="Widget.MaterialComponents.CircularProgressIndicator">
+        <item name="android:layout_width">@dimen/icon_size_large</item>
+        <item name="android:layout_height">@dimen/icon_size_large</item>
+        <item name="indicatorSize">@dimen/icon_size_large</item>
+        <item name="indicatorColor">@color/primary</item>
+        <item name="trackColor">@color/surface_variant</item>
+        <item name="trackThickness">@dimen/spacing_4</item>
+    </style><style name="Widget.StudentHub.Progress.Indeterminate" parent="Widget.StudentHub.Progress.Circular">
+        <item name="android:indeterminate">true</item>
+    </style><style name="Widget.StudentHub.Progress.Determinate" parent="Widget.StudentHub.Progress.Horizontal">
+        <item name="android:indeterminate">false</item>
+    </style><style name="Widget.StudentHub.RadioButton" parent="Widget.MaterialComponents.CompoundButton.RadioButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
+        <item name="android:textColor">@color/selection_control_text</item>
+        <item name="buttonTint">@color/selection_control_button_tint</item>
+        <item name="android:paddingStart">@dimen/spacing_8</item>
+        <item name="android:paddingEnd">@dimen/spacing_8</item>
+        <item name="rippleColor">@color/primary</item>
+    </style><style name="Widget.StudentHub.CheckBox" parent="Widget.MaterialComponents.CompoundButton.CheckBox">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
+        <item name="android:textColor">@color/selection_control_text</item>
+        <item name="buttonTint">@color/selection_control_button_tint</item>
+        <item name="android:paddingStart">@dimen/spacing_8</item>
+        <item name="android:paddingEnd">@dimen/spacing_8</item>
+        <item name="rippleColor">@color/primary</item>
+    </style><style name="Widget.StudentHub.Switch" parent="Widget.MaterialComponents.CompoundButton.Switch">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
+        <item name="android:textColor">@color/selection_control_text</item>
+        <item name="thumbTint">@color/selection_control_switch_thumb</item>
+        <item name="trackTint">@color/selection_control_switch_track</item>
+        <item name="rippleColor">@color/primary</item>
+        <item name="useMaterialThemeColors">false</item>
     </style><style name="BottomNavigationItem">
         <item name="android:layout_width">0dp</item>
         <item name="android:layout_height">match_parent</item>
@@ -105,330 +428,7 @@
         <item name="android:layout_marginTop">2dp</item>
         <item name="android:textColor">@color/navy</item>
         <item name="android:textSize">15sp</item>
-    </style><style name="TextAppearance.StudentHub.Display" parent="TextAppearance.MaterialComponents.Headline3">
-        <item name="android:textSize">32sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:textColor">@color/on_surface</item>
-    </style><style name="TextAppearance.StudentHub.SectionTitle" parent="TextAppearance.MaterialComponents.Subtitle1">
-        <item name="android:textSize">18sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:textColor">@color/on_surface</item>
-    </style><style name="TextAppearance.StudentHub.Title" parent="TextAppearance.MaterialComponents.Headline5">
-        <item name="android:textSize">22sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:textColor">@color/on_surface</item>
-    </style><style name="TextAppearance.StudentHub.Helper" parent="TextAppearance.MaterialComponents.Caption">
-        <item name="android:textSize">12sp</item>
-        <item name="android:textStyle">normal</item>
-        <item name="android:textColor">@color/text_secondary</item>
-    </style><style name="TextAppearance.StudentHub.Error" parent="TextAppearance.MaterialComponents.Caption">
-        <item name="android:textSize">12sp</item>
-        <item name="android:textStyle">normal</item>
-        <item name="android:textColor">@color/error</item>
-    </style><style name="TextAppearance.StudentHub.CardTitle" parent="TextAppearance.MaterialComponents.Subtitle1">
-        <item name="android:textSize">16sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:textColor">@color/on_surface</item>
-    </style><style name="TextAppearance.StudentHub.Label" parent="TextAppearance.MaterialComponents.Subtitle2">
-        <item name="android:textSize">14sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:textColor">@color/on_surface</item>
-    </style><style name="TextAppearance.StudentHub.Caption" parent="TextAppearance.MaterialComponents.Caption">
-        <item name="android:textSize">12sp</item>
-        <item name="android:textStyle">normal</item>
-        <item name="android:textColor">@color/text_secondary</item>
-    </style><style name="TextAppearance.StudentHub.Headline" parent="TextAppearance.MaterialComponents.Headline4">
-        <item name="android:textSize">24sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:textColor">@color/on_surface</item>
-    </style><style name="TextAppearance.StudentHub.Body" parent="TextAppearance.MaterialComponents.Body1">
-        <item name="android:textSize">15sp</item>
-        <item name="android:textStyle">normal</item>
-        <item name="android:textColor">@color/on_surface</item>
-    </style><style name="TextAppearance.StudentHub.BodyMedium" parent="TextAppearance.MaterialComponents.Body1">
-        <item name="android:textSize">15sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:textColor">@color/on_surface</item>
-    </style><style name="Widget.StudentHub.SearchTextInputLayout" parent="Widget.StudentHub.TextInputLayout">
-        <item name="boxCornerRadiusTopStart">@dimen/radius_16</item>
-        <item name="boxCornerRadiusTopEnd">@dimen/radius_16</item>
-        <item name="boxCornerRadiusBottomStart">@dimen/radius_16</item>
-        <item name="boxCornerRadiusBottomEnd">@dimen/radius_16</item>
-        <item name="startIconTint">@color/primary</item>
-    </style><style name="Widget.StudentHub.Spinner" parent="Widget.AppCompat.Spinner">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">@dimen/input_height</item>
-        <item name="android:minHeight">@dimen/touch_target</item>
-        <item name="android:paddingStart">@dimen/spacing_12</item>
-        <item name="android:paddingEnd">@dimen/spacing_12</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
-        <item name="android:popupBackground">@color/surface</item>
-        <item name="android:dropDownVerticalOffset">4dp</item>
-    </style><style name="Widget.StudentHub.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="boxBackgroundColor">@color/surface</item>
-        <item name="boxBackgroundMode">outline</item>
-        <item name="boxStrokeColor">@color/input_box_stroke</item>
-        <item name="boxStrokeErrorColor">@color/error</item>
-        <item name="boxStrokeWidth">1dp</item>
-        <item name="boxStrokeWidthFocused">2dp</item>
-        <item name="boxCornerRadiusTopStart">@dimen/radius_12</item>
-        <item name="boxCornerRadiusTopEnd">@dimen/radius_12</item>
-        <item name="boxCornerRadiusBottomStart">@dimen/radius_12</item>
-        <item name="boxCornerRadiusBottomEnd">@dimen/radius_12</item>
-        <item name="hintTextColor">@color/input_hint_text</item>
-        <item name="hintTextAppearance">@style/TextAppearance.StudentHub.Caption</item>
-        <item name="errorTextColor">@color/error</item>
-        <item name="errorTextAppearance">@style/TextAppearance.StudentHub.Error</item>
-        <item name="helperTextTextColor">@color/text_secondary</item>
-        <item name="helperTextTextAppearance">@style/TextAppearance.StudentHub.Helper</item>
-        <item name="counterTextColor">@color/text_secondary</item>
-        <item name="counterTextAppearance">@style/TextAppearance.StudentHub.Caption</item>
-        <item name="startIconTint">@color/input_hint_text</item>
-        <item name="endIconTint">@color/input_hint_text</item>
-    </style><style name="Widget.StudentHub.TextInputEditText" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">@dimen/input_height</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
-        <item name="android:textColor">@color/input_text</item>
-        <item name="android:textColorHint">@color/input_hint_text</item>
-        <item name="android:gravity">center_vertical</item>
-    </style><style name="Widget.StudentHub.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">@dimen/button_height</item>
-        <item name="android:minHeight">@dimen/button_height</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
-        <item name="android:textAllCaps">false</item>
-        <item name="android:textColor">@color/button_outlined_text</item>
-        <item name="backgroundTint">@color/button_outlined_background</item>
-        <item name="strokeColor">@color/button_outlined_stroke</item>
-        <item name="strokeWidth">1dp</item>
-        <item name="cornerRadius">@dimen/radius_12</item>
-        <item name="android:insetTop">0dp</item>
-        <item name="android:insetBottom">0dp</item>
-        <item name="rippleColor">@color/primary</item>
-    </style><style name="Widget.StudentHub.Button.Text" parent="Widget.MaterialComponents.Button.TextButton">
-        <item name="android:layout_width">wrap_content</item>
-        <item name="android:layout_height">@dimen/button_height</item>
-        <item name="android:minHeight">@dimen/button_height</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
-        <item name="android:textAllCaps">false</item>
-        <item name="android:textColor">@color/button_text_text</item>
-        <item name="backgroundTint">@color/button_text_background</item>
-        <item name="rippleColor">@color/button_text_ripple</item>
-        <item name="cornerRadius">@dimen/radius_12</item>
-        <item name="android:insetTop">0dp</item>
-        <item name="android:insetBottom">0dp</item>
-    </style><style name="Widget.StudentHub.Button.Primary" parent="Widget.MaterialComponents.Button">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">@dimen/button_height</item>
-        <item name="android:minHeight">@dimen/button_height</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
-        <item name="android:textAllCaps">false</item>
-        <item name="android:textColor">@color/button_primary_text</item>
-        <item name="backgroundTint">@color/button_primary_background</item>
-        <item name="strokeColor">@color/button_primary_stroke</item>
-        <item name="strokeWidth">1dp</item>
-        <item name="cornerRadius">@dimen/radius_12</item>
-        <item name="android:insetTop">0dp</item>
-        <item name="android:insetBottom">0dp</item>
-        <item name="rippleColor">@color/on_primary</item>
-        <item name="android:elevation">2dp</item>
-    </style><style name="Widget.StudentHub.Button.Secondary" parent="Widget.MaterialComponents.Button">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">@dimen/button_height</item>
-        <item name="android:minHeight">@dimen/button_height</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
-        <item name="android:textAllCaps">false</item>
-        <item name="android:textColor">@color/button_secondary_text</item>
-        <item name="backgroundTint">@color/button_secondary_background</item>
-        <item name="strokeColor">@color/button_secondary_stroke</item>
-        <item name="strokeWidth">1dp</item>
-        <item name="cornerRadius">@dimen/radius_12</item>
-        <item name="android:insetTop">0dp</item>
-        <item name="android:insetBottom">0dp</item>
-        <item name="rippleColor">@color/on_secondary</item>
-        <item name="android:elevation">2dp</item>
-    </style><style name="Widget.StudentHub.Button.Destructive" parent="Widget.MaterialComponents.Button">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">@dimen/button_height</item>
-        <item name="android:minHeight">@dimen/button_height</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
-        <item name="android:textAllCaps">false</item>
-        <item name="android:textColor">@color/button_destructive_text</item>
-        <item name="backgroundTint">@color/button_destructive_background</item>
-        <item name="strokeColor">@color/button_destructive_stroke</item>
-        <item name="strokeWidth">1dp</item>
-        <item name="cornerRadius">@dimen/radius_12</item>
-        <item name="android:insetTop">0dp</item>
-        <item name="android:insetBottom">0dp</item>
-        <item name="rippleColor">@color/on_error</item>
-        <item name="android:elevation">2dp</item>
-    </style><style name="Widget.StudentHub.Card.ListItem" parent="Widget.StudentHub.Card.Standard">
-        <item name="cardCornerRadius">@dimen/radius_12</item>
-        <item name="contentPadding">@dimen/spacing_12</item>
-        <item name="strokeColor">@color/outline_variant</item>
-        <item name="strokeWidth">1dp</item>
-    </style><style name="Widget.StudentHub.Card.Details" parent="Widget.StudentHub.Card.Standard">
-        <item name="cardCornerRadius">@dimen/radius_16</item>
-        <item name="cardElevation">0dp</item>
-        <item name="strokeColor">@color/outline_variant</item>
-        <item name="strokeWidth">1dp</item>
-        <item name="contentPadding">@dimen/card_padding</item>
-    </style><style name="Widget.StudentHub.Card.Standard" parent="Widget.MaterialComponents.CardView">
-        <item name="cardBackgroundColor">@color/surface</item>
-        <item name="cardCornerRadius">@dimen/radius_16</item>
-        <item name="cardElevation">0dp</item>
-        <item name="strokeColor">@color/outline_variant</item>
-        <item name="strokeWidth">1dp</item>
-        <item name="rippleColor">@color/primary</item>
-        <item name="contentPadding">@dimen/card_padding</item>
-    </style><style name="Widget.StudentHub.Card.Feature" parent="Widget.StudentHub.Card.Standard">
-        <item name="cardBackgroundColor">@color/surface_variant</item>
-        <item name="cardCornerRadius">@dimen/radius_24</item>
-        <item name="cardElevation">1dp</item>
-        <item name="strokeColor">@color/primary</item>
-        <item name="strokeWidth">1dp</item>
-    </style><style name="Widget.StudentHub.Card.Compact" parent="Widget.StudentHub.Card.Standard">
-        <item name="cardCornerRadius">@dimen/radius_12</item>
-        <item name="contentPadding">@dimen/spacing_12</item>
-    </style><style name="Widget.StudentHub.Switch" parent="Widget.MaterialComponents.CompoundButton.Switch">
-        <item name="android:layout_width">wrap_content</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:minHeight">@dimen/touch_target</item>
-        <item name="android:gravity">center_vertical</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
-        <item name="android:textColor">@color/selection_control_text</item>
-        <item name="thumbTint">@color/selection_control_switch_thumb</item>
-        <item name="trackTint">@color/selection_control_switch_track</item>
-        <item name="rippleColor">@color/primary</item>
-        <item name="useMaterialThemeColors">false</item>
-    </style><style name="Widget.StudentHub.RadioButton" parent="Widget.MaterialComponents.CompoundButton.RadioButton">
-        <item name="android:layout_width">wrap_content</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:minHeight">@dimen/touch_target</item>
-        <item name="android:gravity">center_vertical</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
-        <item name="android:textColor">@color/selection_control_text</item>
-        <item name="buttonTint">@color/selection_control_button_tint</item>
-        <item name="android:paddingStart">@dimen/spacing_8</item>
-        <item name="android:paddingEnd">@dimen/spacing_8</item>
-        <item name="rippleColor">@color/primary</item>
-    </style><style name="Widget.StudentHub.CheckBox" parent="Widget.MaterialComponents.CompoundButton.CheckBox">
-        <item name="android:layout_width">wrap_content</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:minHeight">@dimen/touch_target</item>
-        <item name="android:gravity">center_vertical</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Body</item>
-        <item name="android:textColor">@color/selection_control_text</item>
-        <item name="buttonTint">@color/selection_control_button_tint</item>
-        <item name="android:paddingStart">@dimen/spacing_8</item>
-        <item name="android:paddingEnd">@dimen/spacing_8</item>
-        <item name="rippleColor">@color/primary</item>
-    </style><style name="Widget.StudentHub.Feedback.Info" parent="android:Widget.TextView">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:background">@drawable/bg_feedback_info</item>
-        <item name="android:paddingStart">@dimen/spacing_12</item>
-        <item name="android:paddingEnd">@dimen/spacing_12</item>
-        <item name="android:paddingTop">@dimen/spacing_12</item>
-        <item name="android:paddingBottom">@dimen/spacing_12</item>
-        <item name="android:gravity">center_vertical</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.BodyMedium</item>
-        <item name="android:textColor">@color/info</item>
-        <item name="android:minHeight">@dimen/touch_target</item>
-    </style><style name="Widget.StudentHub.Progress.Horizontal" parent="Widget.AppCompat.ProgressBar.Horizontal">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:minHeight">@dimen/spacing_4</item>
-        <item name="android:progressTint">@color/primary</item>
-        <item name="android:progressBackgroundTint">@color/surface_variant</item>
-        <item name="android:indeterminateTint">@color/primary</item>
-    </style><style name="Widget.StudentHub.Feedback.Warning" parent="android:Widget.TextView">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:background">@drawable/bg_feedback_warning</item>
-        <item name="android:paddingStart">@dimen/spacing_12</item>
-        <item name="android:paddingEnd">@dimen/spacing_12</item>
-        <item name="android:paddingTop">@dimen/spacing_12</item>
-        <item name="android:paddingBottom">@dimen/spacing_12</item>
-        <item name="android:gravity">center_vertical</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.BodyMedium</item>
-        <item name="android:textColor">@color/warning</item>
-        <item name="android:minHeight">@dimen/touch_target</item>
-    </style><style name="Widget.StudentHub.Status.Pending" parent="android:Widget.TextView">
-        <item name="android:layout_width">wrap_content</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:background">@drawable/bg_status_pending</item>
-        <item name="android:paddingStart">@dimen/spacing_12</item>
-        <item name="android:paddingEnd">@dimen/spacing_12</item>
-        <item name="android:paddingTop">@dimen/spacing_4</item>
-        <item name="android:paddingBottom">@dimen/spacing_4</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
-        <item name="android:textColor">@color/warning</item>
-        <item name="android:textAllCaps">true</item>
-        <item name="android:gravity">center</item>
-    </style><style name="Widget.StudentHub.Status.Rejected" parent="android:Widget.TextView">
-        <item name="android:layout_width">wrap_content</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:background">@drawable/bg_status_rejected</item>
-        <item name="android:paddingStart">@dimen/spacing_12</item>
-        <item name="android:paddingEnd">@dimen/spacing_12</item>
-        <item name="android:paddingTop">@dimen/spacing_4</item>
-        <item name="android:paddingBottom">@dimen/spacing_4</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
-        <item name="android:textColor">@color/error</item>
-        <item name="android:textAllCaps">true</item>
-        <item name="android:gravity">center</item>
-    </style><style name="Widget.StudentHub.Feedback.Error" parent="android:Widget.TextView">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:background">@drawable/bg_feedback_error</item>
-        <item name="android:paddingStart">@dimen/spacing_12</item>
-        <item name="android:paddingEnd">@dimen/spacing_12</item>
-        <item name="android:paddingTop">@dimen/spacing_12</item>
-        <item name="android:paddingBottom">@dimen/spacing_12</item>
-        <item name="android:gravity">center_vertical</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.BodyMedium</item>
-        <item name="android:textColor">@color/error</item>
-        <item name="android:minHeight">@dimen/touch_target</item>
-    </style><style name="Widget.StudentHub.Progress.Determinate" parent="Widget.StudentHub.Progress.Horizontal">
-        <item name="android:indeterminate">false</item>
-    </style><style name="Widget.StudentHub.Status.Approved" parent="android:Widget.TextView">
-        <item name="android:layout_width">wrap_content</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:background">@drawable/bg_status_approved</item>
-        <item name="android:paddingStart">@dimen/spacing_12</item>
-        <item name="android:paddingEnd">@dimen/spacing_12</item>
-        <item name="android:paddingTop">@dimen/spacing_4</item>
-        <item name="android:paddingBottom">@dimen/spacing_4</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.Label</item>
-        <item name="android:textColor">@color/success_foreground</item>
-        <item name="android:textAllCaps">true</item>
-        <item name="android:gravity">center</item>
-    </style><style name="Widget.StudentHub.Feedback.Success" parent="android:Widget.TextView">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:background">@drawable/bg_feedback_success</item>
-        <item name="android:paddingStart">@dimen/spacing_12</item>
-        <item name="android:paddingEnd">@dimen/spacing_12</item>
-        <item name="android:paddingTop">@dimen/spacing_12</item>
-        <item name="android:paddingBottom">@dimen/spacing_12</item>
-        <item name="android:gravity">center_vertical</item>
-        <item name="android:textAppearance">@style/TextAppearance.StudentHub.BodyMedium</item>
-        <item name="android:textColor">@color/success_foreground</item>
-        <item name="android:minHeight">@dimen/touch_target</item>
-    </style><style name="Widget.StudentHub.Progress.Circular" parent="Widget.MaterialComponents.CircularProgressIndicator">
-        <item name="android:layout_width">@dimen/icon_size_large</item>
-        <item name="android:layout_height">@dimen/icon_size_large</item>
-        <item name="indicatorSize">@dimen/icon_size_large</item>
-        <item name="indicatorColor">@color/primary</item>
-        <item name="trackColor">@color/surface_variant</item>
-        <item name="trackThickness">@dimen/spacing_4</item>
-    </style><style name="Widget.StudentHub.Progress.Indeterminate" parent="Widget.StudentHub.Progress.Circular">
-        <item name="android:indeterminate">true</item>
-    </style></file><file path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\values-night\colors.xml" qualifiers="night-v8"><color name="navy">#FFFFFF</color><color name="primary">#55CFC1</color><color name="teal">#55CFC1</color><color name="light_blue">#244E66</color><color name="white">#FFFFFF</color><color name="background">#0F1F3D</color><color name="success">#55CFC1</color><color name="error">#FFB4AB</color><color name="text_primary">@color/on_surface</color><color name="text_secondary">#BFC9D9</color><color name="divider">@color/outline_variant</color><color name="surface">#1D3557</color><color name="on_surface">#FFFFFF</color><color name="error_container">#93000A</color><color name="outline">#9FB2C9</color><color name="on_disabled">#D1D9E6</color><color name="on_secondary">#172B4D</color><color name="on_background">#FFFFFF</color><color name="outline_variant">#4C6684</color><color name="on_success">#102A2B</color><color name="disabled">#71839A</color><color name="secondary">#A9C7E8</color><color name="surface_variant">#304B70</color><color name="on_primary">#102A2B</color><color name="on_error">#690005</color><color name="on_surface_variant">#D1D9E6</color><color name="brand_navy">#172B4D</color><color name="info_container">#244E66</color><color name="on_info">#0F1F3D</color><color name="warning">#FFD6A5</color><color name="warning_container">#5C2600</color><color name="info">#A9C7E8</color><color name="success_container">#244E66</color><color name="on_warning">#5C2600</color><color name="success_foreground">#55CFC1</color><color name="disabled_foreground">#FFFFFF</color></file><file path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\values-night\themes.xml" qualifiers="night-v8"><style name="Theme.StudentHub" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    </style></file><file path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values-night\colors.xml" qualifiers="night-v8"><color name="navy">#FFFFFF</color><color name="brand_navy">#172B4D</color><color name="teal">#55CFC1</color><color name="white">#FFFFFF</color><color name="light_blue">#244E66</color><color name="primary">#55CFC1</color><color name="secondary">#A9C7E8</color><color name="background">#0F1F3D</color><color name="surface">#1D3557</color><color name="surface_variant">#304B70</color><color name="on_primary">#102A2B</color><color name="on_secondary">#172B4D</color><color name="on_background">#FFFFFF</color><color name="on_surface">#FFFFFF</color><color name="on_surface_variant">#D1D9E6</color><color name="outline">#9FB2C9</color><color name="outline_variant">#4C6684</color><color name="error">#FFB4AB</color><color name="on_error">#690005</color><color name="error_container">#93000A</color><color name="success">#55CFC1</color><color name="on_success">#102A2B</color><color name="success_container">#244E66</color><color name="success_foreground">#55CFC1</color><color name="warning">#FFD6A5</color><color name="on_warning">#5C2600</color><color name="warning_container">#5C2600</color><color name="info">#A9C7E8</color><color name="on_info">#0F1F3D</color><color name="info_container">#244E66</color><color name="disabled">#71839A</color><color name="on_disabled">#D1D9E6</color><color name="disabled_foreground">#FFFFFF</color><color name="text_primary">@color/on_surface</color><color name="text_secondary">#BFC9D9</color><color name="divider">@color/outline_variant</color></file><file path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values-night\themes.xml" qualifiers="night-v8"><style name="Theme.StudentHub" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="colorPrimary">@color/primary</item>
         <item name="colorPrimaryVariant">@color/brand_navy</item>
         <item name="colorSecondary">@color/secondary</item>
@@ -463,7 +463,7 @@
         <item name="android:background">?attr/selectableItemBackground</item>
         <item name="android:textColor">@color/text_secondary</item>
         <item name="android:textSize">14sp</item>
-    </style></file><file path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\values-night-v27\themes.xml" qualifiers="night-v27"><style name="Theme.StudentHub" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    </style></file><file path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values-night-v27\themes.xml" qualifiers="night-v27"><style name="Theme.StudentHub" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="colorPrimary">@color/primary</item>
         <item name="colorPrimaryVariant">@color/brand_navy</item>
         <item name="colorSecondary">@color/secondary</item>
@@ -490,7 +490,7 @@
         <item name="android:windowBackground">@color/background</item>
         <item name="android:textColorPrimary">@color/white</item>
         <item name="android:textColorSecondary">@color/text_secondary</item>
-    </style></file><file path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\values-v27\themes.xml" qualifiers="v27"><style name="Theme.StudentHub" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    </style></file><file path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values-v27\themes.xml" qualifiers="v27"><style name="Theme.StudentHub" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="colorPrimary">@color/primary</item>
         <item name="colorPrimaryVariant">@color/brand_navy</item>
         <item name="colorSecondary">@color/secondary</item>
@@ -517,4 +517,4 @@
         <item name="android:windowBackground">@color/background</item>
         <item name="android:textColorPrimary">@color/text_primary</item>
         <item name="android:textColorSecondary">@color/text_secondary</item>
-    </style></file><file name="activity_reset_password" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_reset_password.xml" qualifiers="" type="layout"/><file name="input_box_stroke" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\input_box_stroke.xml" qualifiers="" type="color"/><file name="input_hint_text" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\input_hint_text.xml" qualifiers="" type="color"/><file name="input_text" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\input_text.xml" qualifiers="" type="color"/><file name="button_destructive_background" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_destructive_background.xml" qualifiers="" type="color"/><file name="button_destructive_stroke" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_destructive_stroke.xml" qualifiers="" type="color"/><file name="button_destructive_text" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_destructive_text.xml" qualifiers="" type="color"/><file name="button_outlined_background" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_outlined_background.xml" qualifiers="" type="color"/><file name="button_outlined_stroke" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_outlined_stroke.xml" qualifiers="" type="color"/><file name="button_outlined_text" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_outlined_text.xml" qualifiers="" type="color"/><file name="button_primary_background" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_primary_background.xml" qualifiers="" type="color"/><file name="button_primary_stroke" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_primary_stroke.xml" qualifiers="" type="color"/><file name="button_secondary_background" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_secondary_background.xml" qualifiers="" type="color"/><file name="button_secondary_stroke" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_secondary_stroke.xml" qualifiers="" type="color"/><file name="button_text_ripple" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_text_ripple.xml" qualifiers="" type="color"/><file name="button_text_text" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_text_text.xml" qualifiers="" type="color"/><file name="button_primary_text" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_primary_text.xml" qualifiers="" type="color"/><file name="button_secondary_text" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_secondary_text.xml" qualifiers="" type="color"/><file name="button_text_background" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_text_background.xml" qualifiers="" type="color"/><file name="bg_avatar_circle" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_avatar_circle.xml" qualifiers="" type="drawable"/><file name="bg_image_placeholder" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_placeholder.xml" qualifiers="" type="drawable"/><file name="bg_image_rounded" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_rounded.xml" qualifiers="" type="drawable"/><file name="bg_image_rounded_large" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_rounded_large.xml" qualifiers="" type="drawable"/><file name="bg_image_rounded_small" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_rounded_small.xml" qualifiers="" type="drawable"/><file name="bg_image_standard" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_standard.xml" qualifiers="" type="drawable"/><file name="selection_control_button_tint" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\selection_control_button_tint.xml" qualifiers="" type="color"/><file name="selection_control_switch_thumb" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\selection_control_switch_thumb.xml" qualifiers="" type="color"/><file name="selection_control_switch_track" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\selection_control_switch_track.xml" qualifiers="" type="color"/><file name="selection_control_text" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\color\selection_control_text.xml" qualifiers="" type="color"/><file name="bg_feedback_error" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_feedback_error.xml" qualifiers="" type="drawable"/><file name="bg_feedback_info" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_feedback_info.xml" qualifiers="" type="drawable"/><file name="bg_feedback_success" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_feedback_success.xml" qualifiers="" type="drawable"/><file name="bg_feedback_warning" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_feedback_warning.xml" qualifiers="" type="drawable"/><file name="bg_status_approved" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_status_approved.xml" qualifiers="" type="drawable"/><file name="bg_status_pending" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_status_pending.xml" qualifiers="" type="drawable"/><file name="bg_status_rejected" path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_status_rejected.xml" qualifiers="" type="drawable"/></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\build\generated\res\resValues\debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="E:\Saira Project\Student Registration Kotlin\StudentHub\app\build\generated\res\resValues\debug"/></dataSet><mergedItems/></merger>
+    </style></file></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\build\generated\res\resValues\debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\build\generated\res\resValues\debug"/></dataSet><mergedItems/></merger>

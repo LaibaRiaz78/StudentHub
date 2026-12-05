@@ -117,9 +117,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/spacing_24"
                 android:text="@string/by_department"
-                android:textColor="@color/navy"
-                android:textSize="18sp"
-                android:textStyle="bold" />
+                style="@style/TextAppearance.StudentHub.SectionTitle" />
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -128,15 +126,12 @@
                 android:orientation="horizontal">
 
                 <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.StudentHub.Card.Standard"
                     android:layout_width="0dp"
                     android:layout_height="112dp"
                     android:layout_marginEnd="@dimen/spacing_8"
                     android:layout_weight="1"
-                    app:cardBackgroundColor="@color/surface"
-                    app:cardCornerRadius="@dimen/radius_16"
-                    app:cardElevation="0dp"
-                    app:strokeColor="@color/divider"
-                    app:strokeWidth="1dp">
+                    app:contentPadding="0dp">
 
                     <LinearLayout
                         android:layout_width="match_parent"
@@ -154,25 +149,19 @@
                             android:textStyle="bold" />
 
                         <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
+                            style="@style/TextAppearance.StudentHub.Caption"
                             android:layout_marginTop="@dimen/spacing_4"
-                            android:text="Pending"
-                            android:textColor="@color/text_secondary"
-                            android:textSize="12sp" />
+                            android:text="Pending" />
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
 
                 <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.StudentHub.Card.Standard"
                     android:layout_width="0dp"
                     android:layout_height="112dp"
                     android:layout_marginStart="@dimen/spacing_8"
                     android:layout_weight="1"
-                    app:cardBackgroundColor="@color/surface"
-                    app:cardCornerRadius="@dimen/radius_16"
-                    app:cardElevation="0dp"
-                    app:strokeColor="@color/divider"
-                    app:strokeWidth="1dp">
+                    app:contentPadding="0dp">
 
                     <LinearLayout
                         android:layout_width="match_parent"
@@ -190,25 +179,19 @@
                             android:textStyle="bold" />
 
                         <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
+                            style="@style/TextAppearance.StudentHub.Caption"
                             android:layout_marginTop="@dimen/spacing_4"
-                            android:text="Approved"
-                            android:textColor="@color/text_secondary"
-                            android:textSize="12sp" />
+                            android:text="Approved" />
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
             </LinearLayout>
 
             <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.StudentHub.Card.Standard"
                 android:layout_width="match_parent"
                 android:layout_height="88dp"
                 android:layout_marginTop="@dimen/spacing_12"
-                app:cardBackgroundColor="@color/surface"
-                app:cardCornerRadius="@dimen/radius_16"
-                app:cardElevation="0dp"
-                app:strokeColor="@color/divider"
-                app:strokeWidth="1dp">
+                app:contentPadding="0dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -226,12 +209,9 @@
                         android:textStyle="bold" />
 
                     <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
+                        style="@style/TextAppearance.StudentHub.Caption"
                         android:layout_marginStart="@dimen/spacing_12"
-                        android:text="Rejected applications"
-                        android:textColor="@color/text_secondary"
-                        android:textSize="13sp" />
+                        android:text="Rejected applications" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
@@ -345,9 +325,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:text="@string/recent_registrations"
-                    android:textColor="@color/navy"
-                    android:textSize="18sp"
-                    android:textStyle="bold" />
+                    style="@style/TextAppearance.StudentHub.SectionTitle" />
             </LinearLayout>
 
             <LinearLayout

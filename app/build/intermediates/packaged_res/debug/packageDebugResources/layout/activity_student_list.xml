@@ -26,14 +26,12 @@
             app:tint="@color/navy" />
 
         <TextView
+            style="@style/TextAppearance.StudentHub.Title"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="@dimen/spacing_8"
             android:layout_weight="1"
-            android:text="@string/student_records"
-            android:textColor="@color/navy"
-            android:textSize="22sp"
-            android:textStyle="bold" />
+            android:text="@string/student_records" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/buttonSort"
@@ -56,29 +54,20 @@
         android:paddingBottom="@dimen/spacing_12">
 
         <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.StudentHub.SearchTextInputLayout"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="@string/search_students"
-            app:boxBackgroundColor="@color/surface"
-            app:boxBackgroundMode="outline"
-            app:boxCornerRadiusBottomEnd="@dimen/radius_16"
-            app:boxCornerRadiusBottomStart="@dimen/radius_16"
-            app:boxCornerRadiusTopEnd="@dimen/radius_16"
-            app:boxCornerRadiusTopStart="@dimen/radius_16"
-            app:boxStrokeColor="@color/divider"
-            app:hintTextColor="@color/text_secondary"
-            app:startIconDrawable="@drawable/ic_search"
-            app:startIconTint="@color/teal">
+            app:startIconDrawable="@drawable/ic_search">
 
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/inputSearch"
+                style="@style/Widget.StudentHub.TextInputEditText"
                 android:layout_width="match_parent"
                 android:layout_height="@dimen/input_height"
                 android:autofillHints="none"
                 android:inputType="text"
-                android:singleLine="true"
-                android:textColor="@color/text_primary"
-                android:textColorHint="@color/text_secondary" />
+                android:singleLine="true" />
         </com.google.android.material.textfield.TextInputLayout>
 
         <LinearLayout
@@ -90,24 +79,20 @@
 
             <Spinner
                 android:id="@+id/spinnerDepartmentFilter"
+                style="@style/Widget.StudentHub.Spinner"
                 android:layout_width="0dp"
                 android:layout_height="48dp"
                 android:layout_weight="1"
-                android:background="@drawable/bg_filter_chip"
-                android:paddingStart="@dimen/spacing_12"
-                android:paddingEnd="@dimen/spacing_12"
-                android:popupBackground="@color/surface" />
+                android:background="@drawable/bg_filter_chip" />
 
             <Spinner
                 android:id="@+id/spinnerStatusFilter"
+                style="@style/Widget.StudentHub.Spinner"
                 android:layout_width="0dp"
                 android:layout_height="48dp"
                 android:layout_marginStart="@dimen/spacing_8"
                 android:layout_weight="1"
-                android:background="@drawable/bg_filter_chip"
-                android:paddingStart="@dimen/spacing_12"
-                android:paddingEnd="@dimen/spacing_12"
-                android:popupBackground="@color/surface" />
+                android:background="@drawable/bg_filter_chip" />
         </LinearLayout>
     </LinearLayout>
 
@@ -136,14 +121,12 @@
         </FrameLayout>
 
         <TextView
+            style="@style/TextAppearance.StudentHub.CardTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/spacing_16"
             android:gravity="center"
-            android:text="@string/no_students"
-            android:textColor="@color/text_primary"
-            android:textSize="16sp"
-            android:textStyle="bold" />
+            android:text="@string/no_students" />
     </LinearLayout>
 
     <androidx.recyclerview.widget.RecyclerView

@@ -7,7 +7,7 @@
             android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_back"
             app:tint="@color/navy" android:contentDescription="@string/back"/>
         <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="@dimen/spacing_8"
-            android:text="Notifications" android:textColor="@color/navy" android:textSize="22sp" android:textStyle="bold"/>
+            android:text="Notifications" style="@style/TextAppearance.StudentHub.Title"/>
         <com.google.android.material.button.MaterialButton android:id="@+id/buttonMarkAll" style="@style/Widget.MaterialComponents.Button.TextButton"
             android:layout_width="wrap_content" android:layout_height="@dimen/touch_target" android:text="Mark all read" android:textAllCaps="false" android:textColor="@color/teal"/>
     </LinearLayout>

@@ -2,12 +2,13 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent" android:layout_height="wrap_content"
     android:layout_marginBottom="10dp" app:cardCornerRadius="14dp"
-    app:cardBackgroundColor="@color/white" app:strokeColor="@color/divider" app:strokeWidth="1dp">
+    app:cardBackgroundColor="@color/surface" app:strokeColor="@color/divider" app:strokeWidth="1dp">
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
         android:orientation="vertical" android:padding="14dp">
-        <TextView android:id="@+id/textNotificationTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:textColor="@color/navy" android:textSize="15sp" android:textStyle="bold"/>
-        <TextView android:id="@+id/textNotificationMessage" android:layout_width="match_parent" android:layout_height="wrap_content"
+        <TextView android:id="@+id/textNotificationTitle" style="@style/TextAppearance.StudentHub.BodyMedium"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/textNotificationMessage" style="@style/TextAppearance.StudentHub.Body"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
             android:layout_marginTop="4dp" android:textColor="@color/text_secondary"/>
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

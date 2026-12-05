@@ -4,7 +4,7 @@
             "outputFile": "com.example.studenthub.app-mergeDebugResources-33:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\Usama Riaz\\.gradle\\caches\\8.10.2\\transforms\\d3b823372504f357b6792e0264a6d624\\transformed\\material-1.12.0\\res\\values-h550dp-port-v13\\values-h550dp-port-v13.xml",
+                    "source": "C:\\Users\\riazl\\.gradle\\caches\\8.10.2\\transforms\\d3b823372504f357b6792e0264a6d624\\transformed\\material-1.12.0\\res\\values-h550dp-port-v13\\values-h550dp-port-v13.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

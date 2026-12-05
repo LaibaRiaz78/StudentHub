@@ -12,13 +12,15 @@
             <ImageView android:layout_width="52dp" android:layout_height="52dp" android:layout_gravity="center"
                 android:src="@drawable/ic_studenthub" android:contentDescription="@string/app_logo" app:tint="@color/navy"/>
         </FrameLayout>
-        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_16"
-            android:text="StudentHub" android:textColor="@color/navy" android:textSize="26sp" android:textStyle="bold"/>
-        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/spacing_16" app:cardBackgroundColor="@color/surface" app:cardCornerRadius="@dimen/radius_16"
-            app:cardElevation="0dp" app:strokeColor="@color/divider" app:strokeWidth="1dp">
-            <TextView android:id="@+id/textAbout" android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:lineSpacingExtra="@dimen/spacing_4" android:padding="@dimen/card_padding" android:textColor="@color/text_primary" android:textSize="15sp"/>
+        <TextView style="@style/TextAppearance.StudentHub.Headline"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_16"
+            android:text="StudentHub" android:textSize="26sp"/>
+        <com.google.android.material.card.MaterialCardView style="@style/Widget.StudentHub.Card.Standard"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_16" app:contentPadding="0dp">
+            <TextView style="@style/TextAppearance.StudentHub.Body"
+                android:id="@+id/textAbout" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_4" android:padding="@dimen/card_padding"/>
         </com.google.android.material.card.MaterialCardView>
     </LinearLayout>
 </ScrollView>

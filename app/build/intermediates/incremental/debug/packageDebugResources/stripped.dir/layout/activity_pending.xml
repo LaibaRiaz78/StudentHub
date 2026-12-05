@@ -1,0 +1,45 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background" android:fillViewport="true" android:overScrollMode="never" android:scrollbars="none">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_horizontal" android:orientation="vertical" android:padding="@dimen/spacing_24">
+        <FrameLayout android:layout_width="88dp" android:layout_height="88dp" android:layout_marginTop="@dimen/spacing_32"
+            android:background="@drawable/bg_logo_circle">
+            <ImageView android:layout_width="52dp" android:layout_height="52dp" android:layout_gravity="center"
+                android:src="@drawable/ic_studenthub" android:contentDescription="@string/app_logo" app:tint="@color/navy"/>
+        </FrameLayout>
+        <TextView style="@style/TextAppearance.StudentHub.Label"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_24"
+            android:text="PENDING" android:textColor="@color/teal"/>
+        <TextView style="@style/TextAppearance.StudentHub.Headline"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_8"
+            android:gravity="center" android:text="Your Application is Under Review"/>
+        <com.google.android.material.card.MaterialCardView style="@style/Widget.StudentHub.Card.Standard"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_24" app:contentPadding="0dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center"
+                android:orientation="vertical" android:padding="@dimen/card_padding">
+                <TextView style="@style/TextAppearance.StudentHub.SectionTitle"
+                    android:id="@+id/textPendingName" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView style="@style/TextAppearance.StudentHub.Body"
+                    android:id="@+id/textPendingId" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_4" android:textColor="@color/text_secondary"/>
+                <TextView style="@style/TextAppearance.StudentHub.Body"
+                    android:id="@+id/textPendingDate" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_4" android:textColor="@color/text_secondary"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView style="@style/TextAppearance.StudentHub.Body"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_20"
+            android:gravity="center" android:text="The administration is reviewing your application. Check again after a decision has been made."
+            android:textColor="@color/text_secondary"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/buttonCheckStatus"
+            android:layout_width="match_parent" android:layout_height="@dimen/button_height" android:layout_marginTop="@dimen/spacing_24"
+            android:backgroundTint="@color/teal" android:text="Check Status" android:textAllCaps="false" android:textColor="@color/white" app:cornerRadius="@dimen/radius_12"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/buttonLogout"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height" android:layout_marginTop="@dimen/spacing_8"
+            android:text="@string/logout" android:textAllCaps="false" android:textColor="@color/navy" app:cornerRadius="@dimen/radius_12" app:strokeColor="@color/divider"/>
+    </LinearLayout>
+</ScrollView>
