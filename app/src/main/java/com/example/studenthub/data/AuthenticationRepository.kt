@@ -7,8 +7,15 @@ import io.github.jan.supabase.auth.providers.builtin.Email
 import io.github.jan.supabase.auth.status.SessionStatus
 import io.github.jan.supabase.functions.functions
 import kotlinx.coroutines.withTimeoutOrNull
+import kotlinx.coroutines.CancellationException
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.put
+import java.util.Locale
+
+class RoleVerificationException(cause: Throwable) : IllegalStateException(
+    "Your credentials were accepted, but StudentHub could not verify your account role. Check your connection and account permissions, then try again.",
+    cause
+)
 
 object AuthenticationRepository {
     private const val SESSION_INITIALIZATION_TIMEOUT_MILLIS = 15_000L
@@ -31,7 +38,7 @@ object AuthenticationRepository {
         password: String
     ): Boolean {
         client.auth.signUpWith(Email, redirectUrl = null) {
-            this.email = email
+            this.email = normalizeEmail(email)
             this.password = password
             data = buildJsonObject {
                 put("full_name", fullName)
@@ -57,23 +64,24 @@ object AuthenticationRepository {
         return true
     }
 
-    suspend fun signIn(email: String, password: String) {
+    suspend fun signIn(email: String, password: String): ApplicationStatus? {
         client.auth.signInWith(Email) {
-            this.email = email
+            this.email = normalizeEmail(email)
             this.password = password
         }
         val userId = client.auth.currentSessionOrNull()?.user?.id
             ?: error("Authentication succeeded without an active session.")
-        if (AdminRepository.isAdmin(userId)) {
+        if (isAdminForSession(userId, clearOnFailure = true)) {
             SessionManager.startAdmin(userId)
-            return
+            return null
         }
-        val student = StudentRepository.getStudentForUser(userId)
+        val student = studentForSession(userId, clearOnFailure = true)
         if (student == null) {
-            client.auth.signOut()
+            clearLocalSession()
             error("This account is not registered as a student or administrator.")
         }
         SessionManager.startStudent(userId, student.id)
+        return student.status
     }
 
     suspend fun restoreSession(): ApplicationStatus? {
@@ -97,14 +105,13 @@ object AuthenticationRepository {
             SessionStatus.Initializing ->
                 error("Authentication is still initializing. Please sign in again.")
         }
-        if (AdminRepository.isAdmin(userId)) {
+        if (isAdminForSession(userId, clearOnFailure = false)) {
             SessionManager.startAdmin(userId)
             return null
         }
-        val student = StudentRepository.getStudentForUser(userId)
+        val student = studentForSession(userId, clearOnFailure = false)
         if (student == null) {
-            client.auth.signOut()
-            SessionManager.clear()
+            clearLocalSession()
             return null
         }
         SessionManager.startStudent(userId, student.id)
@@ -114,7 +121,7 @@ object AuthenticationRepository {
     suspend fun requestPasswordReset(email: String) {
         SupabaseClientProvider.beginPasswordResetRequest()
         recoveryClient.auth.resetPasswordForEmail(
-            email = email,
+            email = normalizeEmail(email),
             redirectUrl = SupabaseClientProvider.PASSWORD_RESET_REDIRECT_URL
         )
         SupabaseClientProvider.awaitPasswordResetVerifierSaved()
@@ -166,7 +173,7 @@ object AuthenticationRepository {
 
     suspend fun updateEmail(email: String): EmailUpdateResult {
         val userInfo = client.auth.updateUser {
-            this.email = email
+            this.email = normalizeEmail(email)
         }
         val pendingEmail = userInfo.newEmail?.takeIf(String::isNotBlank)
         val confirmationSent = pendingEmail != null ||
@@ -180,8 +187,11 @@ object AuthenticationRepository {
     }
 
     suspend fun signOut() {
-        client.auth.signOut()
-        SessionManager.clear()
+        try {
+            client.auth.signOut()
+        } finally {
+            clearLocalSession()
+        }
     }
 
     suspend fun deleteAccount(userId: String? = null) {
@@ -190,8 +200,44 @@ object AuthenticationRepository {
             body = com.example.studenthub.data.models.DeleteAccountRequest(userId)
         )
         if (userId == null || userId == SessionManager.currentUserId) {
+            clearLocalSession()
+        }
+    }
+
+    private suspend fun isAdminForSession(
+        userId: String,
+        clearOnFailure: Boolean
+    ): Boolean =
+        try {
+            AdminRepository.isAdmin(userId)
+        } catch (cancellation: CancellationException) {
+            throw cancellation
+        } catch (error: Exception) {
+            if (clearOnFailure) clearLocalSession()
+            throw RoleVerificationException(error)
+        }
+
+    private suspend fun studentForSession(
+        userId: String,
+        clearOnFailure: Boolean
+    ) =
+        try {
+            StudentRepository.getStudentForUser(userId)
+        } catch (cancellation: CancellationException) {
+            throw cancellation
+        } catch (error: Exception) {
+            if (clearOnFailure) clearLocalSession()
+            throw RoleVerificationException(error)
+        }
+
+    private suspend fun clearLocalSession() {
+        try {
             client.auth.clearSession()
+        } finally {
             SessionManager.clear()
         }
     }
+
+    private fun normalizeEmail(email: String): String =
+        email.trim().lowercase(Locale.ROOT)
 }

@@ -10,7 +10,7 @@ public final class BuildConfig {
   public static final int VERSION_CODE = 1;
   public static final String VERSION_NAME = "1.0";
   // Field from default config.
-  public static final String SUPABASE_PUBLISHABLE_KEY = "";
+  public static final String SUPABASE_PUBLISHABLE_KEY = "sb_publishable_b7cgm0NhhJuA0pKxOwIRag_VD18NF40";
   // Field from default config.
-  public static final String SUPABASE_URL = "";
+  public static final String SUPABASE_URL = "https://pbbspfwaaovsglobmqtp.supabase.co";
 }

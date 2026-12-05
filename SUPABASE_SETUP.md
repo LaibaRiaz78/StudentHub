@@ -18,6 +18,15 @@ Do not run it as part of the Supabase setup.
    sign-in/registration client retains its existing authentication flow. The
    recovery client stores its PKCE verifier persistently and waits for that write
    before the reset-email request completes.
+
+   Email delivery limits and SMTP settings are managed by Supabase, not by the
+   Android app or the checked-in `supabase/config.toml`. If password recovery
+   returns `Email rate limit exceeded`, stop retrying and check
+   **Authentication → Rate Limits** and the project's email provider/SMTP
+   configuration in the Dashboard. Confirm the sender/domain is verified and
+   review provider delivery limits and logs. Do not disable email confirmation or
+   raise limits to bypass provider throttling; use the supported password-reset
+   flow after the limit window expires.
 3. Install the Supabase CLI on Windows. The official Windows package manager is
    Scoop. If `scoop --version` fails, install Scoop from its official instructions
    at https://scoop.sh/ first. Then run:
