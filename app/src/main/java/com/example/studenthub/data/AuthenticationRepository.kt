@@ -1,13 +1,14 @@
 package com.example.studenthub.data
 
+import android.util.Log
 import com.example.studenthub.models.ApplicationStatus
 import com.example.studenthub.utils.SessionManager
 import io.github.jan.supabase.auth.auth
 import io.github.jan.supabase.auth.providers.builtin.Email
 import io.github.jan.supabase.auth.status.SessionStatus
 import io.github.jan.supabase.functions.functions
-import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.put
 import java.util.Locale
@@ -18,6 +19,7 @@ class RoleVerificationException(cause: Throwable) : IllegalStateException(
 )
 
 object AuthenticationRepository {
+    private const val TAG = "StudentHub.AuthFlow"
     private const val SESSION_INITIALIZATION_TIMEOUT_MILLIS = 15_000L
 
     private val client get() = SupabaseClientProvider.client
@@ -65,22 +67,37 @@ object AuthenticationRepository {
     }
 
     suspend fun signIn(email: String, password: String): ApplicationStatus? {
-        client.auth.signInWith(Email) {
-            this.email = normalizeEmail(email)
-            this.password = password
+        Log.i(TAG, "Authentication request started")
+        try {
+            client.auth.signInWith(Email) {
+                this.email = normalizeEmail(email)
+                this.password = password
+            }
+        } catch (cancellation: CancellationException) {
+            throw cancellation
+        } catch (error: Exception) {
+            Log.e(TAG, "Authentication request failed (${error.javaClass.simpleName})")
+            throw error
         }
+        Log.i(TAG, "Authentication succeeded")
         val userId = client.auth.currentSessionOrNull()?.user?.id
-            ?: error("Authentication succeeded without an active session.")
+            ?: run {
+                Log.e(TAG, "Authenticated response had no current user session")
+                error("Authentication succeeded without an active session.")
+            }
         if (isAdminForSession(userId, clearOnFailure = true)) {
             SessionManager.startAdmin(userId)
+            Log.i(TAG, "Admin session initialized")
             return null
         }
         val student = studentForSession(userId, clearOnFailure = true)
         if (student == null) {
             clearLocalSession()
+            Log.w(TAG, "Authenticated user has no admin or student record")
             error("This account is not registered as a student or administrator.")
         }
         SessionManager.startStudent(userId, student.id)
+        Log.i(TAG, "Student session initialized")
         return student.status
     }
 
@@ -209,10 +226,14 @@ object AuthenticationRepository {
         clearOnFailure: Boolean
     ): Boolean =
         try {
-            AdminRepository.isAdmin(userId)
+            Log.d(TAG, "Checking admin allowlist")
+            val isAdmin = AdminRepository.isAdmin(userId)
+            Log.d(TAG, if (isAdmin) "Admin allowlist matched" else "Admin allowlist did not match")
+            isAdmin
         } catch (cancellation: CancellationException) {
             throw cancellation
         } catch (error: Exception) {
+            Log.e(TAG, "Admin allowlist query failed (${error.javaClass.simpleName})")
             if (clearOnFailure) clearLocalSession()
             throw RoleVerificationException(error)
         }
@@ -222,10 +243,14 @@ object AuthenticationRepository {
         clearOnFailure: Boolean
     ) =
         try {
-            StudentRepository.getStudentForUser(userId)
+            Log.d(TAG, "Loading student record")
+            StudentRepository.getStudentForUser(userId).also { student ->
+                Log.d(TAG, if (student == null) "No student record found" else "Student record loaded")
+            }
         } catch (cancellation: CancellationException) {
             throw cancellation
         } catch (error: Exception) {
+            Log.e(TAG, "Student record query or decoding failed (${error.javaClass.simpleName})")
             if (clearOnFailure) clearLocalSession()
             throw RoleVerificationException(error)
         }

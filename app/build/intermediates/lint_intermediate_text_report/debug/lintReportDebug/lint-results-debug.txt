@@ -1,0 +1,924 @@
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\SplashActivity.kt:19: Warning: The application should not provide its own launch screen [CustomSplashScreen]
+class SplashActivity : AppCompatActivity() {
+      ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "CustomSplashScreen":
+   Starting in Android 12 (API 31+), the application's Launch Screen is
+   provided by the system and the application should not create its own,
+   otherwise the user will see two splashscreens. Please check the
+   SplashScreen class to check how the Splash Screen can be controlled and
+   customized.
+
+   https://developer.android.com/guide/topics/ui/splash-screen
+
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\build.gradle.kts:45: Warning: A newer version of androidx.appcompat:appcompat than 1.7.0 is available: 1.8.0 [GradleDependency]
+    implementation("androidx.appcompat:appcompat:1.7.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\build.gradle.kts:46: Warning: A newer version of androidx.core:core-ktx than 1.13.1 is available: 1.19.1 [GradleDependency]
+    implementation("androidx.core:core-ktx:1.13.1")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\build.gradle.kts:47: Warning: A newer version of androidx.recyclerview:recyclerview than 1.3.2 is available: 1.4.0 [GradleDependency]
+    implementation("androidx.recyclerview:recyclerview:1.3.2")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\build.gradle.kts:48: Warning: A newer version of com.google.android.material:material than 1.12.0 is available: 1.14.0 [GradleDependency]
+    implementation("com.google.android.material:material:1.12.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\build.gradle.kts:55: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.7 is available: 2.11.1 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\build.gradle.kts:56: Warning: A newer version of com.android.tools:desugar_jdk_libs than 2.1.4 is available: 2.1.5 [GradleDependency]
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\MainActivity.kt:45: Warning: Use TextViewCompat.setCompoundDrawableTintList() [UseCompatTextViewDrawableApis from androidx.appcompat]
+        binding.bottomNavigation.navHome.setCompoundDrawableTintList(android.content.res.ColorStateList.valueOf(getColor(com.example.studenthub.R.color.teal)))
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\MainActivity.kt:46: Warning: Use TextViewCompat.setCompoundDrawableTintList() [UseCompatTextViewDrawableApis from androidx.appcompat]
+        binding.bottomNavigation.navStudents.setCompoundDrawableTintList(android.content.res.ColorStateList.valueOf(getColor(com.example.studenthub.R.color.text_secondary)))
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\MainActivity.kt:47: Warning: Use TextViewCompat.setCompoundDrawableTintList() [UseCompatTextViewDrawableApis from androidx.appcompat]
+        binding.bottomNavigation.navRegister.setCompoundDrawableTintList(android.content.res.ColorStateList.valueOf(getColor(com.example.studenthub.R.color.text_secondary)))
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentListActivity.kt:81: Warning: Use TextViewCompat.setCompoundDrawableTintList() [UseCompatTextViewDrawableApis from androidx.appcompat]
+        binding.bottomNavigation.navStudents.setCompoundDrawableTintList(android.content.res.ColorStateList.valueOf(getColor(R.color.teal)))
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentListActivity.kt:82: Warning: Use TextViewCompat.setCompoundDrawableTintList() [UseCompatTextViewDrawableApis from androidx.appcompat]
+        binding.bottomNavigation.navHome.setCompoundDrawableTintList(android.content.res.ColorStateList.valueOf(getColor(R.color.text_secondary)))
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentListActivity.kt:83: Warning: Use TextViewCompat.setCompoundDrawableTintList() [UseCompatTextViewDrawableApis from androidx.appcompat]
+        binding.bottomNavigation.navRegister.setCompoundDrawableTintList(android.content.res.ColorStateList.valueOf(getColor(R.color.text_secondary)))
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UseCompatTextViewDrawableApis":
+   Use Compat loading of compound text view drawables
+
+   Vendor: Android Open Source Project
+   Identifier: androidx.appcompat
+   Feedback: https://issuetracker.google.com/issues/new?component=460343
+
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\view_bottom_navigation.xml:26: Warning: Use app:drawableTopCompat instead of android:drawableTop [UseCompatTextViewDrawableXml from androidx.appcompat]
+            android:drawableTop="@drawable/ic_home"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\view_bottom_navigation.xml:36: Warning: Use app:drawableTopCompat instead of android:drawableTop [UseCompatTextViewDrawableXml from androidx.appcompat]
+            android:drawableTop="@drawable/ic_students"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\view_bottom_navigation.xml:46: Warning: Use app:drawableTopCompat instead of android:drawableTop [UseCompatTextViewDrawableXml from androidx.appcompat]
+            android:drawableTop="@drawable/ic_add"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UseCompatTextViewDrawableXml":
+   TextView uses android: compound drawable attributes instead of app: ones
+
+   Vendor: Android Open Source Project
+   Identifier: androidx.appcompat
+   Feedback: https://issuetracker.google.com/issues/new?component=460343
+
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\NotificationsActivity.kt:74: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+            notifyDataSetChanged()
+            ~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\adapters\StudentAdapter.kt:18: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged()
+        ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NotifyDataSetChanged":
+   The RecyclerView adapter's onNotifyDataSetChanged method does not specify
+   what about the data set has changed, forcing any observers to assume that
+   all existing items and structure may no longer be valid. `LayoutManager`s
+   will be forced to fully rebind and relayout all visible views.
+
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_main.xml:23: Warning: Set android:baselineAligned="false" on this element for better performance [DisableBaselineAlignment]
+            <LinearLayout
+             ~~~~~~~~~~~~
+
+   Explanation for issues of type "DisableBaselineAlignment":
+   When a LinearLayout is used to distribute the space proportionally between
+   nested layouts, the baseline alignment property should be turned off to
+   make the layout computation faster.
+
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_about.xml:4: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:background="@color/background" android:overScrollMode="never" android:scrollbars="none">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_faq.xml:5: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:background="@color/background"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_help.xml:3: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/background"
+                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_main.xml:5: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:background="@color/background"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_notifications.xml:4: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:orientation="vertical" android:background="@color/background">
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_pending.xml:4: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:background="@color/background" android:fillViewport="true" android:overScrollMode="never" android:scrollbars="none">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_privacy_policy.xml:4: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:background="@color/background" android:overScrollMode="never" android:scrollbars="none">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_profile.xml:4: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:background="@color/background" android:fillViewport="true" android:overScrollMode="never" android:scrollbars="none">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_register_student.xml:5: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:background="@color/background"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_rejected.xml:5: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:background="@color/background">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_reports.xml:3: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/background"
+                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_reset_password.xml:5: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:background="@color/background"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml:4: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:background="@color/background" android:fillViewport="true" android:overScrollMode="never" android:scrollbars="none">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_dashboard.xml:5: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:background="@color/background"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_details.xml:5: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:background="@color/background"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_list.xml:5: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:background="@color/background"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\view_bottom_navigation.xml:4: Warning: Possible overdraw: Root element paints background @color/surface with a theme that also paints a background (inferred theme is @style/Theme.StudentHub) [Overdraw]
+    android:background="@color/surface"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "Overdraw":
+   If you set a background drawable on a root view, then you should use a
+   custom theme where the theme background is null. Otherwise, the theme
+   background will be painted first, only to have your custom background
+   completely cover it; this is called "overdraw".
+
+   NOTE: This detector relies on figuring out which layouts are associated
+   with which activities based on scanning the Java code, and it's currently
+   doing that using an inexact pattern matching algorithm. Therefore, it can
+   incorrectly conclude which activity the layout is associated with and then
+   wrongly complain that a background-theme is hidden.
+
+   If you want your custom background on multiple pages, then you should
+   consider making a custom theme with your custom background and just using
+   that theme instead of a root element background.
+
+   Of course it's possible that your custom drawable is translucent and you
+   want it to be mixed with the background. However, you will get better
+   performance if you pre-mix the background with your drawable and use that
+   resulting image or color as a custom theme background instead.
+
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_avatar_circle.xml:2: Warning: The resource R.drawable.bg_avatar_circle appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_card.xml:1: Warning: The resource R.drawable.bg_card appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_feedback_error.xml:2: Warning: The resource R.drawable.bg_feedback_error appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_feedback_info.xml:2: Warning: The resource R.drawable.bg_feedback_info appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_feedback_success.xml:2: Warning: The resource R.drawable.bg_feedback_success appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_feedback_warning.xml:2: Warning: The resource R.drawable.bg_feedback_warning appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_placeholder.xml:2: Warning: The resource R.drawable.bg_image_placeholder appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_rounded.xml:2: Warning: The resource R.drawable.bg_image_rounded appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_rounded_large.xml:2: Warning: The resource R.drawable.bg_image_rounded_large appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_rounded_small.xml:2: Warning: The resource R.drawable.bg_image_rounded_small appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_image_standard.xml:2: Warning: The resource R.drawable.bg_image_standard appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_logo_badge.xml:1: Warning: The resource R.drawable.bg_logo_badge appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_status_approved.xml:2: Warning: The resource R.drawable.bg_status_approved appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_status_pending.xml:2: Warning: The resource R.drawable.bg_status_pending appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\drawable\bg_status_rejected.xml:2: Warning: The resource R.drawable.bg_status_rejected appears to be unused [UnusedResources]
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_destructive_background.xml:2: Warning: The resource R.color.button_destructive_background appears to be unused [UnusedResources]
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_destructive_stroke.xml:2: Warning: The resource R.color.button_destructive_stroke appears to be unused [UnusedResources]
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_destructive_text.xml:2: Warning: The resource R.color.button_destructive_text appears to be unused [UnusedResources]
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_secondary_background.xml:2: Warning: The resource R.color.button_secondary_background appears to be unused [UnusedResources]
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_secondary_stroke.xml:2: Warning: The resource R.color.button_secondary_stroke appears to be unused [UnusedResources]
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\button_secondary_text.xml:2: Warning: The resource R.color.button_secondary_text appears to be unused [UnusedResources]
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\colors.xml:24: Warning: The resource R.color.error_container appears to be unused [UnusedResources]
+    <color name="error_container">#FEE4E2</color>
+           ~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\colors.xml:25: Warning: The resource R.color.success appears to be unused [UnusedResources]
+    <color name="success">#087F72</color>
+           ~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\colors.xml:26: Warning: The resource R.color.on_success appears to be unused [UnusedResources]
+    <color name="on_success">#FFFFFF</color>
+           ~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\colors.xml:27: Warning: The resource R.color.success_container appears to be unused [UnusedResources]
+    <color name="success_container">#E8F7F5</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\colors.xml:28: Warning: The resource R.color.success_foreground appears to be unused [UnusedResources]
+    <color name="success_foreground">#067A6E</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\colors.xml:29: Warning: The resource R.color.warning appears to be unused [UnusedResources]
+    <color name="warning">#B54708</color>
+           ~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\colors.xml:30: Warning: The resource R.color.on_warning appears to be unused [UnusedResources]
+    <color name="on_warning">#FFFFFF</color>
+           ~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\colors.xml:31: Warning: The resource R.color.warning_container appears to be unused [UnusedResources]
+    <color name="warning_container">#FFF4E5</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\colors.xml:32: Warning: The resource R.color.info appears to be unused [UnusedResources]
+    <color name="info">#175CD3</color>
+           ~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\colors.xml:33: Warning: The resource R.color.on_info appears to be unused [UnusedResources]
+    <color name="on_info">#FFFFFF</color>
+           ~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\colors.xml:34: Warning: The resource R.color.info_container appears to be unused [UnusedResources]
+    <color name="info_container">#EFF8FF</color>
+           ~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\dimens.xml:9: Warning: The resource R.dimen.radius_8 appears to be unused [UnusedResources]
+    <dimen name="radius_8">8dp</dimen>
+           ~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\dimens.xml:18: Warning: The resource R.dimen.icon_size_small appears to be unused [UnusedResources]
+    <dimen name="icon_size_small">16dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\dimens.xml:19: Warning: The resource R.dimen.icon_size_standard appears to be unused [UnusedResources]
+    <dimen name="icon_size_standard">24dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\dimens.xml:20: Warning: The resource R.dimen.icon_size_medium appears to be unused [UnusedResources]
+    <dimen name="icon_size_medium">32dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\dimens.xml:21: Warning: The resource R.dimen.icon_size_large appears to be unused [UnusedResources]
+    <dimen name="icon_size_large">48dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\dimens.xml:22: Warning: The resource R.dimen.avatar_size_small appears to be unused [UnusedResources]
+    <dimen name="avatar_size_small">32dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\dimens.xml:23: Warning: The resource R.dimen.avatar_size_standard appears to be unused [UnusedResources]
+    <dimen name="avatar_size_standard">48dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\dimens.xml:24: Warning: The resource R.dimen.avatar_size_large appears to be unused [UnusedResources]
+    <dimen name="avatar_size_large">64dp</dimen>
+           ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\selection_control_switch_thumb.xml:2: Warning: The resource R.color.selection_control_switch_thumb appears to be unused [UnusedResources]
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\color\selection_control_switch_track.xml:2: Warning: The resource R.color.selection_control_switch_track appears to be unused [UnusedResources]
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\strings.xml:10: Warning: The resource R.string.login_subtitle appears to be unused [UnusedResources]
+    <string name="login_subtitle">Sign in to manage student records.</string>
+            ~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\strings.xml:33: Warning: The resource R.string.duplicate_roll appears to be unused [UnusedResources]
+    <string name="duplicate_roll">A student with this roll number already exists.</string>
+            ~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\strings.xml:36: Warning: The resource R.string.invalid_admission_date appears to be unused [UnusedResources]
+    <string name="invalid_admission_date">Enter a valid admission date.</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\strings.xml:39: Warning: The resource R.string.select_gender appears to be unused [UnusedResources]
+    <string name="select_gender">Select a gender.</string>
+            ~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\strings.xml:61: Warning: The resource R.string.computer_science appears to be unused [UnusedResources]
+    <string name="computer_science">Computer Science</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\strings.xml:62: Warning: The resource R.string.software_engineering_short appears to be unused [UnusedResources]
+    <string name="software_engineering_short">Software Engineering</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\strings.xml:63: Warning: The resource R.string.information_technology appears to be unused [UnusedResources]
+    <string name="information_technology">Information Technology</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\strings.xml:67: Warning: The resource R.string.recent_student_meta appears to be unused [UnusedResources]
+    <string name="recent_student_meta">%1$s  •  %2$s</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\strings.xml:76: Warning: The resource R.string.full_name appears to be unused [UnusedResources]
+    <string name="full_name">Full name</string>
+            ~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\strings.xml:83: Warning: The resource R.string.roll_number appears to be unused [UnusedResources]
+    <string name="roll_number">Roll number</string>
+            ~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\strings.xml:100: Warning: The resource R.string.student_department_semester appears to be unused [UnusedResources]
+    <string name="student_department_semester">%1$s  •  Semester %2$d</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:30: Warning: The resource R.style.TextAppearance_StudentHub_Display appears to be unused [UnusedResources]
+    <style name="TextAppearance.StudentHub.Display" parent="TextAppearance.MaterialComponents.Headline3">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:166: Warning: The resource R.style.Widget_StudentHub_Button_Secondary appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Button.Secondary" parent="Widget.MaterialComponents.Button">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:199: Warning: The resource R.style.Widget_StudentHub_Button_Destructive appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Button.Destructive" parent="Widget.MaterialComponents.Button">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:240: Warning: The resource R.style.Widget_StudentHub_Card_Feature appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Card.Feature" parent="Widget.StudentHub.Card.Standard">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:248: Warning: The resource R.style.Widget_StudentHub_Card_Compact appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Card.Compact" parent="Widget.StudentHub.Card.Standard">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:253: Warning: The resource R.style.Widget_StudentHub_Card_ListItem appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Card.ListItem" parent="Widget.StudentHub.Card.Standard">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:260: Warning: The resource R.style.Widget_StudentHub_Card_Details appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Card.Details" parent="Widget.StudentHub.Card.Standard">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:268: Warning: The resource R.style.Widget_StudentHub_Feedback_Success appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Feedback.Success" parent="android:Widget.TextView">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:282: Warning: The resource R.style.Widget_StudentHub_Feedback_Error appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Feedback.Error" parent="android:Widget.TextView">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:296: Warning: The resource R.style.Widget_StudentHub_Feedback_Warning appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Feedback.Warning" parent="android:Widget.TextView">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:310: Warning: The resource R.style.Widget_StudentHub_Feedback_Info appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Feedback.Info" parent="android:Widget.TextView">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:324: Warning: The resource R.style.Widget_StudentHub_Status_Pending appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Status.Pending" parent="android:Widget.TextView">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:338: Warning: The resource R.style.Widget_StudentHub_Status_Approved appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Status.Approved" parent="android:Widget.TextView">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:352: Warning: The resource R.style.Widget_StudentHub_Status_Rejected appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Status.Rejected" parent="android:Widget.TextView">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:366: Warning: The resource R.style.Widget_StudentHub_Progress_Horizontal appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Progress.Horizontal" parent="Widget.AppCompat.ProgressBar.Horizontal">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:375: Warning: The resource R.style.Widget_StudentHub_Progress_Circular appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Progress.Circular" parent="Widget.MaterialComponents.CircularProgressIndicator">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:384: Warning: The resource R.style.Widget_StudentHub_Progress_Indeterminate appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Progress.Indeterminate" parent="Widget.StudentHub.Progress.Circular">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:388: Warning: The resource R.style.Widget_StudentHub_Progress_Determinate appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Progress.Determinate" parent="Widget.StudentHub.Progress.Horizontal">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:418: Warning: The resource R.style.Widget_StudentHub_Switch appears to be unused [UnusedResources]
+    <style name="Widget.StudentHub.Switch" parent="Widget.MaterialComponents.CompoundButton.Switch">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:441: Warning: The resource R.style.FormSectionTitle appears to be unused [UnusedResources]
+    <style name="FormSectionTitle">
+           ~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:468: Warning: The resource R.style.FormField appears to be unused [UnusedResources]
+    <style name="FormField">
+           ~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:474: Warning: The resource R.style.DetailsCard appears to be unused [UnusedResources]
+    <style name="DetailsCard" parent="Widget.MaterialComponents.CardView">
+           ~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\values\themes.xml:484: Warning: The resource R.style.DetailsCardContent appears to be unused [UnusedResources]
+    <style name="DetailsCardContent">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_register_student.xml:155: Warning: 'clickable' attribute found, please also add 'focusable' [KeyboardInaccessibleWidget]
+                            android:clickable="true"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "KeyboardInaccessibleWidget":
+   A widget that is declared to be clickable but not declared to be focusable
+   is not accessible via the keyboard. Please add the focusable attribute as
+   well.
+
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:13: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        binding.textAbout.text = """
+                                 ^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:14: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+StudentHub is a university student management application designed to simplify student registration, application management and academic administration through separate Admin and Student experiences.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:16: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Purpose
+~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:17: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Connect student registration, approval workflows and account management to Supabase.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:19: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Main Features
+~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:20: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+• Student registration and application status
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:21: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+• Admin application review
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:22: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+• Student profiles
+~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:23: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+• Notifications and reports
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:24: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+• Theme preferences
+~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:26: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Roles
+~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:27: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Administrators manage student applications and records. Students manage their own profile and application status.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:29: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Version
+~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:32: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Backend and Security
+~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\AboutActivity.kt:33: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+StudentHub uses Supabase Authentication and PostgreSQL. Account access is protected by database Row Level Security and administrator-only server functions.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\LoginActivity.kt:46: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    binding.textLoginMessage.text = "Password reset instructions were sent if this email is registered."
+                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\MainActivity.kt:83: Warning: Number formatting does not take into account locale settings. Consider using String.format instead. [SetTextI18n]
+            binding.textTotalStudents.text = students.size.toString()
+                                             ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\MainActivity.kt:84: Warning: Number formatting does not take into account locale settings. Consider using String.format instead. [SetTextI18n]
+            binding.textComputerScience.text = students.count { it.status == ApplicationStatus.PENDING }.toString()
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\MainActivity.kt:85: Warning: Number formatting does not take into account locale settings. Consider using String.format instead. [SetTextI18n]
+            binding.textSoftwareEngineering.text = students.count { it.status == ApplicationStatus.APPROVED }.toString()
+                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\MainActivity.kt:86: Warning: Number formatting does not take into account locale settings. Consider using String.format instead. [SetTextI18n]
+            binding.textInformationTechnology.text = students.count { it.status == ApplicationStatus.REJECTED }.toString()
+                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\MainActivity.kt:99: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            row.textRecentMeta.text = "Student ID: ${student.rollNumber} • ${student.status}"
+                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\MainActivity.kt:99: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            row.textRecentMeta.text = "Student ID: ${student.rollNumber} • ${student.status}"
+                                       ~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PendingActivity.kt:49: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                        binding.textPendingName.text = "${student.fullName} - still under review"
+                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PendingActivity.kt:49: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                        binding.textPendingName.text = "${student.fullName} - still under review"
+                                                                           ~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PendingActivity.kt:69: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textPendingId.text = "Student ID: ${student.rollNumber}"
+                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PendingActivity.kt:69: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textPendingId.text = "Student ID: ${student.rollNumber}"
+                                              ~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PendingActivity.kt:70: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textPendingDate.text = "Registered: ${student.registrationDate}"
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PendingActivity.kt:70: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textPendingDate.text = "Registered: ${student.registrationDate}"
+                                                ~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:13: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        binding.textPolicy.text = """
+                                  ^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:14: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Introduction
+~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:15: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+This Privacy Policy explains how information is handled by StudentHub when connected to your configured Supabase project.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:17: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Information Collected
+~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:18: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+StudentHub sends names, student IDs, email addresses, phone numbers, departments, semesters, programs, gender, dates of birth, home addresses, usernames and application status to Supabase to provide registration and account features. Optional personal details are only sent when provided.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:20: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Purpose of Information
+~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:21: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Information is used for student registration, application review, profiles and account management.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:23: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Data Usage
+~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:24: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Authentication and profile data are processed by the Supabase project configured by the service operator. Supabase Authentication manages passwords; the app does not store or retrieve plaintext passwords.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:26: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Data Storage
+~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:27: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Student records are stored in the project's Supabase PostgreSQL database. Database Row Level Security restricts access to the user's own records and authorized administrators.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:29: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Information Sharing
+~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:30: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Information is transmitted to the configured Supabase project. Review that project's privacy, hosting region, retention and access settings before collecting real student information.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:32: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+User Privacy
+~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:33: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Do not enter information unless you are authorized to provide it and have reviewed the Supabase project's privacy and retention configuration.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:35: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Account Deletion
+~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:36: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Delete Account requests server-side deletion of the student's Supabase Authentication account and associated profile and student records.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:38: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Policy Updates
+~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:39: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+This policy may change as the application is maintained.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:41: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Contact Information
+~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\PrivacyPolicyActivity.kt:42: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+Contact the organization operating the StudentHub Supabase project for privacy requests and support.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\RejectedActivity.kt:37: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                    "Reason: ${student?.rejectionReason?.ifBlank { "No reason was provided." } ?: "No reason was provided."}"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\RejectedActivity.kt:37: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    "Reason: ${student?.rejectionReason?.ifBlank { "No reason was provided." } ?: "No reason was provided."}"
+                     ~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\ReportsActivity.kt:25: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                    "Total registered: ${students.size}\nPending: $pending\nApproved: $approved\nRejected: $rejected"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\ReportsActivity.kt:25: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    "Total registered: ${students.size}\nPending: $pending\nApproved: $approved\nRejected: $rejected"
+                     ~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\ReportsActivity.kt:25: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    "Total registered: ${students.size}\nPending: $pending\nApproved: $approved\nRejected: $rejected"
+                                                         ~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\ReportsActivity.kt:25: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    "Total registered: ${students.size}\nPending: $pending\nApproved: $approved\nRejected: $rejected"
+                                                                            ~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\ReportsActivity.kt:25: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    "Total registered: ${students.size}\nPending: $pending\nApproved: $approved\nRejected: $rejected"
+                                                                                                 ~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\ReportsActivity.kt:26: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textDepartmentReport.text = "Departments: " +
+                                                    ^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\ReportsActivity.kt:26: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textDepartmentReport.text = "Departments: " +
+                                                     ~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\ReportsActivity.kt:28: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textSemesterReport.text = "Applications by semester: " +
+                                                  ^
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\ReportsActivity.kt:28: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textSemesterReport.text = "Applications by semester: " +
+                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\ReportsActivity.kt:31: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                    "Approval summary: $approved approved\nRejection summary: $rejected rejected"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\ReportsActivity.kt:31: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    "Approval summary: $approved approved\nRejection summary: $rejected rejected"
+                     ~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\ReportsActivity.kt:31: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    "Approval summary: $approved approved\nRejection summary: $rejected rejected"
+                                                ~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\ReportsActivity.kt:31: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    "Approval summary: $approved approved\nRejection summary: $rejected rejected"
+                                                           ~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\ReportsActivity.kt:31: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    "Approval summary: $approved approved\nRejection summary: $rejected rejected"
+                                                                                       ~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\adapters\StudentAdapter.kt:41: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                "${student.department} | Semester ${student.semester} | ${student.status}"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\adapters\StudentAdapter.kt:41: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                "${student.department} | Semester ${student.semester} | ${student.status}"
+                                      ~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentDashboardActivity.kt:87: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textStudentId.text = "Student ID: ${student.rollNumber}"
+                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentDashboardActivity.kt:87: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textStudentId.text = "Student ID: ${student.rollNumber}"
+                                              ~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentDashboardActivity.kt:88: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textStudentDepartment.text = "${student.department} | Semester ${student.semester}"
+                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentDashboardActivity.kt:88: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textStudentDepartment.text = "${student.department} | Semester ${student.semester}"
+                                                                           ~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentDashboardActivity.kt:89: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textProfileProgram.text = "Program: ${student.program}"
+                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentDashboardActivity.kt:89: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textProfileProgram.text = "Program: ${student.program}"
+                                                   ~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentDashboardActivity.kt:90: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textProfileSemester.text = "Semester: ${student.semester}"
+                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentDashboardActivity.kt:90: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textProfileSemester.text = "Semester: ${student.semester}"
+                                                    ~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentDashboardActivity.kt:91: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textProfileEmail.text = "Email: ${student.email}"
+                                                ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentDashboardActivity.kt:91: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textProfileEmail.text = "Email: ${student.email}"
+                                                 ~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentDashboardActivity.kt:92: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textProfilePhone.text = "Phone: ${student.phoneNumber}"
+                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentDashboardActivity.kt:92: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textProfilePhone.text = "Phone: ${student.phoneNumber}"
+                                                 ~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentDetailsActivity.kt:91: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        binding.textStatus.text = "Application Status: ${student.status}"
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentDetailsActivity.kt:91: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        binding.textStatus.text = "Application Status: ${student.status}"
+                                   ~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:46: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textProfileId.text = "Student ID: ${student.rollNumber}"
+                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:46: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textProfileId.text = "Student ID: ${student.rollNumber}"
+                                              ~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:47: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textProfileEmail.text = "Email: ${student.email}"
+                                                ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:47: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textProfileEmail.text = "Email: ${student.email}"
+                                                 ~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:48: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textProfilePhone.text = "Phone: ${student.phoneNumber}"
+                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:48: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textProfilePhone.text = "Phone: ${student.phoneNumber}"
+                                                 ~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:49: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textProfileDepartment.text = "Department: ${student.department}"
+                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:49: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textProfileDepartment.text = "Department: ${student.department}"
+                                                      ~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:50: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textProfileProgram.text = "Program: ${student.program}"
+                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:50: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textProfileProgram.text = "Program: ${student.program}"
+                                                   ~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:51: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textProfileSemester.text = "Semester: ${student.semester}"
+                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:51: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textProfileSemester.text = "Semester: ${student.semester}"
+                                                    ~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:52: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textProfileUsername.text = "Username: ${student.username}"
+                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:52: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textProfileUsername.text = "Username: ${student.username}"
+                                                    ~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:53: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.textProfileStatus.text = "Status: ${student.status}"
+                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\java\com\example\studenthub\activities\StudentProfileActivity.kt:53: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.textProfileStatus.text = "Status: ${student.status}"
+                                                  ~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_about.xml:17: Warning: Hardcoded string "StudentHub", should use @string resource [HardcodedText]
+            android:text="StudentHub" android:textSize="26sp"/>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_faq.xml:33: Warning: Hardcoded string "Frequently Asked Questions", should use @string resource [HardcodedText]
+                android:text="Frequently Asked Questions" />
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_faq.xml:60: Warning: Hardcoded string "How do I register as a student?", should use @string resource [HardcodedText]
+                        android:text="How do I register as a student?" />
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_faq.xml:68: Warning: Hardcoded string "Open the Login screen and select Create Student Account. Enter the required details, submit the form, and your application will begin with PENDING status.", should use @string resource [HardcodedText]
+                        android:text="Open the Login screen and select Create Student Account. Enter the required details, submit the form, and your application will begin with PENDING status."
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_faq.xml:92: Warning: Hardcoded string "How can I check my application status?", should use @string resource [HardcodedText]
+                        android:text="How can I check my application status?" />
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_faq.xml:100: Warning: Hardcoded string "Log in with your student account. PENDING applications open the review screen, APPROVED applications open the Student Dashboard, and REJECTED applications show the rejection reason.", should use @string resource [HardcodedText]
+                        android:text="Log in with your student account. PENDING applications open the review screen, APPROVED applications open the Student Dashboard, and REJECTED applications show the rejection reason."
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_faq.xml:124: Warning: Hardcoded string "Can I edit or delete my student profile?", should use @string resource [HardcodedText]
+                        android:text="Can I edit or delete my student profile?" />
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_faq.xml:132: Warning: Hardcoded string "You can edit permitted profile details from Student Profile or Settings. Delete Account is available from Settings and requires confirmation.", should use @string resource [HardcodedText]
+                        android:text="You can edit permitted profile details from Student Profile or Settings. Delete Account is available from Settings and requires confirmation."
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_faq.xml:156: Warning: Hardcoded string "Does StudentHub store data permanently?", should use @string resource [HardcodedText]
+                        android:text="Does StudentHub store data permanently?" />
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_faq.xml:164: Warning: Hardcoded string "No. StudentHub stores registered student records in the configured Supabase project. New applications remain Pending until an authorized administrator reviews them.", should use @string resource [HardcodedText]
+                        android:text="No. StudentHub stores registered student records in the configured Supabase project. New applications remain Pending until an authorized administrator reviews them."
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_faq.xml:187: Warning: Hardcoded string "How do I change the app theme?", should use @string resource [HardcodedText]
+                        android:text="How do I change the app theme?" />
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_faq.xml:195: Warning: Hardcoded string "Open Settings and choose Light Mode, Dark Mode, or System Default. The selected appearance applies throughout the app.", should use @string resource [HardcodedText]
+                        android:text="Open Settings and choose Light Mode, Dark Mode, or System Default. The selected appearance applies throughout the app."
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_main.xml:154: Warning: Hardcoded string "Pending", should use @string resource [HardcodedText]
+                            android:text="Pending" />
+                            ~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_main.xml:184: Warning: Hardcoded string "Approved", should use @string resource [HardcodedText]
+                            android:text="Approved" />
+                            ~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_main.xml:214: Warning: Hardcoded string "Rejected applications", should use @string resource [HardcodedText]
+                        android:text="Rejected applications" />
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_main.xml:231: Warning: Hardcoded string "Pending applications", should use @string resource [HardcodedText]
+                    android:text="Pending applications"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_main.xml:263: Warning: Hardcoded string "Reports", should use @string resource [HardcodedText]
+                    android:text="Reports"
+                    ~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_main.xml:276: Warning: Hardcoded string "Notifications", should use @string resource [HardcodedText]
+                    android:text="Notifications"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_main.xml:296: Warning: Hardcoded string "Settings", should use @string resource [HardcodedText]
+                    android:text="Settings"
+                    ~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_main.xml:309: Warning: Hardcoded string "Help", should use @string resource [HardcodedText]
+                    android:text="Help"
+                    ~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_notifications.xml:10: Warning: Hardcoded string "Notifications", should use @string resource [HardcodedText]
+            android:text="Notifications" style="@style/TextAppearance.StudentHub.Title"/>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_notifications.xml:12: Warning: Hardcoded string "Mark all read", should use @string resource [HardcodedText]
+            android:layout_width="wrap_content" android:layout_height="@dimen/touch_target" android:text="Mark all read" android:textAllCaps="false" android:textColor="@color/teal"/>
+                                                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_notifications.xml:15: Warning: Hardcoded string "No notifications", should use @string resource [HardcodedText]
+        android:gravity="center" android:text="No notifications" android:textColor="@color/text_secondary" android:visibility="gone"/>
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_pending.xml:14: Warning: Hardcoded string "PENDING", should use @string resource [HardcodedText]
+            android:text="PENDING" android:textColor="@color/teal"/>
+            ~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_pending.xml:17: Warning: Hardcoded string "Your Application is Under Review", should use @string resource [HardcodedText]
+            android:gravity="center" android:text="Your Application is Under Review"/>
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_pending.xml:35: Warning: Hardcoded string "The administration is reviewing your application. Check again after a decision has been made.", should use @string resource [HardcodedText]
+            android:gravity="center" android:text="The administration is reviewing your application. Check again after a decision has been made."
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_pending.xml:39: Warning: Hardcoded string "Check Status", should use @string resource [HardcodedText]
+            android:backgroundTint="@color/teal" android:text="Check Status" android:textAllCaps="false" android:textColor="@color/white" app:cornerRadius="@dimen/radius_12"/>
+                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_privacy_policy.xml:11: Warning: Hardcoded string "Privacy Policy", should use @string resource [HardcodedText]
+            android:text="Privacy Policy" android:textSize="26sp"/>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_profile.xml:11: Warning: Hardcoded string "Student Profile", should use @string resource [HardcodedText]
+                android:text="Student Profile" style="@style/TextAppearance.StudentHub.Title"/>
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_profile.xml:43: Warning: Hardcoded string "Edit Profile", should use @string resource [HardcodedText]
+            android:text="Edit Profile" android:textAllCaps="false"/>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_register_student.xml:292: Warning: Hardcoded string "Account details", should use @string resource [HardcodedText]
+                android:text="Account details"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_rejected.xml:13: Warning: Hardcoded string "REJECTED", should use @string resource [HardcodedText]
+        android:text="REJECTED"/>
+        ~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_rejected.xml:16: Warning: Hardcoded string "Application Not Approved", should use @string resource [HardcodedText]
+        android:gravity="center" android:text="Application Not Approved"/>
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_rejected.xml:27: Warning: Hardcoded string "Please contact the administration or submit corrected information.", should use @string resource [HardcodedText]
+                android:gravity="center" android:text="Please contact the administration or submit corrected information."
+                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_reports.xml:12: Warning: Hardcoded string "Reports and Statistics", should use @string resource [HardcodedText]
+                android:text="Reports and Statistics"/>
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml:12: Warning: Hardcoded string "Settings", should use @string resource [HardcodedText]
+                android:text="Settings"/>
+                ~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml:16: Warning: Hardcoded string "Appearance", should use @string resource [HardcodedText]
+            android:text="Appearance"/>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml:22: Warning: Hardcoded string "Light Mode", should use @string resource [HardcodedText]
+                    android:layout_width="match_parent" android:layout_height="@dimen/touch_target" android:text="Light Mode"/>
+                                                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml:24: Warning: Hardcoded string "Dark Mode", should use @string resource [HardcodedText]
+                    android:layout_width="match_parent" android:layout_height="@dimen/touch_target" android:text="Dark Mode"/>
+                                                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml:26: Warning: Hardcoded string "System Default", should use @string resource [HardcodedText]
+                    android:layout_width="match_parent" android:layout_height="@dimen/touch_target" android:text="System Default"/>
+                                                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml:31: Warning: Hardcoded string "Account", should use @string resource [HardcodedText]
+            android:text="Account"/>
+            ~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml:34: Warning: Hardcoded string "Edit Profile", should use @string resource [HardcodedText]
+            android:text="Edit Profile" android:textAllCaps="false" android:textColor="@color/teal" app:cornerRadius="@dimen/radius_12" app:strokeColor="@color/teal"/>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml:37: Warning: Hardcoded string "Privacy Policy", should use @string resource [HardcodedText]
+            android:text="Privacy Policy" android:textAllCaps="false" android:textColor="@color/navy" app:cornerRadius="@dimen/radius_12" app:strokeColor="@color/divider"/>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml:40: Warning: Hardcoded string "Help and Support", should use @string resource [HardcodedText]
+            android:text="Help and Support" android:textAllCaps="false" android:textColor="@color/navy" app:cornerRadius="@dimen/radius_12" app:strokeColor="@color/divider"/>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml:43: Warning: Hardcoded string "Frequently Asked Questions", should use @string resource [HardcodedText]
+            android:text="Frequently Asked Questions" android:textAllCaps="false" android:textColor="@color/navy" app:cornerRadius="@dimen/radius_12" app:strokeColor="@color/divider"/>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml:46: Warning: Hardcoded string "About StudentHub", should use @string resource [HardcodedText]
+            android:text="About StudentHub" android:textAllCaps="false" android:textColor="@color/navy" app:cornerRadius="@dimen/radius_12" app:strokeColor="@color/divider"/>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_settings.xml:52: Warning: Hardcoded string "Delete Account", should use @string resource [HardcodedText]
+            android:text="Delete Account" android:textAllCaps="false" android:textColor="@color/error" app:cornerRadius="@dimen/radius_12" app:strokeColor="@color/error"/>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_dashboard.xml:13: Warning: Hardcoded string "Welcome", should use @string resource [HardcodedText]
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Welcome"
+                                                                                                   ~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_dashboard.xml:28: Warning: Hardcoded string "APPROVED", should use @string resource [HardcodedText]
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="APPROVED"
+                                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_dashboard.xml:37: Warning: Hardcoded string "My Profile", should use @string resource [HardcodedText]
+            android:text="My Profile" style="@style/TextAppearance.StudentHub.SectionTitle"/>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_dashboard.xml:57: Warning: Hardcoded string "Edit Profile", should use @string resource [HardcodedText]
+            android:text="Edit Profile" android:textAllCaps="false"/>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_dashboard.xml:63: Warning: Hardcoded string "Profile", should use @string resource [HardcodedText]
+                android:text="Profile" android:textAllCaps="false"/>
+                ~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_dashboard.xml:67: Warning: Hardcoded string "Application", should use @string resource [HardcodedText]
+                android:text="Application" android:textAllCaps="false"/>
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_dashboard.xml:74: Warning: Hardcoded string "Notifications", should use @string resource [HardcodedText]
+                android:text="Notifications" android:textAllCaps="false"/>
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_dashboard.xml:78: Warning: Hardcoded string "Settings", should use @string resource [HardcodedText]
+                android:text="Settings" android:textAllCaps="false"/>
+                ~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_details.xml:31: Warning: Hardcoded string "Student details", should use @string resource [HardcodedText]
+            android:text="Student details" />
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_details.xml:315: Warning: Hardcoded string "Approve", should use @string resource [HardcodedText]
+                android:text="Approve"
+                ~~~~~~~~~~~~~~~~~~~~~~
+D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\res\layout\activity_student_details.xml:328: Warning: Hardcoded string "Reject", should use @string resource [HardcodedText]
+                android:text="Reject"
+                ~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "HardcodedText":
+   Hardcoding text attributes directly in layout files is bad for several
+   reasons:
+
+   * When creating configuration variations (for example for landscape or
+   portrait) you have to repeat the actual text (and keep it up to date when
+   making changes)
+
+   * The application cannot be translated to other languages by just adding
+   new translations for existing string resources.
+
+   There are quickfixes to automatically extract this hardcoded string into a
+   resource lookup.
+
+0 errors, 268 warnings

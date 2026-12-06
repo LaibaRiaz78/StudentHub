@@ -2,6 +2,7 @@ package com.example.studenthub.activities
 
 import android.content.Intent
 import android.os.Bundle
+import android.util.Log
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import com.example.studenthub.data.AuthenticationRepository
@@ -14,6 +15,10 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 
 class LoginActivity : AppCompatActivity() {
+    companion object {
+        private const val TAG = "StudentHub.Login"
+    }
+
     private lateinit var binding: ActivityLoginBinding
     private var isPasswordResetRequestInProgress = false
 
@@ -45,7 +50,9 @@ class LoginActivity : AppCompatActivity() {
                     binding.textLoginMessage.text = error.message ?: "Unable to send the password reset email."
                 } finally {
                     isPasswordResetRequestInProgress = false
-                    binding.textForgotPassword.isEnabled = true
+                    if (!isFinishing && !isDestroyed) {
+                        binding.textForgotPassword.isEnabled = true
+                    }
                 }
             }
         }
@@ -65,9 +72,13 @@ class LoginActivity : AppCompatActivity() {
         binding.buttonSignIn.isEnabled = false
         binding.buttonSignIn.text = getString(com.example.studenthub.R.string.signing_in)
         lifecycleScope.launch {
+            var stage = "authentication and role verification"
             try {
+                Log.i(TAG, "Login flow started")
                 val studentStatus = AuthenticationRepository.signIn(email, password)
-                val destination = if (SessionManager.isAdmin()) {
+                stage = "destination selection"
+                val isAdmin = SessionManager.isAdmin()
+                val destination = if (isAdmin) {
                     MainActivity::class.java
                 } else {
                     when (studentStatus) {
@@ -77,20 +88,30 @@ class LoginActivity : AppCompatActivity() {
                         null -> error("The student application status could not be loaded.")
                     }
                 }
+                Log.i(
+                    TAG,
+                    "Destination selected: ${destination.simpleName} (role=${if (isAdmin) "ADMIN" else "STUDENT"})"
+                )
+                stage = "starting destination activity"
                 startActivity(Intent(this@LoginActivity, destination)
                     .putExtra("STUDENT_ID", SessionManager.currentStudentId)
                     .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
+                Log.i(TAG, "Destination activity launch requested")
                 finish()
             } catch (cancellation: CancellationException) {
                 throw cancellation
             } catch (error: RoleVerificationException) {
+                Log.e(TAG, "Login role verification failed")
                 binding.textLoginMessage.text = error.message
             } catch (error: Exception) {
+                Log.e(TAG, "Login flow failed during $stage (${error.javaClass.simpleName})")
                 binding.textLoginMessage.text = error.message ?: "Unable to sign in."
                 SessionManager.clear()
             } finally {
-            binding.buttonSignIn.isEnabled = true
-            binding.buttonSignIn.text = getString(com.example.studenthub.R.string.sign_in)
+                if (!isFinishing && !isDestroyed) {
+                    binding.buttonSignIn.isEnabled = true
+                    binding.buttonSignIn.text = getString(com.example.studenthub.R.string.sign_in)
+                }
             }
         }
     }

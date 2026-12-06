@@ -2,6 +2,7 @@ package com.example.studenthub.activities
 
 import android.content.Intent
 import android.os.Bundle
+import android.util.Log
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
@@ -11,14 +12,21 @@ import com.example.studenthub.data.AuthenticationRepository
 import com.example.studenthub.models.ApplicationStatus
 import com.example.studenthub.utils.SessionManager
 import com.example.studenthub.models.Student
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 
 class MainActivity : AppCompatActivity() {
+    companion object {
+        private const val TAG = "StudentHub.AdminDashboard"
+    }
+
     private lateinit var binding: ActivityMainBinding
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Log.i(TAG, "Admin dashboard onCreate started")
         if (!SessionManager.isAdmin()) {
+            Log.w(TAG, "Admin dashboard blocked: current session is not admin")
             startActivity(Intent(this, LoginActivity::class.java).apply {
                 flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
             })
@@ -27,7 +35,7 @@ class MainActivity : AppCompatActivity() {
         }
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
-        lifecycleScope.launch { refreshDashboard() }
+        Log.i(TAG, "Admin dashboard layout initialized")
         binding.buttonRegister.setOnClickListener { openStudents(ApplicationStatus.PENDING) }
         binding.buttonViewStudents.setOnClickListener { openStudents() }
         binding.bottomNavigation.navHome.setOnClickListener { }
@@ -62,7 +70,10 @@ class MainActivity : AppCompatActivity() {
 
     override fun onResume() {
         super.onResume()
-        if (::binding.isInitialized) lifecycleScope.launch { refreshDashboard() }
+        if (::binding.isInitialized) {
+            Log.d(TAG, "Refreshing admin dashboard")
+            lifecycleScope.launch { refreshDashboard() }
+        }
     }
 
     private suspend fun refreshDashboard() {
@@ -73,7 +84,10 @@ class MainActivity : AppCompatActivity() {
             binding.textComputerScience.text = students.count { it.status == ApplicationStatus.PENDING }.toString()
             binding.textSoftwareEngineering.text = students.count { it.status == ApplicationStatus.APPROVED }.toString()
             binding.textInformationTechnology.text = students.count { it.status == ApplicationStatus.REJECTED }.toString()
+        } catch (cancellation: CancellationException) {
+            throw cancellation
         } catch (error: Exception) {
+            Log.e(TAG, "Admin dashboard data load failed (${error.javaClass.simpleName})")
             Toast.makeText(this, error.message ?: "Unable to load the admin dashboard.", Toast.LENGTH_LONG).show()
         }
         binding.recentStudentsContainer.removeAllViews()

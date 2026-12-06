@@ -2,6 +2,7 @@ package com.example.studenthub.activities
 
 import android.content.Intent
 import android.os.Bundle
+import android.util.Log
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
@@ -10,17 +11,28 @@ import com.example.studenthub.data.StudentRepository
 import com.example.studenthub.databinding.ActivityStudentDashboardBinding
 import com.example.studenthub.models.ApplicationStatus
 import com.example.studenthub.utils.SessionManager
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 
 class StudentDashboardActivity : AppCompatActivity() {
+    companion object {
+        private const val TAG = "StudentHub.StudentDashboard"
+    }
+
     private lateinit var binding: ActivityStudentDashboardBinding
     private var studentId = ""
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        if (!SessionManager.isStudent()) { finish(); return }
+        Log.i(TAG, "Student dashboard onCreate started")
+        if (!SessionManager.isStudent()) {
+            Log.w(TAG, "Student dashboard blocked: current session is not student")
+            finish()
+            return
+        }
         binding = ActivityStudentDashboardBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        Log.i(TAG, "Student dashboard layout initialized")
         studentId = intent.getStringExtra("STUDENT_ID") ?: SessionManager.currentStudentId
         binding.buttonLogout.setOnClickListener {
             lifecycleScope.launch {
@@ -52,12 +64,14 @@ class StudentDashboardActivity : AppCompatActivity() {
         binding.buttonSettings.setOnClickListener {
             startActivity(Intent(this, SettingsActivity::class.java))
         }
-        render()
     }
 
     override fun onResume() {
         super.onResume()
-        if (::binding.isInitialized) render()
+        if (::binding.isInitialized) {
+            Log.d(TAG, "Refreshing student dashboard")
+            render()
+        }
     }
 
     private fun render() {
@@ -65,6 +79,7 @@ class StudentDashboardActivity : AppCompatActivity() {
             try {
                 val student = StudentRepository.getStudent(studentId)
                 if (student == null || student.status != ApplicationStatus.APPROVED) {
+                    Log.w(TAG, "Student dashboard access denied by current application status")
                     finish()
                     return@launch
                 }
@@ -75,7 +90,11 @@ class StudentDashboardActivity : AppCompatActivity() {
                 binding.textProfileSemester.text = "Semester: ${student.semester}"
                 binding.textProfileEmail.text = "Email: ${student.email}"
                 binding.textProfilePhone.text = "Phone: ${student.phoneNumber}"
+                Log.i(TAG, "Student dashboard data rendered")
+            } catch (cancellation: CancellationException) {
+                throw cancellation
             } catch (error: Exception) {
+                Log.e(TAG, "Student dashboard data load failed (${error.javaClass.simpleName})")
                 Toast.makeText(this@StudentDashboardActivity, error.message ?: "Unable to load the approved student dashboard.", Toast.LENGTH_LONG).show()
                 finish()
             }
