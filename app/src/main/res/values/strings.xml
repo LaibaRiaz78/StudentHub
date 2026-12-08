@@ -8,6 +8,11 @@
     <string name="login_tagline">Sign in to your student or administration account</string>
     <string name="create_student_account">Create Student Account</string>
     <string name="login_subtitle">Sign in to manage student records.</string>
+    <string name="session_restore_failed">Unable to restore your saved session. Please sign in again.</string>
+    <string name="login_failed">Unable to sign in. Check your details and try again.</string>
+    <string name="account_role_verification_failed">Your credentials were accepted, but your account could not be verified. Check your connection and try again.</string>
+    <string name="password_reset_request_failed">Unable to send password reset instructions. Please try again.</string>
+    <string name="logout_server_failed">You are signed out on this device, but server sign-out could not be confirmed.</string>
     <string name="username_email">Email address</string>
     <string name="password">Password</string>
     <string name="remember_me">Remember me</string>
@@ -57,13 +62,14 @@
     <string name="submitting_application">Submitting…</string>
     <string name="dashboard_subtitle">Here’s your student management overview.</string>
     <string name="total_students">Total students</string>
-    <string name="by_department">Students by department</string>
+    <string name="application_status_summary">Applications by status</string>
     <string name="computer_science">Computer Science</string>
     <string name="software_engineering_short">Software Engineering</string>
     <string name="information_technology">Information Technology</string>
     <string name="register_student">Register student</string>
     <string name="view_students">View all students</string>
     <string name="recent_registrations">Recent registrations</string>
+    <string name="no_recent_registrations">No student registrations yet.</string>
     <string name="recent_student_meta">%1$s  •  %2$s</string>
     <string name="logout">Log out</string>
     <string name="home">Home</string>
@@ -108,16 +114,39 @@
     <string name="update_success">Student information updated.</string>
     <string-array name="departments">
         <item>Select department</item>
-        <item>Computer Science</item>
-        <item>Software Engineering</item>
-        <item>Information Technology</item>
+        <item>Department of Electrical &amp; Biomedical Engineering</item>
+        <item>Institute of Computer &amp; Software Engineering</item>
+        <item>Department of Cyber Security</item>
+        <item>Department of Data Science &amp; Artificial Intelligence</item>
+        <item>Institute of Information Technology</item>
+        <item>Institute of Computer Science</item>
+        <item>Department of Life Sciences</item>
+        <item>Institute of Chemistry</item>
+        <item>Institute of Mathematics</item>
+        <item>Institute of Food Science &amp; Technology</item>
+        <item>Institute of Physics</item>
+        <item>Institute of Chemical &amp; Environmental Engineering</item>
+        <item>Department of Civil Engineering</item>
+        <item>Department of Agricultural Engineering</item>
+        <item>Institute of Mechanical &amp; Manufacturing Engineering</item>
+        <item>Institute of Business Administration</item>
+        <item>Department of Accounting &amp; Finance</item>
+        <item>Department of Law</item>
+        <item>Department of Education</item>
+        <item>Institute of Humanities and Arts</item>
+        <item>Institute of Biological Sciences</item>
+        <item>Institute of Health Sciences</item>
     </string-array>
     <string-array name="semesters">
         <item>Select semester</item>
-        <item>1</item><item>2</item><item>3</item><item>4</item>
-        <item>5</item><item>6</item><item>7</item><item>8</item>
-        <item>9</item><item>10</item><item>11</item><item>12</item>
-        <item>13</item><item>14</item><item>15</item><item>16</item>
+        <item>1st Semester</item>
+        <item>2nd Semester</item>
+        <item>3rd Semester</item>
+        <item>4th Semester</item>
+        <item>5th Semester</item>
+        <item>6th Semester</item>
+        <item>7th Semester</item>
+        <item>8th Semester</item>
     </string-array>
     <string-array name="gender_options">
         <item>Select gender (Optional)</item>

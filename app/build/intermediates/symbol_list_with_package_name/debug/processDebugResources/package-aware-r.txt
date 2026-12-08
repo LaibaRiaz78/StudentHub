@@ -3607,7 +3607,7 @@ id text2
 id textAbout
 id textAddress
 id textAdmissionDate
-id textComputerScience
+id textApproved
 id textDateOfBirth
 id textDepartment
 id textDepartmentError
@@ -3621,12 +3621,12 @@ id textFormTitle
 id textGender
 id textHelpBody
 id textHelpTitle
-id textInformationTechnology
 id textInitials
 id textLoginMessage
 id textName
 id textNotificationMessage
 id textNotificationTitle
+id textPending
 id textPendingDate
 id textPendingId
 id textPendingName
@@ -3642,9 +3642,11 @@ id textProfileSemester
 id textProfileStatus
 id textProfileUsername
 id textRecentAvatar
+id textRecentEmpty
 id textRecentMeta
 id textRecentName
 id textRegister
+id textRejected
 id textRejectionReason
 id textReportTotals
 id textResetMessage
@@ -3652,7 +3654,6 @@ id textRoll
 id textSemester
 id textSemesterError
 id textSemesterReport
-id textSoftwareEngineering
 id textSpacerNoButtons
 id textSpacerNoTitle
 id textStart
@@ -3959,6 +3960,7 @@ string abc_shareactionprovider_share_with
 string abc_shareactionprovider_share_with_application
 string abc_toolbar_collapse_description
 string academic_information
+string account_role_verification_failed
 string address_optional
 string admission_date
 string all_departments
@@ -3967,6 +3969,7 @@ string app_logo
 string app_name
 string app_tagline
 string appbar_scrolling_view_behavior
+string application_status_summary
 string back
 string back_to_sign_in
 string bottom_sheet_behavior
@@ -3975,7 +3978,6 @@ string bottomsheet_action_expand
 string bottomsheet_action_expand_halfway
 string bottomsheet_drag_handle_clicked
 string bottomsheet_drag_handle_content_description
-string by_department
 string call_notification_answer_action
 string call_notification_answer_video_action
 string call_notification_decline_action
@@ -4036,10 +4038,12 @@ string invalid_phone
 string invalid_roll
 string item_view_role_description
 string login_configuration_hint
+string login_failed
 string login_heading
 string login_subtitle
 string login_tagline
 string logout
+string logout_server_failed
 string m3_exceed_max_badge_text_suffix
 string m3_ref_typeface_brand_medium
 string m3_ref_typeface_brand_regular
@@ -4142,12 +4146,14 @@ string mtrl_switch_track_path
 string mtrl_timepicker_cancel
 string mtrl_timepicker_confirm
 string new_password
+string no_recent_registrations
 string no_students
 string other
 string password
 string password_optional
 string password_required
 string password_reset_failed
+string password_reset_request_failed
 string password_reset_success
 string password_toggle_content_description
 string password_too_short
@@ -4186,6 +4192,7 @@ string select_semester
 string semester
 string semester_required
 string semester_value
+string session_restore_failed
 string side_sheet_accessibility_pane_title
 string side_sheet_behavior
 string sign_in

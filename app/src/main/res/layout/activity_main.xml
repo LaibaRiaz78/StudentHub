@@ -116,7 +116,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/spacing_24"
-                android:text="@string/by_department"
+                android:text="@string/application_status_summary"
                 style="@style/TextAppearance.StudentHub.SectionTitle" />
 
             <LinearLayout
@@ -141,7 +141,7 @@
                         android:padding="@dimen/card_padding">
 
                         <TextView
-                            android:id="@+id/textComputerScience"
+                            android:id="@+id/textPending"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:textColor="@color/teal"
@@ -150,8 +150,11 @@
 
                         <TextView
                             style="@style/TextAppearance.StudentHub.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
                             android:layout_marginTop="@dimen/spacing_4"
                             android:text="Pending" />
+
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
 
@@ -171,7 +174,7 @@
                         android:padding="@dimen/card_padding">
 
                         <TextView
-                            android:id="@+id/textSoftwareEngineering"
+                            android:id="@+id/textApproved"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:textColor="@color/teal"
@@ -180,8 +183,11 @@
 
                         <TextView
                             style="@style/TextAppearance.StudentHub.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
                             android:layout_marginTop="@dimen/spacing_4"
                             android:text="Approved" />
+
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
             </LinearLayout>
@@ -201,7 +207,7 @@
                     android:padding="@dimen/card_padding">
 
                     <TextView
-                        android:id="@+id/textInformationTechnology"
+                        android:id="@+id/textRejected"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:textColor="@color/teal"
@@ -210,8 +216,12 @@
 
                     <TextView
                         style="@style/TextAppearance.StudentHub.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
                         android:layout_marginStart="@dimen/spacing_12"
                         android:text="Rejected applications" />
+
+
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
@@ -334,6 +344,16 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/spacing_12"
                 android:orientation="vertical" />
+
+            <TextView
+                android:id="@+id/textRecentEmpty"
+                style="@style/TextAppearance.StudentHub.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="@dimen/spacing_20"
+                android:text="@string/no_recent_registrations"
+                android:visibility="gone" />
         </LinearLayout>
     </ScrollView>
 

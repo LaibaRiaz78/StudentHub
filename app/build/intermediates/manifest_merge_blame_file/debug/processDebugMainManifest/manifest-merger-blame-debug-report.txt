@@ -13,22 +13,22 @@
 11-->D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:3:22-64
 12
 13    <permission
-13-->[androidx.core:core:1.13.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\e675a81f9cac28797e5ddd02dc2cdf40\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+13-->[androidx.core:core:1.13.1] C:\Users\riazl\.gradle\caches\8.13\transforms\5a2c30360bab770f947d4c4d18970b9e\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
 14        android:name="com.example.studenthub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-14-->[androidx.core:core:1.13.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\e675a81f9cac28797e5ddd02dc2cdf40\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+14-->[androidx.core:core:1.13.1] C:\Users\riazl\.gradle\caches\8.13\transforms\5a2c30360bab770f947d4c4d18970b9e\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
 15        android:protectionLevel="signature" />
-15-->[androidx.core:core:1.13.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\e675a81f9cac28797e5ddd02dc2cdf40\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+15-->[androidx.core:core:1.13.1] C:\Users\riazl\.gradle\caches\8.13\transforms\5a2c30360bab770f947d4c4d18970b9e\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
 16
 17    <uses-permission android:name="com.example.studenthub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-17-->[androidx.core:core:1.13.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\e675a81f9cac28797e5ddd02dc2cdf40\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
-17-->[androidx.core:core:1.13.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\e675a81f9cac28797e5ddd02dc2cdf40\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+17-->[androidx.core:core:1.13.1] C:\Users\riazl\.gradle\caches\8.13\transforms\5a2c30360bab770f947d4c4d18970b9e\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.13.1] C:\Users\riazl\.gradle\caches\8.13\transforms\5a2c30360bab770f947d4c4d18970b9e\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
 18
 19    <application
 19-->D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:5:5-71:19
 20        android:allowBackup="true"
 20-->D:\Student Registration Kotlin\Student Registration Kotlin\StudentHub\app\src\main\AndroidManifest.xml:6:9-35
 21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-21-->[androidx.core:core:1.13.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\e675a81f9cac28797e5ddd02dc2cdf40\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+21-->[androidx.core:core:1.13.1] C:\Users\riazl\.gradle\caches\8.13\transforms\5a2c30360bab770f947d4c4d18970b9e\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
 22        android:debuggable="true"
 23        android:extractNativeLibs="false"
 24        android:icon="@drawable/ic_studenthub"
@@ -195,80 +195,80 @@
 105        </activity>
 106
 107        <provider
-107-->[androidx.emoji2:emoji2:1.3.0] C:\Users\riazl\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+107-->[androidx.emoji2:emoji2:1.3.0] C:\Users\riazl\.gradle\caches\8.13\transforms\aca2a98cc180b82609e1d96d75a290aa\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
 108            android:name="androidx.startup.InitializationProvider"
-108-->[androidx.emoji2:emoji2:1.3.0] C:\Users\riazl\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+108-->[androidx.emoji2:emoji2:1.3.0] C:\Users\riazl\.gradle\caches\8.13\transforms\aca2a98cc180b82609e1d96d75a290aa\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
 109            android:authorities="com.example.studenthub.androidx-startup"
-109-->[androidx.emoji2:emoji2:1.3.0] C:\Users\riazl\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+109-->[androidx.emoji2:emoji2:1.3.0] C:\Users\riazl\.gradle\caches\8.13\transforms\aca2a98cc180b82609e1d96d75a290aa\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
 110            android:exported="false" >
-110-->[androidx.emoji2:emoji2:1.3.0] C:\Users\riazl\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+110-->[androidx.emoji2:emoji2:1.3.0] C:\Users\riazl\.gradle\caches\8.13\transforms\aca2a98cc180b82609e1d96d75a290aa\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
 111            <meta-data
-111-->[androidx.emoji2:emoji2:1.3.0] C:\Users\riazl\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+111-->[androidx.emoji2:emoji2:1.3.0] C:\Users\riazl\.gradle\caches\8.13\transforms\aca2a98cc180b82609e1d96d75a290aa\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
 112                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-112-->[androidx.emoji2:emoji2:1.3.0] C:\Users\riazl\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+112-->[androidx.emoji2:emoji2:1.3.0] C:\Users\riazl\.gradle\caches\8.13\transforms\aca2a98cc180b82609e1d96d75a290aa\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
 113                android:value="androidx.startup" />
-113-->[androidx.emoji2:emoji2:1.3.0] C:\Users\riazl\.gradle\caches\8.10.2\transforms\5ac98285282e773eec1542ea5ee36ee3\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+113-->[androidx.emoji2:emoji2:1.3.0] C:\Users\riazl\.gradle\caches\8.13\transforms\aca2a98cc180b82609e1d96d75a290aa\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
 114            <meta-data
-114-->[io.github.jan-tennert.supabase:auth-kt-android-debug:3.0.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\c9791c94e855418f78c02b60cb56210a\transformed\auth-kt-debug\AndroidManifest.xml:14:13-16:52
+114-->[io.github.jan-tennert.supabase:auth-kt-android-debug:3.0.1] C:\Users\riazl\.gradle\caches\8.13\transforms\d0aae1bcc3876dd83ec1471ddc530c36\transformed\auth-kt-debug\AndroidManifest.xml:14:13-16:52
 115                android:name="io.github.jan.supabase.auth.SupabaseInitializer"
-115-->[io.github.jan-tennert.supabase:auth-kt-android-debug:3.0.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\c9791c94e855418f78c02b60cb56210a\transformed\auth-kt-debug\AndroidManifest.xml:15:17-79
+115-->[io.github.jan-tennert.supabase:auth-kt-android-debug:3.0.1] C:\Users\riazl\.gradle\caches\8.13\transforms\d0aae1bcc3876dd83ec1471ddc530c36\transformed\auth-kt-debug\AndroidManifest.xml:15:17-79
 116                android:value="androidx.startup" />
-116-->[io.github.jan-tennert.supabase:auth-kt-android-debug:3.0.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\c9791c94e855418f78c02b60cb56210a\transformed\auth-kt-debug\AndroidManifest.xml:16:17-49
+116-->[io.github.jan-tennert.supabase:auth-kt-android-debug:3.0.1] C:\Users\riazl\.gradle\caches\8.13\transforms\d0aae1bcc3876dd83ec1471ddc530c36\transformed\auth-kt-debug\AndroidManifest.xml:16:17-49
 117            <meta-data
-117-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\riazl\.gradle\caches\8.10.2\transforms\8f13edbf78d5bcdcb200a6cd0300d99f\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+117-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\riazl\.gradle\caches\8.13\transforms\59b1837f218a9b13b343ef2ce49394c4\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
 118                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-118-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\riazl\.gradle\caches\8.10.2\transforms\8f13edbf78d5bcdcb200a6cd0300d99f\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+118-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\riazl\.gradle\caches\8.13\transforms\59b1837f218a9b13b343ef2ce49394c4\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
 119                android:value="androidx.startup" />
-119-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\riazl\.gradle\caches\8.10.2\transforms\8f13edbf78d5bcdcb200a6cd0300d99f\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+119-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\riazl\.gradle\caches\8.13\transforms\59b1837f218a9b13b343ef2ce49394c4\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
 120            <meta-data
-120-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.2.0] C:\Users\riazl\.gradle\caches\8.10.2\transforms\6d8915595d1c854a724fab367e705160\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:29:13-31:52
+120-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.2.0] C:\Users\riazl\.gradle\caches\8.13\transforms\95a86d08dbf20611a1d91ebdc641dfdb\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:29:13-31:52
 121                android:name="com.russhwolf.settings.SettingsInitializer"
-121-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.2.0] C:\Users\riazl\.gradle\caches\8.10.2\transforms\6d8915595d1c854a724fab367e705160\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:30:17-74
+121-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.2.0] C:\Users\riazl\.gradle\caches\8.13\transforms\95a86d08dbf20611a1d91ebdc641dfdb\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:30:17-74
 122                android:value="androidx.startup" />
-122-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.2.0] C:\Users\riazl\.gradle\caches\8.10.2\transforms\6d8915595d1c854a724fab367e705160\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:31:17-49
+122-->[com.russhwolf:multiplatform-settings-no-arg-android-debug:1.2.0] C:\Users\riazl\.gradle\caches\8.13\transforms\95a86d08dbf20611a1d91ebdc641dfdb\transformed\multiplatform-settings-no-arg-debug\AndroidManifest.xml:31:17-49
 123            <meta-data
-123-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+123-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
 124                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-124-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+124-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
 125                android:value="androidx.startup" />
-125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
 126        </provider>
 127
 128        <receiver
-128-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+128-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
 129            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-129-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+129-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
 130            android:directBootAware="false"
-130-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+130-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
 131            android:enabled="true"
-131-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+131-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
 132            android:exported="true"
-132-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+132-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
 133            android:permission="android.permission.DUMP" >
-133-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+133-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
 134            <intent-filter>
-134-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+134-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
 135                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-135-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
-135-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+135-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+135-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
 136            </intent-filter>
 137            <intent-filter>
-137-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+137-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
 138                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-138-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
-138-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+138-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+138-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
 139            </intent-filter>
 140            <intent-filter>
-140-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+140-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
 141                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-141-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
-141-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+141-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+141-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
 142            </intent-filter>
 143            <intent-filter>
-143-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+143-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
 144                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-144-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
-144-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.10.2\transforms\3d1ef2850abe9135f8f069ef57830bb4\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+144-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+144-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\riazl\.gradle\caches\8.13\transforms\23f0282348662c96ee7a16bf8c3948d6\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
 145            </intent-filter>
 146        </receiver>
 147    </application>

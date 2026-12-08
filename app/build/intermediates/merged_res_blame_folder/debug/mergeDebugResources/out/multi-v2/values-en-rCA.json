@@ -4,7 +4,7 @@
             "outputFile": "com.example.studenthub.app-mergeDebugResources-33:/values-en-rCA/values-en-rCA.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\riazl\\.gradle\\caches\\8.10.2\\transforms\\e675a81f9cac28797e5ddd02dc2cdf40\\transformed\\core-1.13.1\\res\\values-en-rCA\\values-en-rCA.xml",
+                    "source": "C:\\Users\\riazl\\.gradle\\caches\\8.13\\transforms\\5a2c30360bab770f947d4c4d18970b9e\\transformed\\core-1.13.1\\res\\values-en-rCA\\values-en-rCA.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",
@@ -21,7 +21,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\riazl\\.gradle\\caches\\8.10.2\\transforms\\21ba0f98f9e151b693fd4b7b36cc41c8\\transformed\\browser-1.8.0\\res\\values-en-rCA\\values-en-rCA.xml",
+                    "source": "C:\\Users\\riazl\\.gradle\\caches\\8.13\\transforms\\a455e64f34be380c238e006c3f79b8c8\\transformed\\browser-1.8.0\\res\\values-en-rCA\\values-en-rCA.xml",
                     "from": {
                         "startLines": "2,3,4,5",
                         "startColumns": "4,4,4,4",
@@ -38,7 +38,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\riazl\\.gradle\\caches\\8.10.2\\transforms\\400113dd301612161f0b51a559a33cdd\\transformed\\appcompat-1.7.0\\res\\values-en-rCA\\values-en-rCA.xml",
+                    "source": "C:\\Users\\riazl\\.gradle\\caches\\8.13\\transforms\\c107d46b41f247db20b009fb6f5447b3\\transformed\\appcompat-1.7.0\\res\\values-en-rCA\\values-en-rCA.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",

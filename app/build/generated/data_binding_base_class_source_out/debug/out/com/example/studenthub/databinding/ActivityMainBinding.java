@@ -49,13 +49,16 @@ public final class ActivityMainBinding implements ViewBinding {
   public final LinearLayout recentStudentsContainer;
 
   @NonNull
-  public final TextView textComputerScience;
+  public final TextView textApproved;
 
   @NonNull
-  public final TextView textInformationTechnology;
+  public final TextView textPending;
 
   @NonNull
-  public final TextView textSoftwareEngineering;
+  public final TextView textRecentEmpty;
+
+  @NonNull
+  public final TextView textRejected;
 
   @NonNull
   public final TextView textTotalStudents;
@@ -65,9 +68,9 @@ public final class ActivityMainBinding implements ViewBinding {
       @NonNull ImageButton buttonLogout, @NonNull MaterialButton buttonNotifications,
       @NonNull MaterialButton buttonRegister, @NonNull MaterialButton buttonReports,
       @NonNull MaterialButton buttonSettings, @NonNull MaterialButton buttonViewStudents,
-      @NonNull LinearLayout recentStudentsContainer, @NonNull TextView textComputerScience,
-      @NonNull TextView textInformationTechnology, @NonNull TextView textSoftwareEngineering,
-      @NonNull TextView textTotalStudents) {
+      @NonNull LinearLayout recentStudentsContainer, @NonNull TextView textApproved,
+      @NonNull TextView textPending, @NonNull TextView textRecentEmpty,
+      @NonNull TextView textRejected, @NonNull TextView textTotalStudents) {
     this.rootView = rootView;
     this.bottomNavigation = bottomNavigation;
     this.buttonHelp = buttonHelp;
@@ -78,9 +81,10 @@ public final class ActivityMainBinding implements ViewBinding {
     this.buttonSettings = buttonSettings;
     this.buttonViewStudents = buttonViewStudents;
     this.recentStudentsContainer = recentStudentsContainer;
-    this.textComputerScience = textComputerScience;
-    this.textInformationTechnology = textInformationTechnology;
-    this.textSoftwareEngineering = textSoftwareEngineering;
+    this.textApproved = textApproved;
+    this.textPending = textPending;
+    this.textRecentEmpty = textRecentEmpty;
+    this.textRejected = textRejected;
     this.textTotalStudents = textTotalStudents;
   }
 
@@ -166,21 +170,27 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.textComputerScience;
-      TextView textComputerScience = ViewBindings.findChildViewById(rootView, id);
-      if (textComputerScience == null) {
+      id = R.id.textApproved;
+      TextView textApproved = ViewBindings.findChildViewById(rootView, id);
+      if (textApproved == null) {
         break missingId;
       }
 
-      id = R.id.textInformationTechnology;
-      TextView textInformationTechnology = ViewBindings.findChildViewById(rootView, id);
-      if (textInformationTechnology == null) {
+      id = R.id.textPending;
+      TextView textPending = ViewBindings.findChildViewById(rootView, id);
+      if (textPending == null) {
         break missingId;
       }
 
-      id = R.id.textSoftwareEngineering;
-      TextView textSoftwareEngineering = ViewBindings.findChildViewById(rootView, id);
-      if (textSoftwareEngineering == null) {
+      id = R.id.textRecentEmpty;
+      TextView textRecentEmpty = ViewBindings.findChildViewById(rootView, id);
+      if (textRecentEmpty == null) {
+        break missingId;
+      }
+
+      id = R.id.textRejected;
+      TextView textRejected = ViewBindings.findChildViewById(rootView, id);
+      if (textRejected == null) {
         break missingId;
       }
 
@@ -192,8 +202,8 @@ public final class ActivityMainBinding implements ViewBinding {
 
       return new ActivityMainBinding((LinearLayout) rootView, binding_bottomNavigation, buttonHelp,
           buttonLogout, buttonNotifications, buttonRegister, buttonReports, buttonSettings,
-          buttonViewStudents, recentStudentsContainer, textComputerScience,
-          textInformationTechnology, textSoftwareEngineering, textTotalStudents);
+          buttonViewStudents, recentStudentsContainer, textApproved, textPending, textRecentEmpty,
+          textRejected, textTotalStudents);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

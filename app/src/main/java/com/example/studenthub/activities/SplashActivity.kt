@@ -2,25 +2,26 @@ package com.example.studenthub.activities
 
 import android.content.Intent
 import android.os.Bundle
+import android.util.Log
 import androidx.appcompat.app.AppCompatActivity
-import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.lifecycleScope
-import androidx.lifecycle.viewModelScope
-import com.example.studenthub.data.AuthenticationRepository
+import com.example.studenthub.R
 import com.example.studenthub.databinding.ActivitySplashBinding
 import com.example.studenthub.models.ApplicationStatus
 import com.example.studenthub.utils.SessionManager
 import kotlinx.coroutines.CancellationException
-import kotlinx.coroutines.Deferred
-import kotlinx.coroutines.async
 import kotlinx.coroutines.launch
 
 class SplashActivity : AppCompatActivity() {
+    companion object {
+        private const val TAG = "StudentHub.Splash"
+    }
+
     private lateinit var binding: ActivitySplashBinding
     private var navigationStarted = false
     private val sessionViewModel by lazy {
-        ViewModelProvider(this).get(SplashSessionViewModel::class.java)
+        ViewModelProvider(this)[SplashSessionViewModel::class.java]
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -34,9 +35,11 @@ class SplashActivity : AppCompatActivity() {
             } catch (cancellation: CancellationException) {
                 throw cancellation
             } catch (error: Exception) {
+                Log.e(TAG, "Saved-session initialization failed", error)
+                SessionManager.clear()
                 navigateOnce(
                     LoginActivity::class.java,
-                    loginMessage = error.message ?: "Unable to restore the saved session. Please sign in again."
+                    loginMessage = getString(R.string.session_restore_failed)
                 )
                 return@launch
             }
@@ -73,12 +76,4 @@ class SplashActivity : AppCompatActivity() {
         })
         finish()
     }
-}
-
-private class SplashSessionViewModel : ViewModel() {
-    private val sessionRestoration: Deferred<ApplicationStatus?> by lazy {
-        viewModelScope.async { AuthenticationRepository.restoreSession() }
-    }
-
-    fun restoreSession(): Deferred<ApplicationStatus?> = sessionRestoration
 }

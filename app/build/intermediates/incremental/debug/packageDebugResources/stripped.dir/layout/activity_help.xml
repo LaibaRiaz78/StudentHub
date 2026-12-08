@@ -1,0 +1,20 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/background"
+    android:fillViewport="true" android:overScrollMode="never" android:scrollbars="none">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/spacing_20">
+        <ImageButton android:id="@+id/buttonBack" android:layout_width="@dimen/touch_target" android:layout_height="@dimen/touch_target"
+            android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_back"
+            app:tint="@color/navy" android:contentDescription="@string/back"/>
+        <TextView style="@style/TextAppearance.StudentHub.Title"
+            android:id="@+id/textHelpTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_8" android:textSize="24sp"/>
+        <com.google.android.material.card.MaterialCardView style="@style/Widget.StudentHub.Card.Standard"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_16" app:contentPadding="0dp">
+            <TextView style="@style/TextAppearance.StudentHub.Body"
+                android:id="@+id/textHelpBody" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:lineSpacingExtra="@dimen/spacing_4" android:padding="@dimen/card_padding"/>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

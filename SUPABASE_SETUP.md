@@ -92,6 +92,12 @@ creates `profiles`, `student_details`, `admin_details`, and `user_notifications`
 their relationships and indexes, auth/profile/notification triggers, grants, and
 RLS policies. Do not replace or rename this migration during setup.
 
+The follow-up migration
+[`supabase/migrations/202612070001_limit_student_semesters_to_8.sql`](supabase/migrations/202612070001_limit_student_semesters_to_8.sql)
+checks for existing `student_details` rows outside semesters 1–8 before replacing
+the semester constraint. It fails without changing student records if any are
+found; review and resolve those records separately before applying the migration.
+
 For a complete local database and Edge Function test, install Docker Desktop (the
 Supabase local stack runs in containers). Docker is not required merely to deploy to
 a hosted project, but without it the local migration reset and function smoke tests

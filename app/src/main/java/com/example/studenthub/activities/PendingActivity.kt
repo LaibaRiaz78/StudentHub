@@ -21,12 +21,16 @@ class PendingActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityPendingBinding
     private var studentId = ""
+    private var isLoggingOut = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         Log.i(TAG, "Pending activity onCreate started")
         if (!SessionManager.isStudent()) {
             Log.w(TAG, "Pending activity blocked: current session is not student")
+            startActivity(Intent(this, SplashActivity::class.java).apply {
+                flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
+            })
             finish()
             return
         }
@@ -47,9 +51,17 @@ class PendingActivity : AppCompatActivity() {
                     }
                     if (destination == null) {
                         binding.textPendingName.text = "${student.fullName} - still under review"
-                    } else startActivity(Intent(this@PendingActivity, destination).putExtra("STUDENT_ID", studentId).apply {
-                        flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
-                    })
+                    } else {
+                        startActivity(
+                            Intent(this@PendingActivity, destination)
+                                .putExtra("STUDENT_ID", studentId)
+                                .addFlags(
+                                    Intent.FLAG_ACTIVITY_NEW_TASK or
+                                        Intent.FLAG_ACTIVITY_CLEAR_TASK
+                                )
+                        )
+                        finish()
+                    }
                 } catch (cancellation: CancellationException) {
                     throw cancellation
                 } catch (error: Exception) {
@@ -78,15 +90,29 @@ class PendingActivity : AppCompatActivity() {
     }
 
     private fun logout() {
+        if (isLoggingOut || isFinishing || isDestroyed) return
+        isLoggingOut = true
+        binding.buttonLogout.isEnabled = false
+
         lifecycleScope.launch {
             try {
                 AuthenticationRepository.signOut()
-                startActivity(Intent(this@PendingActivity, LoginActivity::class.java).apply {
-                    flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
-                })
+                Log.i(TAG, "Student logout completed")
+            } catch (cancellation: CancellationException) {
+                throw cancellation
             } catch (error: Exception) {
-                Toast.makeText(this@PendingActivity, error.message ?: "Unable to log out.", Toast.LENGTH_LONG).show()
+                Log.e(TAG, "Student logout failed", error)
+                Toast.makeText(
+                    this@PendingActivity,
+                    getString(com.example.studenthub.R.string.logout_server_failed),
+                    Toast.LENGTH_LONG
+                ).show()
             }
+
+            startActivity(Intent(this@PendingActivity, LoginActivity::class.java).apply {
+                flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
+            })
+            finish()
         }
     }
 }

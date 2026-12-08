@@ -17,6 +17,8 @@ import com.example.studenthub.models.Student
 import com.example.studenthub.data.AdminRepository
 import com.example.studenthub.models.ApplicationStatus
 import com.example.studenthub.utils.SessionManager
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 
 class StudentListActivity : AppCompatActivity() {
@@ -24,6 +26,7 @@ class StudentListActivity : AppCompatActivity() {
     private lateinit var adapter: StudentAdapter
     private var alphabetical = false
     private var students = emptyList<Student>()
+    private var loadStudentsJob: Job? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -61,7 +64,7 @@ class StudentListActivity : AppCompatActivity() {
         binding.buttonSort.setOnClickListener {
             alphabetical = !alphabetical
             binding.buttonSort.text = if (alphabetical) getString(R.string.sort_a_z) else getString(R.string.sort_recent)
-            loadStudents()
+            renderList()
         }
         binding.inputSearch.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) = Unit
@@ -90,10 +93,13 @@ class StudentListActivity : AppCompatActivity() {
     }
 
     private fun loadStudents() {
-        lifecycleScope.launch {
+        loadStudentsJob?.cancel()
+        loadStudentsJob = lifecycleScope.launch {
             try {
                 students = AdminRepository.listStudents()
                 renderList()
+            } catch (cancellation: CancellationException) {
+                throw cancellation
             } catch (error: Exception) {
                 Toast.makeText(this@StudentListActivity, error.message ?: "Unable to load students.", Toast.LENGTH_LONG).show()
             }

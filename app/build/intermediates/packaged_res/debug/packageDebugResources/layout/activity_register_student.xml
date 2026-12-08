@@ -190,6 +190,8 @@
                         style="@style/Widget.StudentHub.Spinner"
                         android:layout_width="match_parent"
                         android:background="@drawable/bg_filter_chip"
+                        android:contentDescription="@string/department_required"
+                        android:spinnerMode="dropdown"
                         android:popupBackground="@color/surface" />
 
                     <TextView
@@ -206,6 +208,8 @@
                         style="@style/Widget.StudentHub.Spinner"
                         android:layout_width="match_parent"
                         android:background="@drawable/bg_filter_chip"
+                        android:contentDescription="@string/semester_required"
+                        android:spinnerMode="dropdown"
                         android:popupBackground="@color/surface" />
 
                     <TextView

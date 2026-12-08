@@ -124,11 +124,11 @@ open class RegisterStudentActivity : AppCompatActivity() {
             binding.inputUsername.error = "Username must be at least 3 characters"
             valid = false
         }
-        if (binding.spinnerDepartment.selectedItemPosition == 0) {
+        if (selectedDepartment() == null) {
             binding.textDepartmentError.text = getString(R.string.select_department)
             valid = false
         } else binding.textDepartmentError.text = ""
-        if (binding.spinnerSemester.selectedItemPosition == 0) {
+        if (selectedSemester() == null) {
             binding.textSemesterError.text = getString(R.string.select_semester)
             valid = false
         } else binding.textSemesterError.text = ""
@@ -138,9 +138,9 @@ open class RegisterStudentActivity : AppCompatActivity() {
     protected fun formStudent(original: Student? = null): Student {
         val date = SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date())
         val dateOfBirth = binding.inputDateOfBirth.text?.toString()?.trim()?.takeIf(String::isNotBlank)
-        val semester = binding.spinnerSemester.selectedItem?.toString()?.toIntOrNull()
-            ?: original?.semester
-            ?: 1
+        val semester = requireNotNull(selectedSemester()) {
+            "Select a valid semester before saving."
+        }
         val gender = if (binding.spinnerGender.selectedItemPosition == 0) {
             ""
         } else {
@@ -154,7 +154,9 @@ open class RegisterStudentActivity : AppCompatActivity() {
             dateOfBirth = dateOfBirth,
             phoneNumber = binding.inputPhoneNumber.text?.toString()?.trim().orEmpty(),
             rollNumber = binding.inputRollNumber.text?.toString()?.trim().orEmpty(),
-            department = binding.spinnerDepartment.selectedItem.toString(),
+            department = requireNotNull(selectedDepartment()) {
+                "Select a valid department before saving."
+            },
             semester = semester,
             admissionDate = original?.admissionDate ?: date,
             email = binding.inputEmail.text?.toString()?.trim().orEmpty(),
@@ -178,7 +180,7 @@ open class RegisterStudentActivity : AppCompatActivity() {
         binding.inputAddress.setText(student.address)
         binding.inputProgram.setText(student.program)
         binding.spinnerSemester.setSelection(
-            resources.getStringArray(R.array.semesters).indexOf(student.semester.toString()).coerceAtLeast(0)
+            student.semester.takeIf { it in 1..8 } ?: 0
         )
         val genderOptions = resources.getStringArray(R.array.gender_options).toMutableList()
         if (student.gender.isNotBlank() && student.gender !in genderOptions) {
@@ -194,6 +196,22 @@ open class RegisterStudentActivity : AppCompatActivity() {
         binding.inputUsername.setText(student.username)
         binding.inputPassword.text?.clear()
         binding.inputConfirmPassword.text?.clear()
+    }
+
+    private fun selectedDepartment(): String? {
+        val departments = resources.getStringArray(R.array.departments)
+        val position = binding.spinnerDepartment.selectedItemPosition
+        if (position !in 1 until departments.size) return null
+        val selected = binding.spinnerDepartment.selectedItem?.toString()
+        return selected?.takeIf { it == departments[position] }
+    }
+
+    private fun selectedSemester(): Int? {
+        val semesters = resources.getStringArray(R.array.semesters)
+        val position = binding.spinnerSemester.selectedItemPosition
+        if (position !in 1 until semesters.size) return null
+        val selected = binding.spinnerSemester.selectedItem?.toString()
+        return position.takeIf { selected == semesters[position] && it in 1..8 }
     }
 
     private fun saveStudent() {

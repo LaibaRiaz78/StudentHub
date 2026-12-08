@@ -18,11 +18,16 @@ class RejectedActivity : AppCompatActivity() {
         private const val TAG = "StudentHub.RejectedActivity"
     }
 
+    private var isLoggingOut = false
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         Log.i(TAG, "Rejected activity onCreate started")
         if (!SessionManager.isStudent()) {
             Log.w(TAG, "Rejected activity blocked: current session is not student")
+            startActivity(Intent(this, SplashActivity::class.java).apply {
+                flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
+            })
             finish()
             return
         }
@@ -43,16 +48,33 @@ class RejectedActivity : AppCompatActivity() {
             }
         }
         binding.buttonLogout.setOnClickListener {
-            lifecycleScope.launch {
-                try {
-                    AuthenticationRepository.signOut()
-                    startActivity(Intent(this@RejectedActivity, LoginActivity::class.java).apply {
-                        flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
-                    })
-                } catch (error: Exception) {
-                    Toast.makeText(this@RejectedActivity, error.message ?: "Unable to log out.", Toast.LENGTH_LONG).show()
-                }
+            logout()
+        }
+    }
+
+    private fun logout() {
+        if (isLoggingOut || isFinishing || isDestroyed) return
+        isLoggingOut = true
+
+        lifecycleScope.launch {
+            try {
+                AuthenticationRepository.signOut()
+                Log.i(TAG, "Student logout completed")
+            } catch (cancellation: CancellationException) {
+                throw cancellation
+            } catch (error: Exception) {
+                Log.e(TAG, "Student logout failed", error)
+                Toast.makeText(
+                    this@RejectedActivity,
+                    getString(com.example.studenthub.R.string.logout_server_failed),
+                    Toast.LENGTH_LONG
+                ).show()
             }
+
+            startActivity(Intent(this@RejectedActivity, LoginActivity::class.java).apply {
+                flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
+            })
+            finish()
         }
     }
 }

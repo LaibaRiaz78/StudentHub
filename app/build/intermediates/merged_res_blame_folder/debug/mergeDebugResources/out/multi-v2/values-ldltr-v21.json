@@ -4,7 +4,7 @@
             "outputFile": "com.example.studenthub.app-mergeDebugResources-33:/values-ldltr-v21/values-ldltr-v21.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\riazl\\.gradle\\caches\\8.10.2\\transforms\\400113dd301612161f0b51a559a33cdd\\transformed\\appcompat-1.7.0\\res\\values-ldltr-v21\\values-ldltr-v21.xml",
+                    "source": "C:\\Users\\riazl\\.gradle\\caches\\8.13\\transforms\\c107d46b41f247db20b009fb6f5447b3\\transformed\\appcompat-1.7.0\\res\\values-ldltr-v21\\values-ldltr-v21.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

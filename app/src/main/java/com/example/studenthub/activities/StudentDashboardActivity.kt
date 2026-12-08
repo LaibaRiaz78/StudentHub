@@ -21,12 +21,16 @@ class StudentDashboardActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityStudentDashboardBinding
     private var studentId = ""
+    private var isLoggingOut = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         Log.i(TAG, "Student dashboard onCreate started")
         if (!SessionManager.isStudent()) {
             Log.w(TAG, "Student dashboard blocked: current session is not student")
+            startActivity(Intent(this, SplashActivity::class.java).apply {
+                flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
+            })
             finish()
             return
         }
@@ -34,18 +38,7 @@ class StudentDashboardActivity : AppCompatActivity() {
         setContentView(binding.root)
         Log.i(TAG, "Student dashboard layout initialized")
         studentId = intent.getStringExtra("STUDENT_ID") ?: SessionManager.currentStudentId
-        binding.buttonLogout.setOnClickListener {
-            lifecycleScope.launch {
-                try {
-                    AuthenticationRepository.signOut()
-                    startActivity(Intent(this@StudentDashboardActivity, LoginActivity::class.java).apply {
-                        flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
-                    })
-                } catch (error: Exception) {
-                    Toast.makeText(this@StudentDashboardActivity, error.message ?: "Unable to log out.", Toast.LENGTH_LONG).show()
-                }
-            }
-        }
+        binding.buttonLogout.setOnClickListener { logout() }
         binding.buttonEditProfile.setOnClickListener {
             startActivity(Intent(this, EditStudentActivity::class.java)
                 .putExtra(StudentDetailsActivity.EXTRA_STUDENT_ID, studentId))
@@ -99,5 +92,37 @@ class StudentDashboardActivity : AppCompatActivity() {
                 finish()
             }
         }
+    }
+
+    private fun logout() {
+        if (isLoggingOut || isFinishing || isDestroyed) return
+        isLoggingOut = true
+        binding.buttonLogout.isEnabled = false
+
+        lifecycleScope.launch {
+            try {
+                AuthenticationRepository.signOut()
+                Log.i(TAG, "Student logout completed")
+            } catch (cancellation: CancellationException) {
+                throw cancellation
+            } catch (error: Exception) {
+                Log.e(TAG, "Student logout failed", error)
+                Toast.makeText(
+                    this@StudentDashboardActivity,
+                    getString(com.example.studenthub.R.string.logout_server_failed),
+                    Toast.LENGTH_LONG
+                ).show()
+            }
+
+            navigateToLogin()
+        }
+    }
+
+    private fun navigateToLogin() {
+        if (isFinishing || isDestroyed) return
+        startActivity(Intent(this, LoginActivity::class.java).apply {
+            flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
+        })
+        finish()
     }
 }

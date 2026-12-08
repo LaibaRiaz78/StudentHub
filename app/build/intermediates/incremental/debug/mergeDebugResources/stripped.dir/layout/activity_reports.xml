@@ -1,0 +1,36 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/background"
+    android:fillViewport="true" android:overScrollMode="never" android:scrollbars="none">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/spacing_20">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="64dp" android:gravity="center_vertical">
+            <ImageButton android:id="@+id/buttonBack" android:layout_width="@dimen/touch_target" android:layout_height="@dimen/touch_target"
+                android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_back"
+                app:tint="@color/navy" android:contentDescription="@string/back"/>
+            <TextView style="@style/TextAppearance.StudentHub.Title"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/spacing_8"
+                android:text="Reports and Statistics"/>
+        </LinearLayout>
+        <com.google.android.material.card.MaterialCardView style="@style/Widget.StudentHub.Card.Standard"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_12" app:contentPadding="0dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/card_padding">
+                <TextView style="@style/TextAppearance.StudentHub.Body" android:id="@+id/textReportTotals"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:lineSpacingExtra="@dimen/spacing_4"/>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="@dimen/spacing_12" android:background="@color/divider"/>
+                <TextView style="@style/TextAppearance.StudentHub.Body" android:id="@+id/textDepartmentReport"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:lineSpacingExtra="@dimen/spacing_4"/>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="@dimen/spacing_12" android:background="@color/divider"/>
+                <TextView style="@style/TextAppearance.StudentHub.Body" android:id="@+id/textSemesterReport"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:lineSpacingExtra="@dimen/spacing_4"/>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="@dimen/spacing_12" android:background="@color/divider"/>
+                <TextView style="@style/TextAppearance.StudentHub.BodyMedium" android:id="@+id/textSummary"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/teal"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

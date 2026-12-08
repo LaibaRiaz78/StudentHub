@@ -47,7 +47,10 @@ class LoginActivity : AppCompatActivity() {
                 } catch (cancellation: CancellationException) {
                     throw cancellation
                 } catch (error: Exception) {
-                    binding.textLoginMessage.text = error.message ?: "Unable to send the password reset email."
+                    Log.e(TAG, "Password reset request failed", error)
+                    binding.textLoginMessage.setText(
+                        com.example.studenthub.R.string.password_reset_request_failed
+                    )
                 } finally {
                     isPasswordResetRequestInProgress = false
                     if (!isFinishing && !isDestroyed) {
@@ -101,11 +104,13 @@ class LoginActivity : AppCompatActivity() {
             } catch (cancellation: CancellationException) {
                 throw cancellation
             } catch (error: RoleVerificationException) {
-                Log.e(TAG, "Login role verification failed")
-                binding.textLoginMessage.text = error.message
+                Log.e(TAG, "Login role verification failed", error)
+                binding.textLoginMessage.setText(
+                    com.example.studenthub.R.string.account_role_verification_failed
+                )
             } catch (error: Exception) {
-                Log.e(TAG, "Login flow failed during $stage (${error.javaClass.simpleName})")
-                binding.textLoginMessage.text = error.message ?: "Unable to sign in."
+                Log.e(TAG, "Login flow failed during $stage", error)
+                binding.textLoginMessage.setText(com.example.studenthub.R.string.login_failed)
                 SessionManager.clear()
             } finally {
                 if (!isFinishing && !isDestroyed) {

@@ -102,6 +102,8 @@ object AuthenticationRepository {
     }
 
     suspend fun restoreSession(): ApplicationStatus? {
+        SessionManager.clear()
+
         val initialized = withTimeoutOrNull(SESSION_INITIALIZATION_TIMEOUT_MILLIS) {
             client.auth.awaitInitialization()
             true
