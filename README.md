@@ -17,11 +17,6 @@ All student identities and records below are DEMO data.
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
 | Ayesha Khan | ayesha.khan.demo@example.com | ayesha_khan_demo | DEMO-2026-001 | Computer Science | 3 | Student (DEMO) | Confirmed | Approved |
 | Hamza Ahmed | hamza.ahmed.demo@example.com | hamza_ahmed_demo | DEMO-2026-002 | Software Engineering | 4 | Student (DEMO) | Confirmed | Approved |
-| Sara Malik | sara.malik.demo@example.com | sara_malik_demo | DEMO-2026-003 | Information Technology | 2 | Student (DEMO) | Confirmed | Approved |
-| Ali Hassan | ali.hassan.demo@example.com | ali_hassan_demo | DEMO-2026-004 | Computer Science | 5 | Student (DEMO) | Confirmed | Approved |
-| Fatima Noor | fatima.noor.demo@example.com | fatima_noor_demo | DEMO-2026-005 | Software Engineering | 3 | Student (DEMO) | Confirmed | Approved |
-| Usman Tariq | usman.tariq.demo@example.com | usman_tariq_demo | DEMO-2026-006 | Information Technology | 6 | Student (DEMO) | Confirmed | Approved |
-| Hira Shah | hira.shah.demo@example.com | hira_shah_demo | DEMO-2026-007 | Computer Science | 2 | Student (DEMO) | Confirmed | Approved |
 
 ### Login and workflow testing
 
